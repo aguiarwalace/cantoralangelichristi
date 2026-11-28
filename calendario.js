@@ -249,6 +249,7 @@ const datosLiturgicos = {
         { id: "b_adv_1", nombre: "1º Domingo de Adviento", 
             cantos: [
                     { momento: "Entrada", id: 325 },
+                { momento: "Corona de Adviento", id: 435 },
                     { momento: "Piedad", id: 32 },
                     { momento: "Aleluya", id: 433 },
                     { momento: "Ofertorio", id: 85 },
