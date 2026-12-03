@@ -1985,17 +1985,28 @@ Bendito seas Señor, el vino tú nos lo diste, fruto de la tierra y del trabajo 
     categoria: "Ofertorio",
     tonoOriginal: "C",
     letra: `
-[C]Como espe[G7]ramos, que [C]venga, El [F]tiempo, de la [G]siega en el tri[C]gal;
-[F]Para transfor[C]mar, los granos [D]Que obte[G]nemos en un trozo de pan,
-[C]Pan que es espe[G7]ranza, de que [C]tú estarás, [F]Pronto a nuestro la[G]do. [C] [C7]
+Como espe[C]ramos, que [G7]venga,
+El [C]tiempo, de la [F]siega en [G]el [C]trigal;
+Para transformar, los [F]granos
+Que obte[C]nemos en [D]un trozo de [G]pan,
+Pan que es espe[C]ranza, de que [G7]tú esta[C]rás,
+[F]Pronto a nuestro [G]la-[C]do. [C7] _
 
-[F]Porque [G]tú, ven[Em]drás Se[Am]ñor, [F]Te conver[G]tirás, [C] [C7]
-[F]En el [G]pan que [Em]da la salva[Am]ción. (x2)
+Porque [F]tú, ven[G]drás Señor,
+[Em]Te converti[Am]rás,
+En el [F]pan que [G]da la salva[C]ción. [C7] _ (x2)
 
-Como esperamos, que venga, el tiempo de la uva en el lagar, y ver transformar el jugo, que obtenemos, en vino de bondad, vino que es certeza, de que tú estarás, siempre a nuestro lado.
+Como esperamos, que venga,
+El tiempo de la uva en el lagar,
+Y ver transformar el jugo,
+Que obtenemos, en vino de bondad,
+Vino que es certeza, de que tú estarás,
+Siempre a nuestro lado.
 
-Porque tú, vendrás Señor, te convertirás en bebida, que da la salvación. (x2)
-[F]Pan y [G]vino que [C]da la salvación.
+Porque tú, vendrás Señor,
+Te convertirás en bebida,
+Que da la salvación. (x2)
+Pan y [F]vino que [G]da la salva[C]ción.
 `
   },
   {
