@@ -204,8 +204,16 @@ function trasponerAcorde(acordeStr, semitonos, escalaElegida) {
 function formatearAcordesEnLetra(letraRaw, semitonos, escalaElegida) {
     if (!letraRaw) return '';
 
+    // 0. Marcadores {bold} ... {/bold}: envuelven el estribillo (o cualquier
+    //    fragmento) y marcan sus líneas para mostrarlas en negrita. Los
+    //    marcadores se convierten en líneas centinela que el bucle consume;
+    //    no aparecen en pantalla. Un {bold} sin cierre aplica hasta el final.
+    let textoProcesado = letraRaw
+        .replace(/\{bold\}/g, '\n@@BOLD-OPEN@@\n')
+        .replace(/\{\/bold\}/g, '\n@@BOLD-CLOSE@@\n');
+
     // 1. Converte blocos entre { } em linhas com a classe "linea-bloque-indicacion"
-    let textoProcesado = letraRaw.replace(/\{([\s\S]*?)\}/g, (match, contenido) => {
+    textoProcesado = textoProcesado.replace(/\{([\s\S]*?)\}/g, (match, contenido) => {
         const lineasBloque = contenido.split('\n');
         return lineasBloque.map(linea => {
             return `<div class="linea-bloque-indicacion"><span class="indicacion-texto">${linea}</span></div>`;
@@ -214,8 +222,18 @@ function formatearAcordesEnLetra(letraRaw, semitonos, escalaElegida) {
 
     const lineas = textoProcesado.trim().split('\n');
     let htmlFinal = '<div class="visor-cancion">';
+    let enBold = false;
 
     lineas.forEach(linea => {
+        const lineaLimpia = linea.trim();
+        if (lineaLimpia === '@@BOLD-OPEN@@') {
+            enBold = true;
+            return;
+        }
+        if (lineaLimpia === '@@BOLD-CLOSE@@') {
+            enBold = false;
+            return;
+        }
         if (!linea.trim()) {
             htmlFinal += '<div class="linea-vacia"></div>';
             return;
@@ -227,12 +245,12 @@ function formatearAcordesEnLetra(letraRaw, semitonos, escalaElegida) {
                 const acordeTranspuesto = trasponerAcorde(acordeLimpio, semitonos, escalaElegida);
                 return `<span class="acorde-texto inline-acorde">${acordeTranspuesto}</span>`;
             });
-            htmlFinal += `<div class="linea-cancion">${lineaTranspuesta}</div>`;
+            htmlFinal += `<div class="linea-cancion${enBold ? ' linea-bold' : ''}">${lineaTranspuesta}</div>`;
             return;
         }
 
         // 3. Processamento padrão de linhas de letra com acordes alinhados
-        htmlFinal += '<div class="linea-cancion">';
+        htmlFinal += '<div class="linea-cancion' + (enBold ? ' linea-bold' : '') + '">';
         const palabras = linea.split(' ');
 
         palabras.forEach((palabra, index) => {
