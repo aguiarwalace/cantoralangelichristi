@@ -1996,16 +1996,17 @@ Porque [F]tú, ven[G]drás Señor,
 [Em]Te converti[Am]rás,
 En el [F]pan que [G]da la salva[C]ción. [C7] _ (x2)
 
-Como esperamos, que venga,
-El tiempo de la uva en el lagar,
-Y ver transformar el jugo,
-Que obtenemos, en vino de bondad,
-Vino que es certeza, de que tú estarás,
-Siempre a nuestro lado.
+Como espe[C]ramos, que [G7]venga,
+El [C]tiempo de la [F]uva en [G]el la[C]gar,
+Y ver transformar el [F]jugo,
+Que obte[C]nemos, en [D]vino de bond[G]ad,
+Vino que es cer[C]teza, de que [G7]Tú esta[C]rás,
+[F]Siempre a nuestro [G]la-[C]do. [C7]
 
-Porque tú, vendrás Señor,
-Te convertirás en bebida,
-Que da la salvación. (x2)
+Porque [F]tú, ven[G]drás Señor,
+[Em]Te converti[Am]rás,
+en be[F]bida que [G]da la salva[C]ción. [C7](x2)
+
 Pan y [F]vino que [G]da la salva[C]ción.
 `
   },
@@ -10050,14 +10051,24 @@ Porque hoy nace en tu corazón`
     autor: "Verónica Sanfilippo",
     categoria: "navidad",
     tonoOriginal: "A",
-    letra: `[A]Llega el gozo de adviento
-[D]la primera llama esta ar[E]diendo
-[D]Jesús esta cerca, [E]abre el [F#m]corazón
+    letra: `
+    {I vela}]
+[A]Llega el gozo de Adviento
+[D]la primera llama está ar[E]diendo
+[D]Jesús esta cerca, [E/G#]abre el [F#m]corazón
 [D]Espera confiado [E]en su a[A]mor.
 
 {coro}
 Cantemos con [D]júbi[E]lo y [F#m]honor
-en un pobre [D]pesebre nacerá el re[E]dentor`,
+en un pobre [D]pesebre nacerá el re[E]dentor
+Cantemos con [D]júbi[E]lo y [F#m]honor
+en un pobre [D]pesebre nace[E]rá el re[A]dentor
+
+{II vela}
+[A]Llega el gozo de Adviento
+[D]la segunda llama está ar[E]diendo
+[D]Jesús esta cerca, nos [E/G#]trae su [F#m]paz
+[D]Al mundo per[E]dón le da[A]rá.`
   },
   {
     id: 436,
@@ -10103,7 +10114,7 @@ en un pobre [D]pesebre nacerá el re[E]dentor`,
 [C]CANTEN CON [G]GOZO, CON I[Am]LUSIÓN
 [F]YA SE A[G]CERCA EL SE[C]ÑOR,
 [F]YA SE A[G]CERCA EL SE[C]ÑOR,
-[F]YA SE A[G]CERCA EL SE[C]ÑOR.`,
+[F]YA SE A[G]CERCA EL SE[C]ÑOR.`
   },
     // --- SECCIÓN: CANTOS DE Alabanza status:terminado---
     {

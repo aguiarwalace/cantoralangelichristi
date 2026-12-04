@@ -249,7 +249,7 @@ const datosLiturgicos = {
         { id: "b_adv_1", nombre: "1º Domingo de Adviento", 
             cantos: [
                     { momento: "Entrada", id: 325 },
-                { momento: "Corona de Adviento", id: 435 },
+                    { momento: "Corona de Adviento", id: 435 },
                     { momento: "Piedad", id: 32 },
                     { momento: "Aleluya", id: 433 },
                     { momento: "Ofertorio", id: 85 },
@@ -261,6 +261,7 @@ const datosLiturgicos = {
         { id: "b_adv_2", nombre: "2º Domingo de Adviento", 
             cantos: [
                     { momento: "Entrada", id: 325 },
+                    { momento: "Corona de Adviento", id: 435 },
                     { momento: "Piedad", id: 32 },
                     { momento: "Aleluya", id: 433 },
                     { momento: "Ofertorio", id: 85 },
@@ -272,6 +273,7 @@ const datosLiturgicos = {
         { id: "b_adv_3", nombre: "3º Domingo de Adviento", 
             cantos: [
                     { momento: "Entrada", id: 325 },
+                    { momento: "Corona de Adviento", id: 435 },
                     { momento: "Piedad", id: 32 },
                     { momento: "Aleluya", id: 433 },
                     { momento: "Ofertorio", id: 85 },
@@ -283,6 +285,7 @@ const datosLiturgicos = {
         { id: "b_adv_4", nombre: "4º Domingo de Adviento", 
             cantos: [
                     { momento: "Entrada", id: 325 },
+                    { momento: "Corona de Adviento", id: 435 },
                     { momento: "Piedad", id: 32 },
                     { momento: "Aleluya", id: 433 },
                     { momento: "Ofertorio", id: 85 },
