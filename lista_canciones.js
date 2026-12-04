@@ -654,6 +654,15 @@ Ho[C]sanna
 [F]Hosanna    
 [G]Al hijo de Dav[C]id (bis)`
 },
+{
+  id: 430,
+  titulo: "JESÚS, ALEGRÍA DE LOS HOMBRES",
+  autor: "J. S. Bach",
+  categoria: "entrada, boda",
+  tonoOriginal: "G",
+  linkPartitura: "https://partitions-piano.fr/images/stories/partitions/piano_classique/Bach/cantate-147/jesus-que-ma-joie-demeure.pdf",
+  letra: "(Música instrumental)"
+},
 
   // --- SECCIÓN: CANTOS DE PIEDAD (status: verificar los no litúrgicos y comentarlos) ---
   {
@@ -10052,7 +10061,7 @@ Porque hoy nace en tu corazón`
     categoria: "navidad",
     tonoOriginal: "A",
     letra: `
-    {I vela}]
+    {I vela}
 [A]Llega el gozo de Adviento
 [D]la primera llama está ar[E]diendo
 [D]Jesús esta cerca, [E/G#]abre el [F#m]corazón
@@ -11972,15 +11981,5 @@ Todo es [C/E]tuyo Señor[A]
 {final:}[G][A][D]`
 },
 //realocar a partir de aquí
-{
-  id: 430,
-  titulo: "JESÚS, ALEGRÍA DE LOS HOMBRES",
-  autor: "J. S. Bach",
-  categoria: "entrada, boda",
-  tonoOriginal: "G",
-  linkPartitura: "https://partitions-piano.fr/images/stories/partitions/piano_classique/Bach/cantate-147/jesus-que-ma-joie-demeure.pdf",
-  letra: "(Música instrumental)"
-},
-
 ]; 
 // último id:436
