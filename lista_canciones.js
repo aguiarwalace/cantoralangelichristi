@@ -910,6 +910,487 @@ Cristo, ten piedad de nosotros, Cristo, ten piedad de nosotros.
 [Dm]Kyrie eleison, [A7]Kyrie eleison, [Dm]Kyrie eleison.`
 },
 
+// --- SECCIÓN: Salmos ---
+  {
+    id: 437,
+    titulo: "SALMO 122",
+    autor: "Anónimo",
+    categoria: "salmo",
+    tonoOriginal: "D",
+    letra: `
+{bold}
+[G]_Ten [A]piedad de [D]nosotros, [A]ten [Bm]piedad.
+{/bold}
+
+[Em]_En ti, Señor, que habitas en lo [A]alto, [D]fijos los [A]ojos [Bm]tengo,
+[Em]como fijan sus ojos en las [A]manos de su [D]señor, [A]los [Bm]siervos
+{bold}
+[G]_Ten [A]piedad de [D]nosotros, [A]ten [Bm]piedad.
+{/bold}
+
+Así como la esclava en su señora tiene fijos los ojos,
+fijos en el Señor están los nuestros, hasta que Dios se apiade de nosotros
+{bold}
+[G]_Ten [A]piedad de [D]nosotros, [A]ten [Bm]piedad.
+{/bold}
+
+Ten piedad de nosotros, ten piedad, porque estamos, Señor hartos de injurias;
+saturados estamos de desprecios, de insolencias y burlas
+{bold}
+[G]_Ten [A]piedad de [D]nosotros, [A]ten [Bm]piedad.
+{/bold}
+`
+  },
+  {
+    id: 438,
+    titulo: "SALMO 22",
+    autor: "Mons. Marco Frisina",
+    categoria: "salmo",
+    tonoOriginal: "F",
+    letra: `
+{bold}
+[F]El Señor [C]es mi [Dm]pastor, [Dm/C]_ nada [Bb]me [C] [F]faltaráaaa.
+{/bold}
+
+[F]El Señor es mi [C]pastor, nada me [Dm]falta; [Bb]en verdes praderas me [F]hace [C]reposar
+[Am]_ y hacia fuentes tranquilas me [Dm]conduce [Bb]para [F]reparar mis [C]fuerzas
+{bold}
+[F]El Señor [C]es mi [Dm]pastor, [Dm/C]_ nada [Bb]me [C] [F]faltaráaaa.
+{/bold}
+
+Por ser un Dios fiel a sus promesas, me guía por el sendero recto;
+así, aunque camine por cañadas oscuras, nada temo, porque tú estás conmigo.
+Tu vara y tu cayado me dan seguridad
+{bold}
+[F]El Señor [C]es mi [Dm]pastor, [Dm/C]_ nada [Bb]me [C] [F]faltaráaaa.
+{/bold}
+
+Tú mismo me preparas la mesa, a despecho de mis adversarios;
+me unges la cabeza con perfume y llenas mi copa hasta los bordes
+{bold}
+[F]El Señor [C]es mi [Dm]pastor, [Dm/C]_ nada [Bb]me [C] [F]faltaráaaa.
+{/bold}
+
+Tu bondad y tu misericordia me acompañarán todos los días de mi vida;
+y viviré en la casa del Señor por años sin término
+{bold}
+[F]El Señor [C]es mi [Dm]pastor, [Dm/C]_ nada [Bb]me [C] [F]faltaráaaa.
+{/bold}
+`
+  },
+  {
+    id: 439,
+    titulo: "SALMO 84",
+    autor: "Anónimo",
+    categoria: "salmo",
+    tonoOriginal: "Am",
+    letra: `
+{bold}
+[Am]Muéstranos, [G]Señor, [C]tu [G] [Am]misericordia.
+{/bold}
+
+[F]Escucharé las [C]palabras [G]del [Am]Señor, [F]palabras de paz para su [C]pueblo [G] [Am]santo.
+[F]Está ya cerca [C]nuestra [G] [Am]salvación y la [F]gloria del [C]Señor [G]habitará en la [Am]tierra
+{bold}
+[Am]Muéstranos, [G]Señor, [C]tu [G] [Am]misericordia.
+{/bold}
+
+La misericordia y la verdad se encontraron, la justicia y la paz se besaron,
+la fidelidad brotó en la tierra y la justicia vino del cielo
+{bold}
+[Am]Muéstranos, [G]Señor, [C]tu [G] [Am]misericordia.
+{/bold}
+
+Cuando el Señor nos muestre su bondad, nuestra tierra producirá su fruto.
+La justicia le abrirá camino al Señor e irá siguiendo sus pisadas
+{bold}
+[Am]Muéstranos, [G]Señor, [C]tu [G] [Am]misericordia.
+{/bold}
+`
+  },
+  {
+    id: 440,
+    titulo: "SALMO 144",
+    autor: "Anónimo",
+    categoria: "salmo",
+    tonoOriginal: "E",
+    letra: `
+{bold}
+[E] [B]Bendeciré al [A]Señor [E] [B]eternamente.
+{/bold}
+
+[E]Que te alaben, [B]Señor, todas tus [A]obras [B] _
+[E]_Y que todos tus [B]fieles te [A] [B]bendigaaaan.
+[C#m]_ Que proclamen la [B]gloria de tu [A]reino
+Y den a [F#m]conocer [F#]tus [B]maravillas
+{bold}
+[E] [B]Bendeciré al [A]Señor [E] [B]eternamente.
+{/bold}
+
+A ti, Señor, sus ojos vuelven todos
+Y tú los alimentas a su tiempo.
+Abres, Señor, tus manos generosas
+Y cuantos viven quedan satisfechos
+{bold}
+[E] [B]Bendeciré al [A]Señor [E] [B]eternamente.
+{/bold}
+
+Siempre es justo el Señor en sus designios
+Y están llenas de amor todas sus obras.
+No está lejos de aquellos que lo buscan.
+Muy cerca está el Señor, de quien lo invoca
+{bold}
+[E] [B]Bendeciré al [A]Señor [E] [B]eternamente.
+{/bold}
+`
+  },
+  {
+    id: 441,
+    titulo: "SALMO 77",
+    autor: "Anónimo",
+    categoria: "salmo",
+    tonoOriginal: "G",
+    letra: `
+{bold}
+[G]El [D] [G]Señor les [C]dio [G]pan del [D]cielo, [C]pan del [D] [G]cielo.
+{/bold}
+
+[G]Cuanto hemos [D]escuchado y [G]conocemos del [C]poder del [G]Señor y de su [D]gloria,
+[G]cuanto nos han [D]narrado nuestros [G]padres, nuestros [Am]hijos lo [C]oirán de nuestra [D]boca
+{bold}
+[G]El [D] [G]Señor les [C]dio [G]pan del [D]cielo, [C]pan del [D] [G]cielo.
+{/bold}
+
+A las nubes mandó desde lo alto que abrieran las compuertas de los cielos;
+hizo llover maná sobre su pueblo, trigo celeste envió como alimento
+{bold}
+[G]El [D] [G]Señor les [C]dio [G]pan del [D]cielo, [C]pan del [D] [G]cielo.
+{/bold}
+
+Así el hombre comió pan de los ángeles; Dios le dio de comer en abundancia
+y luego los condujo hasta la tierra y el monte que su diestra conquistara
+{bold}
+[G]El [D] [G]Señor les [C]dio [G]pan del [D]cielo, [C]pan del [D] [G]cielo.
+{/bold}
+`
+  },
+  {
+    id: 442,
+    titulo: "SALMO 14",
+    autor: "Anónimo",
+    categoria: "salmo",
+    tonoOriginal: "G",
+    letra: `
+{bold}
+[G]¿Quién será grato a [Bm]tus ojos, [C] [D] [G]Seeeñoooor?
+{/bold}
+
+[G]_El hombre que procede [Bm]honradamente y [C]obra [D]con [G]justicia;
+el que es sincero en sus [Bm]palabras y con su [C]lengua a nadie [D] [G]desprestigia
+{bold}
+[G]¿Quién será grato a [Bm]tus ojos, [C] [D] [G]Seeeñoooor?
+{/bold}
+
+Quien no hace mal al prójimo ni difama al vecino;
+quien no ve con aprecio a los malvados, pero honra a quienes temen al Altísimo
+{bold}
+[G]¿Quién será grato a [Bm]tus ojos, [C] [D] [G]Seeeñoooor?
+{/bold}
+
+Quien presta sin usura y quien no acepta soborno en perjuicio de inocentes,
+ése será agradable a los ojos de Dios eternamente
+{bold}
+[G]¿Quién será grato a [Bm]tus ojos, [C] [D] [G]Seeeñoooor?
+{/bold}
+`
+  },
+  {
+    id: 443,
+    titulo: "SALMO 33",
+    autor: "Anónimo",
+    categoria: "salmo",
+    tonoOriginal: "G",
+    letra: `
+{bold}
+[G]Haz la prueba y [C]verás [D]qué bueno es el [G]Señor.
+{/bold}
+
+[Bm]_ Bendeciré al [Em]Señor [D]a todas [G]horas,
+[C]no cesará mi [G]boca [D]de [G]alabarlo.
+[Bm]_ Yo me siento [Em]orgulloso [D]del [G]Señor,
+[C]que se alegre su [G]pueblo [D]al [G]escucharlo
+{bold}
+[G]Haz la prueba y [C]verás [D]qué bueno es el [G]Señor.
+{/bold}
+
+Proclamemos la grandeza del Señor
+y alabemos todos juntos su poder.
+Cuando acudí al Señor, me hizo caso
+y me libró de todos mis temores
+{bold}
+[G]Haz la prueba y [C]verás [D]qué bueno es el [G]Señor.
+{/bold}
+
+Confía en el Señor y saltarás de gusto;
+jamás te sentirás decepcionado,
+porque el Señor escucha el clamor de los pobres
+y los libra de todas sus angustias
+{bold}
+[G]Haz la prueba y [C]verás [D]qué bueno es el [G]Señor.
+{/bold}
+
+Junto a aquellos que temen al Señor
+el ángel del Señor acampa y los protege.
+Haz la prueba y verás qué bueno es el Señor.
+Dichoso el hombre que se refugia en él
+{bold}
+[G]Haz la prueba y [C]verás [D]qué bueno es el [G]Señor.
+{/bold}
+`
+  },
+  {
+    id: 444,
+    titulo: "SALMO 138",
+    autor: "Anónimo",
+    categoria: "salmo",
+    tonoOriginal: "D",
+    letra: `
+{bold}
+[D]Te doy [A]gracias, [G]porque me has [A]formado [G] [A]maravillosamente. [D]Señor
+{/bold}
+
+[Bm]Tú me conoces, Señor, [A]profundamente:
+[Em]tú conoces cuándo me siento y me [Bm]levanto,
+desde lejos sabes mis [A]pensamientos,
+tú [Em]observas mi camino y mi [Bm]descanso,
+todas mis sendas te [A]son, [Em]_ te son [Bm] [A]familiareeeeees
+{bold}
+[D]Te doy [A]gracias, [G]porque me has [A]formado [G] [A]maravillosamente. [D]Señor
+{/bold}
+
+Tú formaste mis entrañas,
+me tejiste en el seno materno.
+Te doy gracias por tan grandes maravillas;
+soy un prodigio y tus obras son prodigiosas
+{bold}
+[D]Te doy [A]gracias, [G]porque me has [A]formado [G] [A]maravillosamente. [D]Señor
+{/bold}
+
+Conocías plenamente mi alma;
+no se te escondía mi organismo,
+cuando en lo oculto me iba formando
+y entretejiendo en lo profundo de la tierra
+{bold}
+[D]Te doy [A]gracias, [G]porque me has [A]formado [G] [A]maravillosamente. [D]Señor
+{/bold}
+`
+  },
+  {
+    id: 445,
+    titulo: "SALMO 103",
+    autor: "Anónimo",
+    categoria: "salmo",
+    tonoOriginal: "A",
+    letra: `
+{bold}
+[A]Envía, [D]Señor, tu [A]Espíritu, a [F]renovar la tierra. [G] [A]Aleluya.
+{/bold}
+
+[D]Bendice al [E]Señor, alma [D]mía; [E]Señor y Dios [A]mío, inmensa es [E]tu [A]grandeza.
+Te [Bm]vistes de [A]belleza y [E]majestad, la [Bm]luz te [E]envuelve [D]como un [E]manto.
+{bold}
+[A]Envía, [D]Señor, tu [A]Espíritu, a [F]renovar la tierra. [G] [A]Aleluya.
+{/bold}
+
+¡Qué numerosas son tus obras, Señor, y todas las hiciste con maestría!
+La tierra está llena de tus creaturas. Bendice al Señor, alma mía.
+{bold}
+[A]Envía, [D]Señor, tu [A]Espíritu, a [F]renovar la tierra. [G] [A]Aleluya.
+{/bold}
+
+Todos los vivientes aguardan que les des de comer a su tiempo;
+Les das el alimento y lo recogen, abres tu mano y se sacian de bienes.
+{bold}
+[A]Envía, [D]Señor, tu [A]Espíritu, a [F]renovar la tierra. [G] [A]Aleluya.
+{/bold}
+
+Si retiras tu aliento, toda creatura muere y vuelve al polvo.
+Pero envías tu espíritu, que da vida, y renuevas el aspecto de la tierra.
+{bold}
+[A]Envía, [D]Señor, tu [A]Espíritu, a [F]renovar la tierra. [G] [A]Aleluya.
+{/bold}
+`
+  },
+  {
+    id: 446,
+    titulo: "SALMO 115",
+    autor: "Anónimo",
+    categoria: "salmo",
+    tonoOriginal: "G",
+    letra: `
+{bold}
+[G]Siempre [D]confiaré [C]en el [G]Señor.
+{/bold}
+
+[B7]_ Aún abrumado de [Em]desgracias, [B7]siempre confié en [Em]Dios.
+[D#]A los ojos del Señor es [A#]muy penoso [G#]que mueran sus [G]amigos.
+
+De la muerte, Señor, me has librado, a mí, tu esclavo e hijo de tu esclava;
+Te ofreceré con gratitud un sacrificio e invocaré tu nombre.
+
+Cumpliré mis promesas al Señor ante todo su pueblo,
+En medio de su templo santo, que está en Jerusalén.
+`
+  },
+  {
+    id: 447,
+    titulo: "SALMO 66",
+    autor: "Anónimo",
+    categoria: "salmo",
+    tonoOriginal: "E",
+    letra: `
+{bold}
+Que [E]todos [C#m]los pueblos [A]conozcan tu [B]bondad.
+{/bold}
+
+Ten [C#m]piedad de nosotros y [B]bendícenos;
+Vuelve, [E]Señor, tus ojos a [B]nosotros.
+Que [C#m]conozca la tierra tu [B]bondad
+Y los [A]pueblos tu [B]obra [E]salvadora.
+{bold}
+Que [E]todos [C#m]los pueblos [A]conozcan tu [B]bondad.
+{/bold}
+
+Las naciones con júbilo te canten,
+Porque juzgas al mundo con justicia;
+Con equidad tú juzgas a los pueblos
+Y riges en la tierra a las naciones.
+{bold}
+Que [E]todos [C#m]los pueblos [A]conozcan tu [B]bondad.
+{/bold}
+
+La tierra ha producido ya sus frutos,
+Dios nos ha bendecido.
+Que nos bendiga Dios
+Y que le rinda honor el mundo entero.
+{bold}
+Que [E]todos [C#m]los pueblos [A]conozcan tu [B]bondad.
+{/bold}
+`
+  },
+  {
+    id: 448,
+    titulo: "SALMO 21",
+    autor: "Anónimo",
+    categoria: "salmo",
+    tonoOriginal: "D",
+    letra: `
+{bold}
+Dios [D]mío, Dios [C]mío, ¿por [G]qué me has [D]abandonado?
+{/bold}
+
+[Dm]Todos los que me [C]ven, de mí se burlan;
+[G]_me hacen gestos [Dm]y dicen:
+[Dm]“Confiaba en el Señor, [C]pues que él lo salve;
+[G]_ si de veras lo ama, que [D9]lo libre”
+{bold}
+Dios [D]mío, Dios [C]mío, ¿por [G]qué me has [D]abandonado?
+{/bold}
+
+Los malvados me cercan por doquiera
+como rabiosos perros.
+Mis manos y mis pies han taladrado y
+se pueden contar todos mis huesos
+{bold}
+Dios [D]mío, Dios [C]mío, ¿por [G]qué me has [D]abandonado?
+{/bold}
+
+Reparten entre sí mis vestiduras y
+se juegan mi túnica a los dados.
+Señor, auxilio mío, ven y ayúdame,
+no te quedes de mí tan alejado
+{bold}
+Dios [D]mío, Dios [C]mío, ¿por [G]qué me has [D]abandonado?
+{/bold}
+`
+  },
+  {
+    id: 449,
+    titulo: "SALMO 95",
+    autor: "Anónimo",
+    categoria: "salmo",
+    tonoOriginal: "D",
+    letra: `
+{bold}
+[D]Hoy nos ha [Em]nacido [A]el [D]Salvador.
+{/bold}
+
+[D]Cantemos al [Bm]Señor un canto [Em] [A]nuevo,
+que le [Em]cante al [D]Señor [F#m]toda la [G] [A]tierra;
+[Em]cantemos al [A]Señor y [Em] [G] [A]bendigámoslo
+{bold}
+[D]Hoy nos ha [Em]nacido [A]el [D]Salvador.
+{/bold}
+
+[D]Proclamemos su [Bm]amor día [Em]tras [A]día,
+su [Em]grandeza [D] [F#m]anunciemos a los [G] [A]pueblos;
+de [Em]nación en [A]nación, sus [Em] [G] [A]maravillas
+{bold}
+[D]Hoy nos ha [Em]nacido [A]el [D]Salvador.
+{/bold}
+
+[D]Alégrense los [Bm]cielos y la [Em]tierra, [A]retumbe el mar y
+el [Em]mundo [D]submarino. [G]Salten de gozo el [A]campo y
+cuanto [Em]encierra, [A]manifiesten los [Em]bosques [A]regocijo
+{bold}
+[D]Hoy nos ha [Em]nacido [A]el [D]Salvador.
+{/bold}
+
+[D]Regocíjese [Bm]todo ante el [Em]Señor, [A]porque ya viene
+A [Em]gobernar [D]el [F#m]orbe. [G]Justicia y [A]rectitud,
+Serán las [Em]normas [A]con las que rija a [Em]todas las [A]naciones
+{bold}
+[D]Hoy nos ha [Em]nacido [A]el [D]Salvador.
+{/bold}
+`
+  },
+  {
+    id: 450,
+    titulo: "SALMO 26",
+    autor: "Anónimo",
+    categoria: "salmo",
+    tonoOriginal: "E",
+    letra: `
+{bold}
+[E]_El Señor es mi luz y mi [C#m] [A] [E]salva-ciooooón.
+{/bold}
+
+[E]_El Señor es mi luz y mi [C#m]salvaciooooón,
+[E]_¿a quién voy a [F#m]tenerle [E]mie-do?
+El Señor es la defensa de mi vida,
+¿quién podrá [C#m]hacerme [A] [E]temblaaaaar?
+{bold}
+[E]_El Señor es mi luz y mi [C#m] [A] [E]salva-ciooooón.
+{/bold}
+
+Lo único que pido, lo único que busco es
+vivir en la casa del Señor toda mi vida,
+para disfrutar las bondades del Señor y
+estar continuamente en su presencia
+{bold}
+[E]_El Señor es mi luz y mi [C#m] [A] [E]salva-ciooooón.
+{/bold}
+
+La bondad del Señor espero
+ver en esta misma vida.
+Ármate de valor y fortaleza y
+en el Señor confía
+{bold}
+[E]_El Señor es mi luz y mi [C#m] [A] [E]salva-ciooooón.
+{/bold}
+`
+  },
+
   // --- SECCIÓN: CANTOS DE GLORIA status: agregar gloria shalom ressuscitou---
    /*{
     id: 37,
@@ -12001,4 +12482,4 @@ Todo es [C/E]tuyo Señor[A]
 },
 //realocar a partir de aquí
 ]; 
-// último id:436
+// último id:450
