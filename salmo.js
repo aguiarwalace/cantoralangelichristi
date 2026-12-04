@@ -190,6 +190,177 @@ Ya llega el Señor, el rey de la gloria.
 
   // NAVIDAD
 
+  {
+    id: "snav1A",
+    titulo: "Salmo 127",
+    autor: "",
+    categoria: "navidad",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Dichoso el que teme al Señor.
+{/bold}
+
+Dichoso el que teme al Señor
+y sigue sus caminos:
+comerá del fruto de su trabajo,
+será dichoso, le irá bien.
+
+{bold}
+Dichoso el que teme al Señor.
+{/bold}
+
+Su mujer, como vid fecunda,
+en medio de su casa;
+sus hijos, como renuevos de olivo,
+alrededor de su mesa.
+
+{bold}
+Dichoso el que teme al Señor.
+{/bold}
+
+Esta es la bendición
+del hombre que teme al Señor:
+«Que el Señor te bendiga desde Sión,
+que veas la prosperidad de Jerusalén
+todos los días de tu vida».
+
+{bold}
+Dichoso el que teme al Señor.
+{/bold}
+`
+  },
+
+  {
+    id: "snav2A",
+    titulo: "Salmo 66",
+    autor: "",
+    categoria: "navidad",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Ten piedad de nosotros, Señor, y bendícenos.
+{/bold}
+
+Ten piedad de nosotros y bendícenos;
+vuelve, Señor, tus ojos a nosotros.
+Que conozca la tierra tu bondad
+y los pueblos tu obra salvadora.
+
+{bold}
+Ten piedad de nosotros, Señor, y bendícenos.
+{/bold}
+
+Las naciones con júbilo te canten,
+porque juzgas al mundo con justicia;
+con equidad tú juzgas a los pueblos
+y riges en la tierra a las naciones.
+
+{bold}
+Ten piedad de nosotros, Señor, y bendícenos.
+{/bold}
+
+Que te alaben, Señor, todos los pueblos,
+que los pueblos te aclamen todos juntos.
+Que nos bendiga Dios
+y que le rinda honor el mundo entero.
+
+{bold}
+Ten piedad de nosotros, Señor, y bendícenos.
+{/bold}
+`
+  },
+
+  {
+    id: "snav3A",
+    titulo: "Salmo 71",
+    autor: "",
+    categoria: "navidad",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Que te adoren, Señor, todos los pueblos.
+{/bold}
+
+Comunica, Señor, al rey tu juicio
+y tu justicia, al que es hijo de reyes;
+así tu siervo saldrá en defensa de tus pobres
+y regirá a tu pueblo justamente.
+
+{bold}
+Que te adoren, Señor, todos los pueblos.
+{/bold}
+
+Florecerá en sus días la justicia
+y reinará la paz, era tras era.
+De mar a mar se extenderá su reino
+y de un extremo al otro de la tierra.
+
+{bold}
+Que te adoren, Señor, todos los pueblos.
+{/bold}
+
+Los reyes de occidente y de las islas
+le ofrecerán sus dones.
+Ante él se postrarán todos los reyes
+y todas las naciones.
+
+{bold}
+Que te adoren, Señor, todos los pueblos.
+{/bold}
+
+Al débil librará del poderoso
+y ayudará al que se encuentra sin amparo;
+se apiadará del desvalido y pobre
+y salvará la vida al desdichado.
+
+{bold}
+Que te adoren, Señor, todos los pueblos.
+{/bold}
+`
+  },
+
+  {
+    id: "snav4A",
+    titulo: "Salmo 28",
+    autor: "",
+    categoria: "navidad",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Te alabamos, Señor.
+{/bold}
+
+Hijos de Dios, glorifiquen al Señor,
+denle la gloria que merece.
+Postrados en su templo santo,
+alabemos al Señor.
+
+{bold}
+Te alabamos, Señor.
+{/bold}
+
+La voz del Señor se deja oír
+sobre las aguas torrenciales.
+La voz del Señor es poderosa,
+la voz del Señor es imponente.
+
+{bold}
+Te alabamos, Señor.
+{/bold}
+
+El Dios de majestad hizo sonar
+el trueno de su voz.
+El Señor se manifestó sobre las aguas
+desde su trono eterno.
+
+{bold}
+Te alabamos, Señor.
+{/bold}
+`
+  },
+
+
   // TIEMPO ORDINARIO (1-8)
 
   // CUARESMA
@@ -362,6 +533,185 @@ Proclamaré sin cesar la misericordia del Señor.
   },
 
   // NAVIDAD
+
+  {
+    id: "snav1B",
+    titulo: "Salmo 104",
+    autor: "",
+    categoria: "navidad",
+    tonoOriginal: "",
+    letra: `
+{bold}
+El Señor nunca olvida sus promesas.
+{/bold}
+
+Aclamen al Señor y denle gracias,
+relaten sus prodigios a los pueblos.
+Entonen en su honor himnos y cantos,
+celebren sus portentos.
+
+{bold}
+El Señor nunca olvida sus promesas.
+{/bold}
+
+Del nombre del Señor enorgullézcanse
+y siéntase feliz el que lo busca.
+Recurran al Señor y a su poder
+y a su presencia acudan.
+
+{bold}
+El Señor nunca olvida sus promesas.
+{/bold}
+
+Recuerden los prodigios que él ha hecho,
+sus portentos y oráculos,
+descendientes de Abraham, su servidor,
+estirpe de Jacob, su predilecto.
+
+{bold}
+El Señor nunca olvida sus promesas.
+{/bold}
+
+Ni aunque transcurran mil generaciones,
+se olvidará el Señor de sus promesas,
+de la alianza pactada con Abraham,
+del juramento a Isaac, que un día le hiciera.
+
+{bold}
+El Señor nunca olvida sus promesas.
+{/bold}
+`
+  },
+
+  {
+    id: "snav2B",
+    titulo: "Salmo 66",
+    autor: "",
+    categoria: "navidad",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Ten piedad de nosotros, Señor, y bendícenos.
+{/bold}
+
+Ten piedad de nosotros y bendícenos;
+vuelve, Señor, tus ojos a nosotros.
+Que conozca la tierra tu bondad
+y los pueblos tu obra salvadora.
+
+{bold}
+Ten piedad de nosotros, Señor, y bendícenos.
+{/bold}
+
+Las naciones con júbilo te canten,
+porque juzgas al mundo con justicia;
+con equidad tú juzgas a los pueblos
+y riges en la tierra a las naciones.
+
+{bold}
+Ten piedad de nosotros, Señor, y bendícenos.
+{/bold}
+
+Que te alaben, Señor, todos los pueblos,
+que los pueblos te aclamen todos juntos.
+Que nos bendiga Dios
+y que le rinda honor el mundo entero.
+
+{bold}
+Ten piedad de nosotros, Señor, y bendícenos.
+{/bold}
+`
+  },
+
+  {
+    id: "snav3B",
+    titulo: "Salmo 71",
+    autor: "",
+    categoria: "navidad",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Que te adoren, Señor, todos los pueblos.
+{/bold}
+
+Comunica, Señor, al rey tu juicio
+y tu justicia, al que es hijo de reyes;
+así tu siervo saldrá en defensa de tus pobres
+y regirá a tu pueblo justamente.
+
+{bold}
+Que te adoren, Señor, todos los pueblos.
+{/bold}
+
+Florecerá en sus días la justicia
+y reinará la paz, era tras era.
+De mar a mar se extenderá su reino
+y de un extremo al otro de la tierra.
+
+{bold}
+Que te adoren, Señor, todos los pueblos.
+{/bold}
+
+Los reyes de occidente y de las islas
+le ofrecerán sus dones.
+Ante él se postrarán todos los reyes
+y todas las naciones.
+
+{bold}
+Que te adoren, Señor, todos los pueblos.
+{/bold}
+
+Al débil librará del poderoso
+y ayudará al que se encuentra sin amparo;
+se apiadará del desvalido y pobre
+y salvará la vida al desdichado.
+
+{bold}
+Que te adoren, Señor, todos los pueblos.
+{/bold}
+`
+  },
+
+  {
+    id: "snav4B",
+    titulo: "Salmo 28",
+    autor: "",
+    categoria: "navidad",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Te alabamos, Señor.
+{/bold}
+
+Hijos de Dios, glorifiquen al Señor,
+denle la gloria que merece.
+Postrados en su templo santo,
+alabemos al Señor.
+
+{bold}
+Te alabamos, Señor.
+{/bold}
+
+La voz del Señor se deja oír
+sobre las aguas torrenciales.
+La voz del Señor es poderosa,
+la voz del Señor es imponente.
+
+{bold}
+Te alabamos, Señor.
+{/bold}
+
+El Dios de majestad hizo sonar
+el trueno de su voz.
+El Señor se manifestó sobre las aguas
+desde su trono eterno.
+
+{bold}
+Te alabamos, Señor.
+{/bold}
+`
+  },
+
 
   // TIEMPO ORDINARIO (1-8)
 
@@ -545,6 +895,189 @@ Señor, muéstranos tu favor y sálvanos.
 
   // NAVIDAD
 
+  {
+    id: "snav1C",
+    titulo: "Salmo 83",
+    autor: "",
+    categoria: "navidad",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Señor, dichosos los que viven en tu casa.
+{/bold}
+
+Anhelando los atrios del Señor se consume mi alma.
+Todo mi ser de gozo se estremece y el Dios vivo es la causa.
+
+{bold}
+Señor, dichosos los que viven en tu casa.
+{/bold}
+
+Dichosos los que viven en tu casa, te alabarán para siempre;
+dichosos los que encuentran en ti su fuerza y la esperanza de su corazón.
+
+{bold}
+Señor, dichosos los que viven en tu casa.
+{/bold}
+
+Escucha mi oración, Señor de los ejércitos; Dios de Jacob, atiéndeme.
+Míranos, Dios y protector nuestro, y contempla el rostro de tu Mesías.
+
+{bold}
+Señor, dichosos los que viven en tu casa.
+{/bold}
+`
+  },
+
+  {
+    id: "snav2C",
+    titulo: "Salmo 66",
+    autor: "",
+    categoria: "navidad",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Ten piedad de nosotros, Señor, y bendícenos.
+{/bold}
+
+Ten piedad de nosotros y bendícenos;
+vuelve, Señor, tus ojos a nosotros.
+Que conozca la tierra tu bondad
+y los pueblos tu obra salvadora.
+
+{bold}
+Ten piedad de nosotros, Señor, y bendícenos.
+{/bold}
+
+Las naciones con júbilo te canten,
+porque juzgas al mundo con justicia;
+con equidad tú juzgas a los pueblos
+y riges en la tierra a las naciones.
+
+{bold}
+Ten piedad de nosotros, Señor, y bendícenos.
+{/bold}
+
+Que te alaben, Señor, todos los pueblos,
+que los pueblos te aclamen todos juntos.
+Que nos bendiga Dios
+y que le rinda honor el mundo entero.
+
+{bold}
+Ten piedad de nosotros, Señor, y bendícenos.
+{/bold}
+`
+  },
+
+  {
+    id: "snav3C",
+    titulo: "Salmo 71",
+    autor: "",
+    categoria: "navidad",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Que te adoren, Señor, todos los pueblos.
+{/bold}
+
+Comunica, Señor, al rey tu juicio
+y tu justicia, al que es hijo de reyes;
+así tu siervo saldrá en defensa de tus pobres
+y regirá a tu pueblo justamente.
+
+{bold}
+Que te adoren, Señor, todos los pueblos.
+{/bold}
+
+Florecerá en sus días la justicia
+y reinará la paz, era tras era.
+De mar a mar se extenderá su reino
+y de un extremo al otro de la tierra.
+
+{bold}
+Que te adoren, Señor, todos los pueblos.
+{/bold}
+
+Los reyes de occidente y de las islas
+le ofrecerán sus dones.
+Ante él se postrarán todos los reyes
+y todas las naciones.
+
+{bold}
+Que te adoren, Señor, todos los pueblos.
+{/bold}
+
+Al débil librará del poderoso
+y ayudará al que se encuentra sin amparo;
+se apiadará del desvalido y pobre
+y salvará la vida al desdichado.
+
+{bold}
+Que te adoren, Señor, todos los pueblos.
+{/bold}
+`
+  },
+
+  {
+    id: "snav4C",
+    titulo: "Salmo 103",
+    autor: "",
+    categoria: "navidad",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Bendice al Señor, alma mía.
+{/bold}
+
+Bendice al Señor, alma mía;
+Señor y Dios mío, inmensa es tu grandeza.
+Te vistes de belleza y majestad,
+la luz te envuelve como un manto.
+
+{bold}
+Bendice al Señor, alma mía.
+{/bold}
+
+Por encima de las aguas construyes tu morada.
+Las nubes son tu carro;
+los vientos, tus alas y mensajeros;
+y tus servidoras, las ardientes llamas.
+
+{bold}
+Bendice al Señor, alma mía.
+{/bold}
+
+¡Qué numerosas son tus obras, Señor,
+y todas las hiciste con maestría!
+La tierra está llena de tus creaturas,
+y tu mar, enorme a lo largo y a lo ancho,
+está lleno de animales pequeños y grandes.
+
+{bold}
+Bendice al Señor, alma mía.
+{/bold}
+
+Todos los vivientes aguardan
+que les des de comer a su tiempo;
+les das el alimento y lo recogen,
+abres tu mano y se sacian de bienes.
+
+{bold}
+Bendice al Señor, alma mía.
+{/bold}
+
+Si retiras tu aliento, toda creatura muere
+y vuelve al polvo.
+Pero envías tu espíritu, que da vida,
+y renuevas el aspecto de la tierra.
+
+{bold}
+Bendice al Señor, alma mía.
+{/bold}
+`
+  },
+
+
   // TIEMPO ORDINARIO (1-8)
 
   // CUARESMA
@@ -558,4 +1091,4 @@ Señor, muéstranos tu favor y sálvanos.
   // SOLEMNIDADES
 
 ];
-// último id: sadv4C
+// último id: snav4C
