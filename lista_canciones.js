@@ -2000,10 +2000,10 @@ Para transformar, los [F]granos
 Que obte[C]nemos en [D]un trozo de [G]pan,
 Pan que es espe[C]ranza, de que [G7]tú esta[C]rás,
 [F]Pronto a nuestro [G]la-[C]do. [C7] _
-
+{bold}
 Porque [F]tú, ven[G]drás Señor,
 [Em]Te converti[Am]rás,
-En el [F]pan que [G]da la salva[C]ción. [C7] _ (x2)
+En el [F]pan que [G]da la salva[C]ción. [C7] _ (x2){/bold}
 
 Como espe[C]ramos, que [G7]venga,
 El [C]tiempo de la [F]uva en [G]el la[C]gar,
@@ -2012,9 +2012,9 @@ Que obte[C]nemos, en [D]vino de bond[G]ad,
 Vino que es cer[C]teza, de que [G7]Tú esta[C]rás,
 [F]Siempre a nuestro [G]la-[C]do. [C7]
 
-Porque [F]tú, ven[G]drás Señor,
+{bold}Porque [F]tú, ven[G]drás Señor,
 [Em]Te converti[Am]rás,
-en be[F]bida que [G]da la salva[C]ción. [C7](x2)
+en be[F]bida que [G]da la salva[C]ción. [C7](x2){/bold}
 
 Pan y [F]vino que [G]da la salva[C]ción.
 `
@@ -2301,12 +2301,12 @@ En el [C]ci[G]e[C]lo. (x2)`
 [Bm]Dios del [F#]Universo
 [D]llenos [E]están
 el [G]cielo y la [Em]tierra [C]de tu [A]gloria
-[D]Hossana, [A]hossana [G]hossana en el [A]cielo (x2)
+{bold}[D]Hossana, [A]hossana [G]hossana en el [A]cielo (x2){/bold}
 [Bm]Bendito el que [F#]viene
 [D]en el [E]nombre [G]del Se[Em]ñor
 [C]Del Se[A]ñor
-[D]Hossana, [A]hossana [G]hossana en el [A]cielo
-[D]Hossana, [A]hossana [G]hossana en el [Gm]cie[D]lo
+{bold}[D]Hossana, [A]hossana [G]hossana en el [A]cielo
+[D]Hossana, [A]hossana [G]hossana en el [Gm]cie[D]lo{/bold}
 `
   },
 
@@ -9613,7 +9613,7 @@ asómate a la ven[D]tana, veras al Niño [A]Dios. [D]
 y a [Cm]cada lado del [Gm]río
 crecen [Eb]árboles llenos de [D7]vida
 
-[Gm]//Ven Señor, [Eb]ven Señor
+{bold}[Gm]//Ven Señor, [Eb]ven Señor
 [Cm]ven [D7]Señor [Gm]Jesús.//
 [Gm]//Ven pronto, ven Señor
 [Eb]ven Señor, ven Se[F]ñor [Bb]Jesús//
@@ -9624,14 +9624,14 @@ El [Eb]Espíritu y la [F]Novia dicen [Bb]ven
 [Eb]Y que [F]todo el que escuche [Gm]diga ven
 y si [Cm]alguno tiene sed que [Gm]beba
 [F]del agua de [Bb]la vida
-Que el Se[Cm]ñor [Dm]gratuita[Gm]mente le dará
+Que el Se[Cm]ñor [Dm]gratuita[Gm]mente le dará{/bold}
 
-Yo soy el alfa y soy la omega
-yo soy el principio y fin
-mira que vengo muy pronto ya
-dice el Señor
-Dichosos todos aquellos
-que guardan mis palabras
+[Gm]Yo soy el alfa y [Cm]soy la omega
+yo [F]soy el principio y [Bb]fin [D7]
+[Gm]mira que vengo muy [Cm]pronto ya
+di[F]ce el Se[Bb]ñor
+Di[Cm]chosos todos aque[Gm]llos
+que gu[Eb]ardan mis pala[D7]bras
 `
   },
   {
@@ -9641,12 +9641,13 @@ que guardan mis palabras
     categoria: "navidad",
     tonoOriginal: "D",
     letra: `
-[D]El Rey ven[A]drá al ama[G]necer [A]y [Bm]luz triun[F#m]fante bri[G]lla[A]rá,
-[Bm]Su glo[F#m]ria cu[G]bri[A]rá el pa[D]ís [G]y el [A]gozo abunda[D]rá.
+{bold}[D]El Rey ven[A]drá al ama[G]necer [A]y [Bm]luz triun[F#m]fante bri[G]lla[A]rá,
+[Bm]Su glo[F#m]ria cu[G]bri[A]rá el pa[D]ís [G]y el [A]gozo abunda[D]rá.{/bold}
 
 [D]Ven, oh [A]ven, oh [G]Rey Je[A]sús. [Bm]Ven Em[F#m]manu[G]el. [A]
 [Bm]La Igle[F#m]sia te es[G]pera, [A]pronto [D]ven.
-[Bm]Oh ven Emma[A]nuel, [G]ven Emma[A]nu[D]el.
+[Bm]Oh ven Emma[A]nuel, {("ven" ad fine)}
+[G]ven Emma[A]nu[D]el.
 
 [D]No como un [A]niño como a[G]yer, [A]ya [Bm]no ven[F#m]drá a lu[G]char; [A]
 [Bm]Vendrá coro[F#m]nado de [G]esplen[A]dor: [D]Su [G]luz re[A]fulgi[D]rá.
@@ -9839,31 +9840,40 @@ Ven, Je[E7]sús, ven Se[A]ñor.
     categoria: "navidad",
     tonoOriginal: "F",
     letra: `
-[F]Ven Se[C]ñor, tu [Bb]pueblo te es[F]pera!
+{bold}[F]Ven Se[C]ñor, tu [Bb]pueblo te es[F]pera!
 [F]Ven Se[C]ñor, de [Bb]vida y ver[C]dad!
 [Dm]Llegará tu [Am]paz [Bb]a la tie[F/A]rra
-[Bb]por siempre tu [C]reinarás! [F] (2)
-
+[Bb]por siempre tu [C]reinarás! [F] {(x2)} {/bold} 
+{I estrofa}
 [Dm]Una voz clama: en el de[G]sierto [Bb]preparen la [A]senda al Se[Dm]ñor!
 [Dm]Tracen caminos claros y [G]rectos [Bb]que va a pa[A]sar nuestro [Dm]Dios!
 [Bb]Que se allanen colinas y [F]montes, [Bb]se rellenen valles y ba[C]rrancas
 [Bb]que se anuncie al [F]Señor y su [Gm]nombre que los hombres su [Bb]gloria ve[C]rán!
 
-[F]Ven Se[C]ñor, tu [Bb]pueblo te es[F]pera!... (2)
-
+{bold}[F]Ven Se[C]ñor, tu [Bb]pueblo te es[F]pera!
+[F]Ven Se[C]ñor, de [Bb]vida y ver[C]dad!
+[Dm]Llegará tu [Am]paz [Bb]a la tie[F/A]rra
+[Bb]por siempre tu [C]reinarás! [F] {(x2)} {/bold} 
+{II estrofa}
 [Dm]Con brazo firme y [G]poderoso, a su [Bb]pueblo a[A]compaña el Se[Dm]ñor
 [Dm]den la noticia con [G]fuerza y [Bb]gozo, a las [A]tribus del monte de [Dm]Sión
 [Bb]El Señor su rebaño a[F]pacienta, en su [Bb]mano lo cuida y pro[C]tege
 [Bb]de su pueblo pastor se re[F]vela, Que se [Bb]anuncie que pronto ven[C]drá!
 
-[F]Ven Se[C]ñor, tu [Bb]pueblo te es[F]pera!... (2)
-
+{bold}[F]Ven Se[C]ñor, tu [Bb]pueblo te es[F]pera!
+[F]Ven Se[C]ñor, de [Bb]vida y ver[C]dad!
+[Dm]Llegará tu [Am]paz [Bb]a la tie[F/A]rra
+[Bb]por siempre tu [C]reinarás! [F] {(x2)} {/bold} 
+{III estrofa}
 [Dm]Se había anunciado por los [G]profetas:, "[Bb]Vendrán de [A]Belén de Ju[Dm]dá,
 [Dm]y de la casa de [G]David [Bb]reina, el [A]niño que pronto ven[Dm]drá"
 [Bb]Arrepiéntanse y cambien su [F]vida, porque el [Bb]tiempo de Dios está [C]cerca
 [Bb]el Señor reinará con [F]justicia, y con [Bb]fuego los bauti[C]zará.
 
-[F]Ven Se[C]ñor, tu [Bb]pueblo te es[F]pera!... (2)
+{bold}[F]Ven Se[C]ñor, tu [Bb]pueblo te es[F]pera!
+[F]Ven Se[C]ñor, de [Bb]vida y ver[C]dad!
+[Dm]Llegará tu [Am]paz [Bb]a la tie[F/A]rra
+[Bb]por siempre tu [C]reinarás! [F] {(x2)} {/bold} 
 `
   },
   {
@@ -10067,11 +10077,11 @@ Porque hoy nace en tu corazón`
 [D]Jesús esta cerca, [E/G#]abre el [F#m]corazón
 [D]Espera confiado [E]en su a[A]mor.
 
-{coro}
+{bold}
 Cantemos con [D]júbi[E]lo y [F#m]honor
 en un pobre [D]pesebre nacerá el re[E]dentor
 Cantemos con [D]júbi[E]lo y [F#m]honor
-en un pobre [D]pesebre nace[E]rá el re[A]dentor
+en un pobre [D]pesebre nace[E]rá el re[A]dentor{/bold}
 
 {II vela}
 [A]Llega el gozo de Adviento
