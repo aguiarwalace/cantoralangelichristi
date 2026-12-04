@@ -365,6 +365,236 @@ Te alabamos, Señor.
 
   // CUARESMA
 
+  {
+    id: "scua1A",
+    titulo: "Salmo 50",
+    autor: "",
+    categoria: "cuaresma",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Misericordia, Señor, hemos pecado.
+{/bold}
+
+Por tu inmensa compasión y misericordia, Señor, apiádate de mí y
+olvida mis ofensas. Lávame bien de todos mis delitos
+y purifícame de mis pecados.
+
+{bold}
+Misericordia, Señor, hemos pecado.
+{/bold}
+
+Puesto que reconozco mis culpas,
+tengo siempre presentes mis pecados.
+Contra ti solo pequé, Señor,
+haciendo lo que a tus ojos era malo.
+
+{bold}
+Misericordia, Señor, hemos pecado.
+{/bold}
+
+Crea en mí, Señor, un corazón puro,
+un espíritu nuevo para cumplir tus mandamientos.
+No me arrojes, Señor, lejos de ti,
+ni retires de mí tu santo espíritu.
+
+{bold}
+Misericordia, Señor, hemos pecado.
+{/bold}
+
+Devuélveme tu salvación, que regocija,
+mantén en mí un alma generosa.
+Señor, abre mis labios
+y cantará mi boca tu alabanza.
+
+{bold}
+Misericordia, Señor, hemos pecado.
+{/bold}
+`
+  },
+
+  {
+    id: "scua2A",
+    titulo: "Salmo 32",
+    autor: "",
+    categoria: "cuaresma",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Señor, ten misericordia de nosotros.
+{/bold}
+
+Sincera es la palabra del Señor
+y todas sus acciones son leales.
+El ama la justicia y el derecho,
+la tierra llena está de sus bondades.
+
+{bold}
+Señor, ten misericordia de nosotros.
+{/bold}
+
+Cuida el Señor de aquellos que lo temen
+y en su bondad confían;
+los salva de la muerte
+y en épocas de hambre les da vida.
+
+{bold}
+Señor, ten misericordia de nosotros.
+{/bold}
+
+En el Señor está nuestra esperanza,
+pues él es nuestra ayuda y nuestro amparo.
+Muéstrate bondadoso con nosotros,
+puesto que en ti, Señor, hemos confiado.
+
+{bold}
+Señor, ten misericordia de nosotros.
+{/bold}
+`
+  },
+
+  {
+    id: "scua3A",
+    titulo: "Salmo 94",
+    autor: "",
+    categoria: "cuaresma",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Señor, que no seamos sordos a tu voz.
+{/bold}
+
+Vengan, lancemos vivas al Señor,
+aclamemos al Dios que nos salva.
+Acerquémonos a él, llenos de júbilo,
+y démosle gracias.
+
+{bold}
+Señor, que no seamos sordos a tu voz.
+{/bold}
+
+Vengan, y puestos de rodillas,
+adoremos y bendigamos al Señor, que nos hizo,
+pues él es nuestro Dios y nosotros, su pueblo;
+él es nuestro pastor y nosotros, sus ovejas.
+
+{bold}
+Señor, que no seamos sordos a tu voz.
+{/bold}
+
+Hagámosle caso al Señor, que nos dice:
+«No endurezcan su corazón,
+como el día de la rebelión en el desierto,
+cuando sus padres dudaron de mí,
+aunque habían visto mis obras».
+
+{bold}
+Señor, que no seamos sordos a tu voz.
+{/bold}
+`
+  },
+
+  {
+    id: "scua4A",
+    titulo: "Salmo 22",
+    autor: "",
+    categoria: "cuaresma",
+    tonoOriginal: "",
+    letra: `
+{bold}
+El Señor es mi pastor, nada me faltará.
+{/bold}
+
+El Señor es mi pastor, nada me falta;
+en verdes praderas me hace reposar
+y hacia fuentes tranquilas me conduce
+para reparar mis fuerzas.
+
+{bold}
+El Señor es mi pastor, nada me faltará.
+{/bold}
+
+Por ser un Dios fiel a sus promesas,
+me guía por el sendero recto;
+así, aunque camine por cañadas oscuras,
+nada temo, porque tú estás conmigo.
+Tu vara y tu cayado me dan seguridad.
+
+{bold}
+El Señor es mi pastor, nada me faltará.
+{/bold}
+
+Tú mismo me preparas la mesa,
+a despecho de mis adversarios;
+me unges la cabeza con perfume
+y llenas mi copa hasta los bordes.
+
+{bold}
+El Señor es mi pastor, nada me faltará.
+{/bold}
+
+Tu bondad y tu misericordia me acompañarán
+todos los días de mi vida;
+y viviré en la casa del Señor
+por años sin término.
+
+{bold}
+El Señor es mi pastor, nada me faltará.
+{/bold}
+`
+  },
+
+  {
+    id: "scua5A",
+    titulo: "Salmo 129",
+    autor: "",
+    categoria: "cuaresma",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Perdónanos, Señor, y viviremos.
+{/bold}
+
+Desde el abismo de mis pecados clamo a ti;
+Señor, escucha mi clamor;
+que estén atentos tus oídos
+a mi voz suplicante.
+
+{bold}
+Perdónanos, Señor, y viviremos.
+{/bold}
+
+Si conservaras el recuerdo de las culpas,
+¿quién habría, Señor, que se salvara?
+Pero de ti procede el perdón,
+por eso con amor te veneramos.
+
+{bold}
+Perdónanos, Señor, y viviremos.
+{/bold}
+
+Confío en el Señor,
+mi alma espera y confía en su palabra;
+mi alma aguarda al Señor,
+mucho más que a la aurora el centinela.
+
+{bold}
+Perdónanos, Señor, y viviremos.
+{/bold}
+
+Como aguarda a la aurora el centinela,
+aguarda Israel al Señor,
+porque del Señor viene la misericordia
+y la abundancia de la redención,
+y él redimirá a su pueblo de todas sus iniquidades.
+
+{bold}
+Perdónanos, Señor, y viviremos.
+{/bold}
+`
+  },
+
+
   // SEMANA SANTA / PASCUA
 
   // TIEMPO PASCUAL
@@ -716,6 +946,224 @@ Te alabamos, Señor.
   // TIEMPO ORDINARIO (1-8)
 
   // CUARESMA
+
+  {
+    id: "scua1B",
+    titulo: "Salmo 24",
+    autor: "",
+    categoria: "cuaresma",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Descúbrenos, Señor, tus caminos.
+{/bold}
+
+Descúbrenos, Señor, tus caminos,
+guíanos con la verdad de tu doctrina.
+Tú eres nuestro Dios y salvador
+y tenemos en ti nuestra esperanza.
+
+{bold}
+Descúbrenos, Señor, tus caminos.
+{/bold}
+
+Acuérdate, Señor,
+que son eternos tu amor y tu ternura.
+Según ese amor y esa ternura,
+acuérdate de nosotros.
+
+{bold}
+Descúbrenos, Señor, tus caminos.
+{/bold}
+
+Porque el Señor es recto y bondadoso,
+indica a los pecadores el sendero,
+guía por la senda recta a los humildes
+y descubre a los pobres sus caminos.
+
+{bold}
+Descúbrenos, Señor, tus caminos.
+{/bold}
+`
+  },
+
+  {
+    id: "scua2B",
+    titulo: "Salmo 115",
+    autor: "",
+    categoria: "cuaresma",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Siempre confiaré en el Señor.
+{/bold}
+
+Aun abrumado de desgracias,
+siempre confié en Dios.
+A los ojos del Señor es muy penoso
+que mueran sus amigos.
+
+{bold}
+Siempre confiaré en el Señor.
+{/bold}
+
+De la muerte, Señor, me has librado,
+a mí, tu esclavo e hijo de tu esclava.
+Te ofreceré con gratitud un sacrificio
+e invocaré tu nombre.
+
+{bold}
+Siempre confiaré en el Señor.
+{/bold}
+
+Cumpliré mis promesas al Señor
+ante todo su pueblo,
+en medio de su templo santo,
+que está en Jerusalén.
+
+{bold}
+Siempre confiaré en el Señor.
+{/bold}
+`
+  },
+
+  {
+    id: "scua3B",
+    titulo: "Salmo 18",
+    autor: "",
+    categoria: "cuaresma",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Tú tienes, Señor, palabras de vida eterna.
+{/bold}
+
+La ley del Señor es perfecta del todo
+y reconforta el alma;
+inmutables son las palabras del Señor
+y hacen sabio al sencillo.
+
+{bold}
+Tú tienes, Señor, palabras de vida eterna.
+{/bold}
+
+En los mandamientos del Señor
+hay rectitud y alegría para el corazón;
+son luz los preceptos del Señor
+para alumbrar el camino.
+
+{bold}
+Tú tienes, Señor, palabras de vida eterna.
+{/bold}
+
+La voluntad de Dios es santa
+y para siempre estable;
+los mandamientos del Señor son verdaderos
+y enteramente justos.
+
+{bold}
+Tú tienes, Señor, palabras de vida eterna.
+{/bold}
+
+Que te sean gratas las palabras de mi boca
+y los anhelos de mi corazón.
+Haz, Señor, que siempre te busque,
+pues eres mi refugio y salvación.
+
+{bold}
+Tú tienes, Señor, palabras de vida eterna.
+{/bold}
+`
+  },
+
+  {
+    id: "scua4B",
+    titulo: "Salmo 136",
+    autor: "",
+    categoria: "cuaresma",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Tu recuerdo, Señor, es mi alegría.
+{/bold}
+
+Junto a los ríos de Babilonia
+nos sentábamos a llorar de nostalgia;
+de los sauces que estaban en la orilla
+colgamos nuestras arpas.
+
+{bold}
+Tu recuerdo, Señor, es mi alegría.
+{/bold}
+
+Aquellos que cautivos nos tenían
+pidieron que cantáramos.
+Decían los opresores:
+«Algún cantar de Sión, alegres, cántennos».
+
+{bold}
+Tu recuerdo, Señor, es mi alegría.
+{/bold}
+
+Pero, ¿cómo podríamos cantar
+un himno al Señor en tierra extraña?
+¡Que la mano derecha se me seque,
+si de ti, Jerusalén, yo me olvidara!
+
+{bold}
+Tu recuerdo, Señor, es mi alegría.
+{/bold}
+
+¡Que se me pegue al paladar la lengua,
+Jerusalén, si no te recordara,
+o si, fuera de ti,
+alguna otra alegría yo buscara!
+
+{bold}
+Tu recuerdo, Señor, es mi alegría.
+{/bold}
+`
+  },
+
+  {
+    id: "scua5B",
+    titulo: "Salmo 50",
+    autor: "",
+    categoria: "cuaresma",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Crea en mí, Señor, un corazón puro.
+{/bold}
+
+Por tu inmensa compasión y misericordia, Señor, apiádate de mí y
+olvida mis ofensas. Lávame bien de todos mis delitos
+y purifícame de mis pecados.
+
+{bold}
+Crea en mí, Señor, un corazón puro.
+{/bold}
+
+Crea en mí, Señor, un corazón puro,
+un espíritu nuevo para cumplir tus mandamientos.
+No me arrojes, Señor, lejos de ti,
+ni retires de mí tu santo espíritu.
+
+{bold}
+Crea en mí, Señor, un corazón puro.
+{/bold}
+
+Devuélveme tu salvación, que regocija,
+y mantén en mí un alma generosa.
+Enseñaré a los descarriados tus caminos
+y volverán a ti los pecadores.
+
+{bold}
+Crea en mí, Señor, un corazón puro.
+{/bold}
+`
+  },
+
 
   // SEMANA SANTA / PASCUA
 
@@ -1082,6 +1530,243 @@ Bendice al Señor, alma mía.
 
   // CUARESMA
 
+  {
+    id: "scua1C",
+    titulo: "Salmo 90",
+    autor: "",
+    categoria: "cuaresma",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Tú eres mi Dios y en ti confío.
+{/bold}
+
+Tú, que vives al amparo del Altísimo
+y descansas a la sombra del todopoderoso,
+dile al Señor: «Tú eres mi refugio y fortaleza;
+tú eres mi Dios y en ti confío».
+
+{bold}
+Tú eres mi Dios y en ti confío.
+{/bold}
+
+No te sucederá desgracia alguna,
+ninguna calamidad caerá sobre tu casa,
+pues el Señor ha dado a sus ángeles
+la orden de protegerte a donde quiera que vayas.
+
+{bold}
+Tú eres mi Dios y en ti confío.
+{/bold}
+
+Los ángeles de Dios te llevarán en brazos
+para que no te tropieces con las piedras,
+podrás pisar los escorpiones y las víboras
+y dominar las fieras.
+
+{bold}
+Tú eres mi Dios y en ti confío.
+{/bold}
+
+«Puesto que tú me conoces y me amas,
+dice el Señor, yo te libraré y te pondré a salvo.
+Cuando tú me invoques, yo te escucharé,
+y en tus angustias estaré contigo,
+te libraré de ellas y te colmaré de honores».
+
+{bold}
+Tú eres mi Dios y en ti confío.
+{/bold}
+`
+  },
+
+  {
+    id: "scua2C",
+    titulo: "Salmo 26",
+    autor: "",
+    categoria: "cuaresma",
+    tonoOriginal: "",
+    letra: `
+{bold}
+El Señor es mi luz y mi salvación.
+{/bold}
+
+El Señor es mi luz y mi salvación,
+¿a quién voy a tenerle miedo?
+El Señor es la defensa de mi vida,
+¿quién podrá hacerme temblar?
+
+{bold}
+El Señor es mi luz y mi salvación.
+{/bold}
+
+Oye, Señor, mi voz y mis clamores
+y tenme compasión;
+el corazón me dice que te busque
+y buscándote estoy.
+
+{bold}
+El Señor es mi luz y mi salvación.
+{/bold}
+
+No rechaces con cólera a tu siervo,
+tú eres mi único auxilio;
+no me abandones ni me dejes solo,
+Dios y salvador mío.
+
+{bold}
+El Señor es mi luz y mi salvación.
+{/bold}
+
+La bondad del Señor espero
+ver en esta misma vida.
+Ármate de valor y fortaleza
+y en el Señor confía.
+
+{bold}
+El Señor es mi luz y mi salvación.
+{/bold}
+`
+  },
+
+  {
+    id: "scua3C",
+    titulo: "Salmo 102",
+    autor: "",
+    categoria: "cuaresma",
+    tonoOriginal: "",
+    letra: `
+{bold}
+El Señor es compasivo y misericordioso.
+{/bold}
+
+Bendice al Señor, alma mía,
+que todo mi ser bendiga su santo nombre.
+Bendice al Señor, alma mía,
+y no te olvides de sus beneficios.
+
+{bold}
+El Señor es compasivo y misericordioso.
+{/bold}
+
+El Señor perdona tus pecados
+y cura tus enfermedades;
+él rescata tu vida del sepulcro
+y te colma de amor y de ternura.
+
+{bold}
+El Señor es compasivo y misericordioso.
+{/bold}
+
+El Señor hace justicia
+y le da la razón al oprimido.
+A Moisés le mostró su bondad,
+y sus prodigios al pueblo de Israel.
+
+{bold}
+El Señor es compasivo y misericordioso.
+{/bold}
+
+El Señor es compasivo y misericordioso,
+lento para enojarse y generoso para perdonar.
+Como desde la tierra hasta el cielo,
+así es de grande su misericordia.
+
+{bold}
+El Señor es compasivo y misericordioso.
+{/bold}
+`
+  },
+
+  {
+    id: "scua4C",
+    titulo: "Salmo 33",
+    autor: "",
+    categoria: "cuaresma",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Haz la prueba y verás qué bueno es el Señor.
+{/bold}
+
+Bendeciré al Señor a todas horas,
+no cesará mi boca de alabarlo.
+Yo me siento orgulloso del Señor,
+que se alegre su pueblo al escucharlo.
+
+{bold}
+Haz la prueba y verás qué bueno es el Señor.
+{/bold}
+
+Proclamemos la grandeza del Señor
+y alabemos todos juntos su poder.
+Cuando acudí al Señor, me hizo caso
+y me libró de todos mis temores.
+
+{bold}
+Haz la prueba y verás qué bueno es el Señor.
+{/bold}
+
+Confía en el Señor y saltarás de gusto,
+jamás te sentirás decepcionado,
+porque el Señor escucha el clamor de los pobres
+y los libra de todas sus angustias.
+
+{bold}
+Haz la prueba y verás qué bueno es el Señor.
+{/bold}
+`
+  },
+
+  {
+    id: "scua5C",
+    titulo: "Salmo 125",
+    autor: "",
+    categoria: "cuaresma",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Grandes cosas has hecho por nosotros, Señor.
+{/bold}
+
+Cuando el Señor nos hizo volver del cautiverio,
+creíamos soñar;
+entonces no cesaba de reír nuestra boca,
+ni se cansaba entonces la lengua de cantar.
+
+{bold}
+Grandes cosas has hecho por nosotros, Señor.
+{/bold}
+
+Aun los mismos paganos con asombro decían:
+«¡Grandes cosas ha hecho por ellos el Señor!»
+Y estábamos alegres,
+pues ha hecho grandes cosas por su pueblo el Señor.
+
+{bold}
+Grandes cosas has hecho por nosotros, Señor.
+{/bold}
+
+Como cambian los ríos la suerte del desierto,
+cambia también ahora nuestra suerte, Señor,
+y entre gritos de júbilo cosecharán
+aquellos que siembran con dolor.
+
+{bold}
+Grandes cosas has hecho por nosotros, Señor.
+{/bold}
+
+Al ir, iban llorando, cargando la semilla;
+al regresar, cantando
+vendrán con sus gavillas.
+
+{bold}
+Grandes cosas has hecho por nosotros, Señor.
+{/bold}
+`
+  },
+
+
   // SEMANA SANTA / PASCUA
 
   // TIEMPO PASCUAL
@@ -1091,4 +1776,4 @@ Bendice al Señor, alma mía.
   // SOLEMNIDADES
 
 ];
-// último id: snav4C
+// último id: scua5C
