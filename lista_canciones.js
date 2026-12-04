@@ -10075,8 +10075,7 @@ Porque hoy nace en tu corazón`
 [A]Llega el gozo de Adviento
 [D]la primera llama está ar[E]diendo
 [D]Jesús esta cerca, [E/G#]abre el [F#m]corazón
-[D]Espera confiado [E]en su a[A]mor.
-
+[D]Espera confiado [E]en su a[A]mor.[A7]
 {bold}
 Cantemos con [D]júbi[E]lo y [F#m]honor
 en un pobre [D]pesebre nacerá el re[E]dentor
@@ -10087,7 +10086,12 @@ en un pobre [D]pesebre nace[E]rá el re[A]dentor{/bold}
 [A]Llega el gozo de Adviento
 [D]la segunda llama está ar[E]diendo
 [D]Jesús esta cerca, nos [E/G#]trae su [F#m]paz
-[D]Al mundo per[E]dón le da[A]rá.`
+[D]Al mundo per[E]dón le da[A]rá.[A7]
+{bold}
+Cantemos con [D]júbi[E]lo y [F#m]honor
+en un pobre [D]pesebre nacerá el re[E]dentor
+Cantemos con [D]júbi[E]lo y [F#m]honor
+en un pobre [D]pesebre nace[E]rá el re[A]dentor{/bold}`
   },
   {
     id: 436,
@@ -10965,7 +10969,7 @@ Le[G]vántate y [C]anda. [Am] [F] [G]
 
 [C]Hazme bendi[F]ción para cual[G]quiera
 [C]no me impor[F]ta sangrar, so[G]lo quiero que
-[C]que tu amor[F]sin limites,que [G] tu sed nos sane
+[C]que tu amor [F]sin limites,que [G] tu sed nos sane
 [C]Úsame para tr[F]er hoy tu ter[G]nura
 
 Qu[C]e mi[F]s ojos vean[G] todo belleza [E] 
@@ -11784,10 +11788,10 @@ E-9-9---------------- 2x}
 [A] [D#m7(5b)] [G#m7-]\n
 [C#m] [B] [E] [A] [D#m7(5b)] [G#m7]
 
-[C#m]El Señor es [B]mi[E] pas[A]tor [D#m7(5b)] [G#m7] 
+{bold}[C#m]El Señor es [B]mi[E] pas[A]tor [D#m7(5b)] [G#m7] 
 [C#m]Y nada me [B]fal[E]ta[A]rá  [D#m7(5b)] [G#m7] 
 A las [C#m]aguas tranquilas [B]me[E] con[A]duce  [D#m7(5b)] [G#m7] 
-[C#m]Y en verdes pastos me [B]hace re[E]pos[A]ar. [D#m7(5b)] [G#m7] \n 
+[C#m]Y en verdes pastos me [B]hace re[E]pos[A]ar. [D#m7(5b)] [G#m7]{/bold} \n 
 
 [C#m]Pero soy débil,
 [B]Incrédulo.
@@ -11799,10 +11803,10 @@ A las [C#m]aguas tranquilas [B]me[E] con[A]duce  [D#m7(5b)] [G#m7]
 [A]Mi a[Am]mor\n
 
 [C#m] [B] [E] [A] [D#m7(5b)] [G#m7]\n 
-[C#m]El Señor es [B]mi[E] pas[A]tor [D#m7(5b)] [G#m7] 
+{bold}[C#m]El Señor es [B]mi[E] pas[A]tor [D#m7(5b)] [G#m7] 
 [C#m]Y nada me [B]fal[E]ta[A]rá  [D#m7(5b)] [G#m7] 
 A las [C#m]aguas tranquilas [B]me[E] con[A]duce  [D#m7(5b)] [G#m7] 
-[C#m]Y en verdes pastos me hace re[G#m7]posar. [D#m7(5b)] [G#m7] \n 
+[C#m]Y en verdes pastos me hace re[G#m7]posar. [D#m7(5b)] [G#m7] {/bold}\n 
 
 [C#m]Haz más grande
 [B]Mi fe en ti 
@@ -11813,11 +11817,11 @@ A las [C#m]aguas tranquilas [B]me[E] con[A]duce  [D#m7(5b)] [G#m7]
 [F#m7]solo Tú eres
 [A]Mi Se[Am]ñor.
 
-[C#m] [B] [E] [A] [D#m7(5b)] [G#m7][(2x)]\n 
+{bold}[C#m] [B] [E] [A] [D#m7(5b)] [G#m7][(2x)]\n 
 [C#m]El Señor es [B]mi[E] pas[A]tor [D#m7(5b)] [G#m7] 
 [C#m]Y nada me [B]fal[E]ta[A]rá  [D#m7(5b)] [G#m7] 
 A las [C#m]aguas tranquilas [B]me[E] con[A]duce  [D#m7(5b)] [G#m7] 
-[C#m]Y en verdes pastos me hace re[G#m7]posar. [D#m7(5b)] [G#m7] \n 
+[C#m]Y en verdes pastos me hace re[G#m7]posar. [D#m7(5b)] [G#m7] {/bold}\n 
 
 [C#m] [B] [E] [A] [D#m7(5b)] [G#m7][(2x)]
 {riff bajo}
@@ -11842,8 +11846,9 @@ A por[Dm]tarme [D7(4/9)]bien
 A re[Dm]zar a [D7(4/9)]Dios
 Y a la [Dm]Virgen tam[D7(4/9)]bién.\n
 
-[Dm]Laiá laiá laiá [A]uh
+{bold}[Dm]Laiá laiá laiá [A]uh
 [Dm]Laiá [D7(4/9)] [A]\n
+{/bold}
 
 2. [Dm]Cantaré a [D7(4/9)]Cristo
 A [Dm]Él mi ala[D7(4/9)]banza
@@ -11923,7 +11928,7 @@ tú has visto lo que escondí.\n
 Y si caigo, no dejes que tro[C]piecen por mi error,
 no dejes que se aver[G]güencen los que esperan tu amor.\n
 {Coro, apoyo todos} [Em] [C] [G] [D] 
-Estoy cansado de gritar,
+{bold}Estoy cansado de gritar,
 y mi alma se desgasta en soledad.
 Pero sigo aquí, hablando con el cielo gris,
 esperando que me vengas a salvar.
@@ -11936,7 +11941,7 @@ Sé que tú me ves, aunque nadie más lo haga,
 tú sabes cuánto duele esperar.
 {Kike}
 Por tu amor inmenso, por tu fidelidad…
-Oh Dios… sálvame ya.
+Oh Dios… sálvame ya.{/bold}
     `
 },
 {
@@ -11959,34 +11964,39 @@ Que seguirte a [C/E]ti
 Todo mal [Em7]ha de arreg[A]lar\n
 
 {coro}
-Mis [G]manos, mi [A]voz, mi [D]ser
+{bold}Mis [G]manos, mi [A]voz, mi [D]ser
 Quieren obrar con [Bm]amor 
 Haz conmigo tu [G]reino crecer
 Todo es [C/E]tuyo Señor[A]
-Todo es tuyo Señor[D]\n
-
+Todo es tuyo Señor[D]{/bold}\n
+  
 [D]Tómalo todo [Bm]Señor 
 Yo solo quiero [G]servir
 Ser instrumento de [C/E]amor
 Para [Em7]ti yo quiero [A]vivir\n
 
 {coro}
-Mis [G]manos, mi [A]voz, mi [D]ser
+{bold}Mis [G]manos, mi [A]voz, mi [D]ser
 Quieren obrar con [Bm]amor 
 Haz conmigo tu [G]reino crecer
 Todo es [C/E]tuyo Señor[A]
-Todo es tuyo Señor[D]\n
+Todo es tuyo Señor[D]{/bold}\n
+  
+[D]Tómalo todo [Bm]Señor 
+Yo solo quiero [G]servir
+Ser instrumento de [C/E]amor
+Para [Em7]ti yo quiero [A]vivir\n
 
 {puente}
 [Bm]Hazme llegar a quien ne[G]cesite tu [A]amor
 [Bm]Qué la esperanza siempre es[G]té en ti [A]Señor\n
 
 {cor}
-Mis [G]manos, mi [A]voz, mi [D]ser
+{bold}Mis [G]manos, mi [A]voz, mi [D]ser
 Quieren obrar con [Bm]amor 
 Haz conmigo tu [G]reino crecer
 Todo es [C/E]tuyo Señor[A]
-[G]Todo es tuyo Señor[A]\n
+[G]Todo es tuyo Señor[A]{/bold}\n
 [G]Todo es tuyo Señor[A] [D]
 {final:}[G][A][D]`
 },
