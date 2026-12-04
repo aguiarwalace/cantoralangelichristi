@@ -552,3 +552,8 @@ body.dark-mode .dash-info p {
 .linea-bold .palabra-texto {
   font-weight: 700; /* Negrita para las líneas del estribillo */
 }
+
+/* Comentario dentro de una línea de letra: mismo tamaño que la indicación de bloque */
+.palabra-texto > .indicacion-texto {
+  font-size: 1.125em;
+}

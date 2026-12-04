@@ -212,12 +212,32 @@ function formatearAcordesEnLetra(letraRaw, semitonos, escalaElegida) {
         .replace(/\{bold\}/g, '\n@@BOLD-OPEN@@\n')
         .replace(/\{\/bold\}/g, '\n@@BOLD-CLOSE@@\n');
 
-    // 1. Converte blocos entre { } em linhas com a classe "linea-bloque-indicacion"
-    textoProcesado = textoProcesado.replace(/\{([\s\S]*?)\}/g, (match, contenido) => {
-        const lineasBloque = contenido.split('\n');
-        return lineasBloque.map(linea => {
-            return `<div class="linea-bloque-indicacion"><span class="indicacion-texto">${linea}</span></div>`;
-        }).join('\n');
+    // 1. Converte blocos entre { } em linhas com a classe "linea-bloque-indicacion".
+    //    Un bloque { } que ocupa toda la línea se convierte en una línea de
+    //    indicación (comportamiento actual). Un { } dentro de una línea de
+    //    letra (por ejemplo, un comentario al final del verso) se sustituye
+    //    por un marcador que se reemplaza al final: así los acordes de esa
+    //    línea siguen encima de las palabras en lugar de caer a la línea
+    //    como acordes en línea.
+    const indicacionesInline = [];
+    textoProcesado = textoProcesado.replace(/\{([\s\S]*?)\}/g, (match, contenido, offset, cadena) => {
+        const inicioLinea = cadena.lastIndexOf('\n', offset - 1) + 1;
+        const antes = cadena.slice(inicioLinea, offset).trim() === '';
+        const fimLinea = cadena.indexOf('\n', offset + match.length);
+        const depois = cadena.slice(offset + match.length, fimLinea === -1 ? cadena.length : fimLinea).trim() === '';
+        if (antes && depois) {
+            const lineasBloque = contenido.split('\n');
+            return lineasBloque.map(linea => {
+                return `<div class="linea-bloque-indicacion"><span class="indicacion-texto">${linea}</span></div>`;
+            }).join('\n');
+        }
+        const indice = indicacionesInline.length;
+        const contenidoTranspuesto = contenido.replace(/\[([^\]]+)\]/g, (m, acordeLimpio) => {
+            const acordeTranspuesto = trasponerAcorde(acordeLimpio, semitonos, escalaElegida);
+            return `<span class="acorde-texto inline-acorde">${acordeTranspuesto}</span>`;
+        });
+        indicacionesInline.push(`<span class="indicacion-texto">${contenidoTranspuesto}</span>`);
+        return `@@INDICACION-${indice}@@`;
     });
 
     const lineas = textoProcesado.trim().split('\n');
@@ -292,6 +312,11 @@ function formatearAcordesEnLetra(letraRaw, semitonos, escalaElegida) {
         });
 
         htmlFinal += '</div>';
+    });
+
+    // Sustituye los marcadores de comentarios en línea por sus spans.
+    indicacionesInline.forEach((html, indice) => {
+        htmlFinal = htmlFinal.split(`@@INDICACION-${indice}@@`).join(html);
     });
 
     htmlFinal += '</div>';
