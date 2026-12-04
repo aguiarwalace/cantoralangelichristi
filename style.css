@@ -545,3 +545,10 @@ body.dark-mode .dash-info p {
   display: inline; /* Garantiza que se mantenga exactamente en el mismo nivel del texto */
   white-space: pre; /* Mantiene exactamente los espacios y guiones */
 }
+
+/* =======================================================
+   ESTILO PARA ESTROFAS EN NEGRITA {bold} ... {/bold}
+   ======================================================= */
+.linea-bold .palabra-texto {
+  font-weight: 700; /* Negrita para las líneas del estribillo */
+}
