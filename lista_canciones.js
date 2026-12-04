@@ -604,11 +604,11 @@ Intro:
     categoria: "entrada, biblia",
     tonoOriginal: "D",
     letra: `
-{coro}
+{coro}{bold}
 [D]Tu Palabra [D7]me da [G]vid[F#m]a
 Con[D]fío en [Bm]Ti Señ[Em]or[A7]
 [D]Tu Pa[D7]labra es e[G]ter[F#m]na
-En [Bm]ella es[A7]perar[D]é.
+En [Bm]ella es[A7]perar[D]é.{/bold}
 
 1. Di[D]choso el que con v[A7]ida inta[D]chable
 Ca[A7]mina en la ley del Se[D]ñor
@@ -2324,9 +2324,9 @@ A ti Dios Padre [C]omnipotente
 En la uni[Em9]dad del Espíritu [C]Santo
 Todo honor y toda [B7]gloria
 Por los siglos de los siglos[B7]
-{coro}
+{coro}{bold}
 [Em9]Amen, [C9]Amen, [G]Amen [D]Amen [D#dim]
-[Em9]Amen, [C9]Amen, [G]Amen [D]Amen [D#dim] [Em9]
+[Em9]Amen, [C9]Amen, [G]Amen [D]Amen [D#dim] [Em9]{/bold}
 `
   },
    // --- SECCIÓN: CANTOS DE Padre Nuestro ---
@@ -5093,7 +5093,7 @@ En la t[D]ierra por su [F#m7]reino
 trabaja[E]ré
 
 
-{coro}
+{coro}{bold}
 Porque Je[A]sús es el [D]Rey
 El Rey de mi [A]vida
 Él es mi cam[Bm]ino, consuelo y ver[G]dad
@@ -5101,7 +5101,7 @@ Quien sana toda her[E]ida.[A]
 Jes[A/C#]ús es el R[D]ey
 Y reina por s[A]iempre
 en aquel cora[Bm]zón que se abre a su am[G]or
-y en Él perma[A]nece.
+y en Él perma[A]nece.{/bold}
 
 {intrumental}
 [D] [A]
@@ -5110,7 +5110,7 @@ en c[D]ada coraz[A]ón
 que tan s[D]olo neces[F#m]ite
 un poco de am[E]or
 
-{coro}
+{coro}{bold}
 Porque Je[A]sús es el [D]Rey
 El Rey de mi [A]vida
 Él es mi cam[Bm]ino, consuelo y ver[G]dad
@@ -5118,12 +5118,12 @@ Quien sana toda her[E]ida.[A]
 Jes[A/C#]ús es el R[D]ey
 Y reina por s[A]iempre
 en aquel cora[Bm]zón que se abre a su am[G]or
-y en Él perma[A]nece.
+y en Él perma[A]nece.{/bold}
 
 [D]Je[A]sú[D]s [A]es el Rey
 No hay otro como Él
 
-{coro}
+{coro}{bold}
 Porque Je[A]sús es el [D]Rey
 El Rey de mi [A]vida
 Él es mi cam[Bm]ino, consuelo y ver[G]dad
@@ -5131,7 +5131,7 @@ Quien sana toda her[E]ida. [A]
 Jes[A/C#]ús es el R[D]ey
 Y reina por s[A]iempre
 en aquel cora[Bm]zón que se abre a su am[G]or
-y en Él perma[A]nece.
+y en Él perma[A]nece.{/bold}
 
 {final}
 [D] [A]`
@@ -6373,9 +6373,9 @@ ven y quédate, Se[C]ñor.
 [D] te rindo hoy mi ser y mi cora[G]zón.
 [Bm] No hay [A] lugar mejor [G] que a tus [D] pies Señor,
 [D] en ti encuentro [A] paz, encuentro amor.
-{coro}
+{coro}{bold}
 [Bm] Recibe mi [G] corazón, [D] Jesús mi buen pas[A]tor,
-[Bm] recibe mi o[G]ración, te [D] entrego hoy mi [A] corazón.
+[Bm] recibe mi o[G]ración, te [D] entrego hoy mi [A] corazón.{/bold}
 {da capo}
 {coro 3x}
 [D] En la intimidad de tu pre[G]sencia.
@@ -7775,12 +7775,12 @@ letra: `
 [Dm]Irás donde te [Am]envíe lo que te 
 [E7]mande [Am]proclamarás.
  
-{Coro}
+{Coro}{bold}
 [Am]Tengo que gritar, [C]tengo que arriesgar. 
 [G]¡Ay de mí si no lo [C]hago!
 [G]¿Cómo [Am]escapar de tí?, 
 [G]¿cómo no [Am]hablar?, 
-[E7]¡si tu voz me quema [Am]dentro! [(bis)]
+[E7]¡si tu voz me quema [Am]dentro! [(bis)]{/bold}
 
 {Verse}
 [Am]No temas [C]arriesgarte porque 
@@ -7809,12 +7809,12 @@ letra: `
 [Dm]Es hora de [Am]luchar porque mi 
 [E7]pueblo sufriendo [Am]está.
 
-{Coro}
+{Coro}{bold}
 [Am]Tengo que gritar, [C]tengo que arriesgar. 
 [G]¡Ay de mí si no lo [C]hago!
 [G]¿Cómo [Am]escapar de tí?, 
 [G]¿cómo no [Am]hablar?, 
-[E7]¡si tu voz me quema [Am]dentro! [(bis)]
+[E7]¡si tu voz me quema [Am]dentro! [(bis)]{/bold}
 `
 },
 {
@@ -7897,13 +7897,12 @@ defe[C]nderan la ve[D]rdad
 y n[G]o les se[D]ra arreb[Em]atado
 el [C]fuego que en su sangre e[D]sta
 
-{coro}
+{coro}{bold}
 Viva Cristo [G]Rey, Viva Cr[D]isto R[Em]ey
 el g[C]rito de guerra que enci[D]ende la tierr[G]aaaaa
 Viva Cr[D]isto R[Em]ey, nue[C]stro soberano Se[D]ñor,
 nu[C]estro capitan y ca[D]mpeon,
-  C        D               G  D C D (x2)
-pelear por el, es todo un honor
+pele[C]ar por [D]Él, es todo un ho[G]nor[D][C][D]{2x}{/bold}
 
 sabemos que esta batalla no es facil
 y muchos se acobardaran
@@ -7954,12 +7953,12 @@ Con lo que [Bm]vivimos vos y yo
 Con lo que [Bm]vivimos vos y yo
 [C]No se comparan
 
-{coro}
+{coro}{bold}
 [G]Regalo del [C]cielo
 [G]Luz de mis [C]ojos
 [Em]Gracias le [Bm]doy a [C]Dios
 Porque [Am]sos vos
-Una [D]prueba de su [G]amor
+Una [D]prueba de su [G]amor{/bold}
 
 Estrofa 2:
 [Em]En los días más felices
@@ -7969,19 +7968,19 @@ Estrofa 2:
 [Bm]Hacia el Cielo vos y yo
 [C]Juntos [D]iremos
 
-{coro}
+{coro}{bold}
 [G]Regalo del [C]cielo
 [G]Luz de mis [C]ojos
 [Em]Gracias le [Bm]doy a [C]Dios
 Porque [Am]sos vos
-Una [D]prueba de su [G]amor
+Una [D]prueba de su [G]amor{/bold}
 
-{coro}
+{coro}{bold}
 [G]Regalo del [C]cielo
 [G]Luz de mis [C]ojos
 [Em]Gracias le [Bm]doy a [C]Dios
 Porque [Am]sos vos
-Una [D]prueba de su [G]amor
+Una [D]prueba de su [G]amor{/bold}
 
 {final:}
 [Em]Gracias le [Bm]doy a [C]Dios
@@ -10104,40 +10103,40 @@ en un pobre [D]pesebre nace[E]rá el re[A]dentor{/bold}`
 [G]Se acerca ya el tiempo de sal[Am]vación,
 [C]abre las puertas [G]de tu cora[C]zón.
 
-{coro}
+{coro}{bold}
 [C]CANTEN CON [G]GOZO, CON I[Am]LUSIÓN
-[F]YA SE A[G]CERCA EL SE[C]ÑOR.
+[F]YA SE A[G]CERCA EL SE[C]ÑOR.{/bold}
 
 [C]Os anunciamos el [G]gozo de Ad[Am]viento,
 [C]con la segunda [G]llama ar[C]diendo.
 [G]Dios Padre en su gloria nos [Am]muestra su amor,
 [C]abre tu alma a [G]Jesús, Salva[C]dor.
 
-{coro}
+{coro}{bold}
 [C]CANTEN CON [G]GOZO, CON I[Am]LUSIÓN
-[F]YA SE A[G]CERCA EL SE[C]ÑOR.
+[F]YA SE A[G]CERCA EL SE[C]ÑOR.{/bold}
 
 [C]Os anunciamos el [G]gozo de Ad[Am]viento,
 [C]con la tercera [G]llama ar[C]diendo.
 [G]El tiempo se acorta, ya [Am]viene el Señor,
 [C]el mundo se alegra en [G]tan buen Reden[C]tor.
 
-{coro}
+{coro}{bold}
 [C]CANTEN CON [G]GOZO, CON I[Am]LUSIÓN
-[F]YA SE A[G]CERCA EL SE[C]ÑOR.
+[F]YA SE A[G]CERCA EL SE[C]ÑOR.{/bold}
 
 [C]Os anunciamos el [G]gozo de Ad[Am]viento,
 [C]miren la cuarta [G]llama ar[C]diendo.
 [G]La luz de la estrella nos [Am]lleva a Belén,
 [C]acoge a Dios Niño [G]que ahí va a na[C]cer.
 
-{coro}
+{coro}{bold}
 [C]CANTEN CON [G]GOZO, CON I[Am]LUSIÓN
 [F]YA SE A[G]CERCA EL SE[C]ÑOR.
 [C]CANTEN CON [G]GOZO, CON I[Am]LUSIÓN
 [F]YA SE A[G]CERCA EL SE[C]ÑOR,
 [F]YA SE A[G]CERCA EL SE[C]ÑOR,
-[F]YA SE A[G]CERCA EL SE[C]ÑOR.`
+[F]YA SE A[G]CERCA EL SE[C]ÑOR.{/bold}`
   },
     // --- SECCIÓN: CANTOS DE Alabanza status:terminado---
     {
@@ -10749,13 +10748,13 @@ Que, si [D]llevas la cruz a cuestas, no se tiene por qué notar
 Que, si [Em]esta no es nuestra liga, entonces ¿a qué te quieres
 Afe[C]rrar?
 
-{coro}
+{coro}{bold}
 [D]Simplemente, b[G]aila y déjate de historias [Bm]
 Aunque [C]no tengas el control [D]
 Cualquiera [Em]que sea la canción
 Déjate lle[Bm]var en el salón
 Déjate [C]hacer, que trace tu camino
-É[D]l también quiere bailar con[G]tigo
+É[D]l también quiere bailar con[G]tigo{/bold}
 
 {Solo:}  [G] [Bm] [C] [D]
 
@@ -10778,13 +10777,13 @@ Lo terre[D]nal puede esperar
 Recuerda [Em]que no poner firma
 [C]Es la mejor forma de fir[D]mar
 
-{coro - instrum. en compás2, tiempo2}
+{coro - instrum. en compás2, tiempo2}{bold}
 [D]Simplemente, b[G]aila y déjate de historias [Bm]
 Aunque [C]no tengas el control [D]
 Cualquiera [Em]que sea la canción
 Déjate lle[Bm]var en el salón
 Déjate [C]hacer, que trace tu camino
-É[D]l también quiere bailar con[G]tigo
+É[D]l también quiere bailar con[G]tigo{/bold}
 
 {Solo:}  [G] [Bm] [C] [D]
 
@@ -10801,13 +10800,13 @@ Cualquiera [Em]que sea la canción
 Déjate lle[Bm]var en el salón
 Déjate [C]hacer, que trace su camino
 
-{coro calmado}
+{coro calmado}{bold}
 [D]Simplemente, b[G]aila y déjate de historias [Bm]
 Aunque [C]no tengas el control [D]
 Cualquiera [Em]que sea la canción
 Déjate lle[Bm]var en el salón
 Déjate [C]hacer, que trace tu camino
-É[D]l también quiere bailar con[G]tigo
+É[D]l también quiere bailar con[G]tigo{/bold}
 [G] [Bm] [C] [D] [G]`
 },
 {
@@ -10835,7 +10834,7 @@ Y YO SOY el SEÑOR vuestro DIOS
 Sed valientes porque Yo he vencido
 Al mundo y no tendremos miedo
 {coro:} [C#m] [A] [E] [B] (x2)
-Por eso grito SUBE, 
+{bold}Por eso grito SUBE, 
 SUBE, SUBE
 Sin distraerte sube 
 y nunca te pares
@@ -10844,7 +10843,7 @@ Tú yo! seremos santos
 SÍ! SÍ! Como San Pedro
 SÍ! SÍ! Como San Pablo
 Como San Carlo!
-OH OH OH Seremos Santos como San Carlo!
+OH OH OH Seremos Santos como San Carlo!{/bold}
 {parte2}
 Estar unido a ti Jes[E]ús
 Ese mi programa de v[B]ida[F#m]
@@ -10852,7 +10851,7 @@ Permanecer en tu amo[C#m]r
 unidos a la VID[A]
 Es nuestra garant[B]ía
 {coro:} [C#m] [A] [E] [B] (x2)
-Sed Santos porque YO SOY SANTO
+{bold}Sed Santos porque YO SOY SANTO
 Y YO SOY el SEÑOR vuestro DIOS
 Sed valientes porque Yo he vencido
 Al mundo y no tendremos miedo
@@ -10863,7 +10862,7 @@ Tu yo! seremos santos
 SÍ! SÍ! Como San Pedro
 SÍ! SÍ! Como San Pablo
 Como San Carlo!
-OH OH OH Seremos santos como San Carlo!
+OH OH OH Seremos santos como San Carlo!{/bold}
 {como el coro:} [C#m] [A] [E] [B] (x2)
 Santa María, San José, San Juan Bautista
 San Esteban, Agustín, Santa Teresa y Teresita
@@ -10872,14 +10871,14 @@ San Ignacio De Loyola, San Benito y San Juan Bosco
 Santa Clara, Santa Faustina, San Juan Pablo II y Teresa De Calcuta
 San Francisco De Asís, San Francisco De Sales, San Juan De La
 Cruz, San Miguel Arcángel, RUEGUEN Por Nosotros
-Por eso grito SUBE, SUBE, SUBE
+{bold}Por eso grito SUBE, SUBE, SUBE
 Sin distraerte sube y no te pares
 Porque si amamos
 Tu yo! seremos santos
 SÍ! SÍ! Como San Pedro
 SÍ! SÍ! Como San Pablo
 Como San Carlo!
-OH OH OH Seremos Santos como San Carlo!`
+OH OH OH Seremos Santos como San Carlo!{/bold}`
 },
 {
   id: 415,
@@ -10899,10 +10898,10 @@ OH OH OH Seremos Santos como San Carlo!`
 [E]Que toda [B]mi vida hable [F#]de ti
 [E]Que hasta mi último [B]aliento sea [F#]para ti[pausa]
 
-{coro}
+{coro}{bold}
 Yo quiero [B]ser reflejo de tu [E]gloria y [G#m]caminar en [F#]santidad
 Quiero llevar tu [B]ley grabada en mi [E]memoria y am[G#m]arte con [F#]fidelidad
-en santi[B]dad[E] [B] [F#]
+en santi[B]dad[E] [B] [F#]{/bold}
 
 {verso2}
 Qué [G#m]cada [E]batido de mi [B]corazón me acerque [F#]a ti
@@ -10912,12 +10911,12 @@ Qué [G#m]cada [E]batido de mi [B]corazón me acerque [F#]a ti
 [E]Que pueda [B]contemplarte en cada[F#]detalle
 de la creación[F#]
 
-{coro}
+{coro}{bold}
 Yo quiero [B]ser reflejo de tu [E]gloria y [G#m]caminar en [F#]santidad
 Quiero llevar tu [B]ley grabada en mi [E]memoria y am[G#m]arte con [F#]fidelidad
 Yo quiero [B]ser reflejo de tu [E]gloria y [G#m]caminar en [F#]santidad
 Quiero llevar tu [B]ley grabada en mi [E]memoria y am[G#m]arte con [F#]fidelidad
-en santi[B]dad[E] [B] [F#]
+en santi[B]dad[E] [B] [F#]{/bold}
 
 {intermedio y puente}
 [G#m] [E] [B] [F#/A#] {2x}
@@ -10926,14 +10925,14 @@ Quiero [B]ser el [F#/A#] instrumento de tu paz,
 quiero [G#m]amar con tu amor, [E]proclamar tu verdad
 Yo [B]quiero vivir [F#/A#]en santidad[F#]
 
-{coro}
+{coro}{bold}
 Yo quiero [B]ser reflejo de tu [E]gloria y [G#m]caminar en [F#]santidad
 Quiero llevar tu [B]ley grabada en mi [E]memoria y am[G#m]arte con [F#]fidelidad
 Yo quiero [B]ser reflejo de tu [E]gloria y [G#m]caminar en [F#]santidad
 Quiero llevar tu [B]ley grabada en mi [E]memoria y am[G#m]arte con [F#]fidelidad
 Yo quiero [B]ser reflejo de tu [E]gloria y [G#m]caminar en [F#]santidad
 Quiero llevar tu [B]ley grabada en mi [E]memoria y am[G#m]arte con [F#]fidelidad
-en santi[B]dad[E] [B] [F#]
+en santi[B]dad[E] [B] [F#]{/bold}
 {final}
 [B/D#] [E] [G#m]Oh, oh, oh, oh[F#]
 [G#m] [E] [B] [F#]`
@@ -11700,7 +11699,7 @@ por [E7]siempre.\n
 llena de [D#m/B]dudas, ¿podré avan[F#]zar?
 Pero tu [C#m7]alivias mi que[C#m7/B]branto
 [E]con solo tocar tu [F#]manto.\n
-{coro}
+{coro}{bold}
 Y aunque me [G#m7]siento invi[B/F#]sible,
 como una [C#m9]sombra al pa[B]sar,
 tu mi[G#m7]rada, llena de a[B]mor,
@@ -11708,7 +11707,7 @@ me en[C#m9]seña la reali[B]dad.
 Me co[G#m7]noces por mi [B/F#]nombre,
 mi do[C#m9]lor puedes sa[B]nar,
 al to[G#m7]carte hallé mi [B/F#]vida,
-soy tu [C#m9]hija, y nada [B]más.\n
+soy tu [C#m9]hija, y nada [B]más.{/bold}\n
 
 [B]El rostro oculto al cargar mi [D#m]cruz,
 [C#m]tan lejos me fui, perdí mi vir[E]tud.[F#]
@@ -11719,7 +11718,7 @@ soy tu [C#m9]hija, y nada [B]más.\n
 aunque pe[D#m/B]queña, aunque inma[F#]dura.
 Se a[C#m7]ferra al hilo de tu po[C#m7/B]der,
 [E]porque tu amor todo lo [F#]cura.\n
-{coro}
+{coro}{bold}
 Y aunque me [G#m7]siento invi[B/F#]sible,
 como una [C#m9]sombra al pa[B]sar,
 tu mi[G#m7]rada, llena de a[B]mor,
@@ -11727,13 +11726,13 @@ me en[C#m9]seña la reali[B]dad.
 Me co[G#m7]noces por mi [B/F#]nombre,
 mi do[C#m9]lor puedes sa[B]nar,
 al to[G#m7]carte hallé mi [B/F#]vida,
-soy tu [C#m9]hija, y nada [B]más.\n
+soy tu [C#m9]hija, y nada [B]más.{/bold}\n
 
 [E]"Tu fe te ha sal[D#m]va[C#m]do", [D#m]escucho tu [C#m]voz,
 y [E]caigo ren[C#m]dida a tus pies, mi [D#m]Dios.
 Mi [E/C#]alma [E/B]cansa-da en[F#/D#]cuentra con[E]suelo,
 en este [G#m7]momen[B/F#]to me [E]llenas de [F#]cielo.\n
-{coro}
+{coro}{bold}
 Y aunque me [G#m7]siento invi[B/F#]sible,
 como una [C#m9]sombra al pa[B]sar,
 tu mi[G#m7]rada, llena de a[B]mor,
@@ -11741,7 +11740,7 @@ me en[C#m9]seña la reali[B]dad.
 Me co[G#m7]noces por mi [B/F#]nombre,
 mi do[C#m9]lor puedes sa[B]nar,
 al to[G#m7]carte hallé mi [B/F#]vida,
-soy tu [C#m9]hija, y nada [B]más.\n
+soy tu [C#m9]hija, y nada [B]más.{/bold}\n
 {solo voz}
 Quiero decirte: esta es mi fe.
 Soy tu hija, en tu am[E]or hal[F#]lé mi [G#m7]vida.[B/F#] [C#m9] [B]
