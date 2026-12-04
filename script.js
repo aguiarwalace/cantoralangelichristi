@@ -241,7 +241,10 @@ function formatearAcordesEnLetra(letraRaw, semitonos, escalaElegida) {
     });
 
     const lineas = textoProcesado.trim().split('\n');
-    let htmlFinal = '<div class="visor-cancion">';
+    // Si la letra no tiene ningún acorde (p. ej. un salmo), no se reserva
+    // la fila vacía de acordes: el contenedor lleva la clase sin-acordes.
+    const sinAcordes = !letraRaw.includes('[');
+    let htmlFinal = '<div class="visor-cancion' + (sinAcordes ? ' sin-acordes' : '') + '">';
     let enBold = false;
 
     lineas.forEach(linea => {
