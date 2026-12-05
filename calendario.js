@@ -255,6 +255,7 @@ const datosLiturgicos = {
                     { momento: "Aleluya", id: 433 },
                     { momento: "Ofertorio", id: 85 },
                     { momento: "Santo", id: 431 },
+                    { momento: "Padre Nuestro", id: 114},
                     { momento: "Cordero", id: 432 },
                     { momento: "Comunión", id: 324 },
                     { momento: "Final", id: 334 }
@@ -264,10 +265,12 @@ const datosLiturgicos = {
                     { momento: "Entrada", id: 325 },
                     { momento: "Corona de Adviento", id: 435 },
                     { momento: "Piedad", id: 32 },
+                    { momento: "Acordes-Salmo", id: "451" },
                     { momento: "Salmo", id: "sadv2B" },
                     { momento: "Aleluya", id: 433 },
                     { momento: "Ofertorio", id: 85 },
                     { momento: "Santo", id: 431 },
+                    { momento: "Padre Nuestro", id: 114},
                     { momento: "Cordero", id: 432 },
                     { momento: "Comunión", id: 324 },
                     { momento: "Final", id: 334 }
@@ -281,6 +284,7 @@ const datosLiturgicos = {
                     { momento: "Aleluya", id: 433 },
                     { momento: "Ofertorio", id: 85 },
                     { momento: "Santo", id: 431 },
+                    { momento: "Padre Nuestro", id: 114},
                     { momento: "Cordero", id: 432 },
                     { momento: "Comunión", id: 324 },
                     { momento: "Final", id: 334 }
@@ -294,6 +298,7 @@ const datosLiturgicos = {
                     { momento: "Aleluya", id: 433 },
                     { momento: "Ofertorio", id: 85 },
                     { momento: "Santo", id: 431 },
+                    { momento: "Padre Nuestro", id: 114},
                     { momento: "Cordero", id: 432 },
                     { momento: "Comunión", id: 324 },
                     { momento: "Final", id: 334 }
