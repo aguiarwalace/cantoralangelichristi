@@ -1391,6 +1391,65 @@ en el Señor confía
 `
   },
 
+  {
+    id: 451,
+    titulo: "QUE A PAZ ESTEJA EM TI",
+    autor: "Comunidade Católica Shalom",
+    categoria: "salmo",
+    tonoOriginal: "E",
+    linkYoutube: "https://www.youtube.com/watch?v=L1Pjsa2V8SU",
+    letra: `
+{Intro:}
+ [E] [E/G#] [A] [B]
+ [C#m] [E] [A] [B]
+ [C#m] [A]
+{coro}
+Que a [E]Paz [E/G#] [A]habite em tua [B] [C#m]casa
+[B]Que [A]paz [F#m]esteja em [B4]ti [B] _
+Que a [E]Paz [E/G#] [A]habite em tua [B/D#] [C#m]casa
+[A]Que a paz [B]esteja em [A]ti [E] _
+1ª Parte:
+[A]Que [G#m]alegria quando [F#m]ouvi que me [E]disseram
+[F#m]Vamos a [A]casa do [B]Senhor!
+[F#m]E [E/G#]agora [A]nossos pés já se [B]detém
+[F#m] [E/G#]Jerusalém em tuas [A]portas, tuas [D] [F#m]portas [B] _
+{coro}
+Que a [E]Paz [E/G#] [A]habite em tua [B] [C#m]casa
+[B]Que [A]paz [F#m]esteja em [B4]ti [B] _
+Que a [E]Paz [E/G#] [A]habite em tua [B/D#] [C#m]casa
+[A]Que a paz [B]esteja em [A]ti [E] _
+2ª Parte:
+[A] [G#m]Jerusalém cidade [F#m]bem [E]edificada
+[F#m]Tua [A]beleza e [B]esplendor
+[F#m]Para [E/G#]lá sobem as [A]tribos de [B]Israel
+[F#m]As [E/G#]tribos do [A]Senhor, do [D] [F#m]Senhor! [B] _
+{coro}
+Que a [E]Paz [E/G#] [A]habite em tua [B] [C#m]casa
+[B]Que [A]paz [F#m]esteja em [B4]ti [B] _
+Que a [E]Paz [E/G#] [A]habite em tua [B/D#] [C#m]casa
+[A]Que a paz [B]esteja em [A]ti [E] _
+3ª Parte:
+[A]Rogai à [G#m]Deus que viva [F#m]em paz [E]Jerusalém
+[F#m]Em [A]segurança os que te [B]amam
+[F#m]Que a [E/G#]paz [A]habite dentro dos [B]teus muros
+[F#m] [E/G#]Tranqüilidade em teus [A]palácios, teus [D] [F#m]palácios! [B] _
+{coro}
+Que a [E]Paz [E/G#] [A]habite em tua [B] [C#m]casa
+[B]Que [A]paz [F#m]esteja em [B4]ti [B] _
+Que a [E]Paz [E/G#] [A]habite em tua [B/D#] [C#m]casa
+[A]Que a paz [B]esteja em [A]ti [E] _
+4ª Parte:
+[A]Por [G#m]amor a meus [F#m]irmãos e a [E]meus amigos
+[F#m]Peço que a [A]paz esteja em ti [B] _
+[F#m]Pelo [E/G#]amor que tenho [A]a casa do [B]Senhor
+[F#m]Eu te [E/G#]desejo todo [A]bem, todo [D] [F#m]bem! [B] _
+{coro}
+[A9]Que paz [B]esteja em [E]ti [E/G#] _ [A] _ [E] _ [E/G#] _
+[C#m]Esteja [B]em [A]ti [B] _
+[F#m]Uh [E]uh
+`
+  },
+
   // --- SECCIÓN: CANTOS DE GLORIA status: agregar gloria shalom ressuscitou---
    /*{
     id: 37,
@@ -12482,4 +12541,4 @@ Todo es [C/E]tuyo Señor[A]
 },
 //realocar a partir de aquí
 ]; 
-// último id:450
+// último id:451
