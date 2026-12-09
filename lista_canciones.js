@@ -2054,235 +2054,275 @@ Que a [E]Paz [E/G#] [A]habite em tua [B/D#] [C#m]casa
     id: 46,
     titulo: "1. ALELUYA (BUSCA PRIMERO)",
     autor: "Anónimo",
-    categoria: "Aleluya",
+    categoria: "aleluya",
     tonoOriginal: "D",
     letra: `
-[D]Alelu[A]ya, ale-[Bm]lu-ale-[F#m]lu-ya [G]a-a-le-[D]lu-ale-[A]lu-ya.
-[D]Alelu[A]ya, ale-[Bm]lu-ale-[F#m]lu-ya [G]a-a-le-[D]lu-ale-[A]luuu-[D]ya.
+[D]Alelu[A]ya, ale-[Bm]lu-ale-lu-[F#m]ya
+[G]a-a-le-[D]lu-ale-[A]lu-ya.
+[D]Alelu[A]ya, ale-[Bm]lu-ale-lu-[F#m]ya
+[G]a-a-le-[D]lu-ale-[A]luuu-[D]ya.
 `
   },
   {
     id: 47,
     titulo: "2. ALELUYA",
     autor: "Anónimo",
-    categoria: "Aleluya",
+    categoria: "aleluya",
     tonoOriginal: "Em",
     letra: `
-[Em]Aleluya, a-a-[D]leluya [C]a-a-[B7]lelu-[Em]ya. (x2)
+[Em]Aleluya, a-[D]a-leluya
+a-[C]a-le[B7]lu-[Em]ya. (x2)
 `
   },
   {
     id: 48,
     titulo: "3. ALELUYA (EL SEÑOR RESUCITÓ)",
-    autor: "Anónimo",
-    categoria: "Aleluya",
+    autor: "Brotes de Olivo",
+    categoria: "aleluya",
     tonoOriginal: "E",
     letra: `
-[E]Aleluya, aleluya, [B7]Aleluya, aleluya,
-[E]Aleluya, aleluya, [B7]El Señor resuci[E]to.
+Ale[E]luya, ale[B7]luya,
+Aleluya, ale[E]luya,
+Aleluya, ale[B7]luya,
+El Señor resuci[E]tó.
 
-[B7]El Señor resucitó, [E]Cantemos con alegría,
-[B7]Demos gracias al se[E]ñor, Aleluya.
+El Señor resuci[B7]tó,
+Cantemos con ale[E]gría,
+Demos gracias al Se[B7]ñor, Alelu[E]ya.
 `
   },
   {
     id: 49,
     titulo: "4. ALELUYA",
     autor: "Anónimo",
-    categoria: "Aleluya",
+    categoria: "aleluya",
     tonoOriginal: "G",
     letra: `
-[G]Aleluya, ale[Am]luya, [D7]Aleluya, ale[G]luya. (X2)
+[G]Aleluya, [Am]aleluya,
+[D7]Aleluya, [G]aleluya. (X2)
 `
   },
   {
     id: 50,
     titulo: "5. HONOR Y GLORIA",
     autor: "Anónimo",
-    categoria: "Aleluya",
+    categoria: "aleluya",
     tonoOriginal: "C",
     letra: `
-[C]Honor [Em]y gloria [Am]a ti, [F]Señor Je[G]sús [F]Honor y [G]gloria [C]a ti.
+[C]Honor y [Em]gloria a [Am]ti, [F]Señor Je[G]sús
+[F]Honor y [G]gloria a [C]ti.
 `
   },
   {
     id: 51,
     titulo: "6. ALELUYA",
     autor: "Anónimo",
-    categoria: "Aleluya",
+    categoria: "aleluya",
     tonoOriginal: "G",
     letra: `
-[G]Aleluya, ale[Em]luya, [Am]Alelu-[D7]u-ya, [G]Aleluya, ale[Em]luya, [Am]Alelu-[D7]u-[G]ya.
+[G]Aleluya, [Em]aleluya,
+[Am]Alelu-u-[D7]ya,
+[G]Aleluya, [Em]aleluya,
+[Am]Alelu-[D7]u-[G]ya.
 `
   },
   {
     id: 52,
     titulo: "7. ALELUYA",
     autor: "Anónimo",
-    categoria: "Aleluya",
+    categoria: "aleluya",
     tonoOriginal: "Am",
     letra: `
-[Am]Aleluya, ale[G]luya, [F]a..le..lu.. [E7]ya. [Am](x2)
+Ale[Am]luya, ale[G]luya, [F]a..le..lu.. [E7]ya. (x2) [Am]
 `
   },
   {
     id: 53,
     titulo: "8. ALELUYA",
     autor: "Anónimo",
-    categoria: "Aleluya",
+    categoria: "aleluya",
     tonoOriginal: "F",
     letra: `
-[F]Aleluya [A#](aleluya) [F]Aleluya (aleluya) [C7]Aleluya (aleluya) [F]Aleluya. (x2)
+[F]Alelu[A#]ya (aleluya)
+Alelu[F]ya (aleluya)
+Ale[C7]luya (aleluya)
+Alelu[F]ya. (x2)
 `
   },
   {
     id: 54,
     titulo: "9. ALELUYA",
     autor: "Anónimo",
-    categoria: "Aleluya",
+    categoria: "aleluya",
     tonoOriginal: "D",
     letra: `
-[D]Alelu-u-[G]ya, alelu-u-ya, [A]Alelu-u-u-ya.
-[G]Alelu-[A]u-ya, [D]alelu-[Bm]u-ya, [G]Alelu-[A]u-[D]u-ya.
+Ale[D]lu-u-ya, ale[G]lu-u-ya,
+Ale[A]lu-u-u-ya.
+Ale[G]lu-u-[A]ya, ale[D]lu-u-[Bm]ya,
+Ale[G]lu-[A]u-u-[D]ya.
 `
   },
   {
     id: 55,
     titulo: "10. ALELUYA",
     autor: "Anónimo",
-    categoria: "Aleluya",
+    categoria: "aleluya",
     tonoOriginal: "G",
     letra: `
-[G]A-le-[C]luya, [D]a-le-luya, [G] [C] [D] A-le-luya, a-le-lu-ya.
+[G]A-[C]le-[D]luya, [G]a-[C]le-[D]luya,
+[G]A-[C]le-[D]luya, [G]a-[C]le-lu-[D]ya.
 `
   },
   {
     id: 56,
     titulo: "11. ALELUYA",
     autor: "Anónimo",
-    categoria: "Aleluya",
+    categoria: "aleluya",
     tonoOriginal: "F",
     letra: `
-[F]Aleluya, ale[Gm]luya, ale[Dm]lu-[C]u-[F]ya. (x2)
+Ale[F]luya, ale[Gm]luya, ale[Dm]lu-[C]u-[F]ya. (x2)
 `
   },
   {
     id: 57,
     titulo: "12. ALELUYA",
     autor: "Anónimo",
-    categoria: "Aleluya",
+    categoria: "aleluya",
     tonoOriginal: "C",
     letra: `
-[C]Aleluya, ale[Am]luya, ale[C]luya, ale[G]luya. [C]
+[C]Aleluya, [Am]aleluya, [C]aleluya, [G]aleluya,
+[C]Aleluya, [Am]aleluya, [C]aleluya, [G]alelu[C]ya.
 `
   },
   {
     id: 58,
     titulo: "13. EL NIÑO DIOS HA NACIDO",
     autor: "Anónimo",
-    categoria: "Aleluya",
+    categoria: "aleluya",
     tonoOriginal: "G",
     letra: `
-[G]El niño Dios ha nacido en Belem, [D7]Aleluya, ale[G]luya.
-[G]Quiere nacer en nosotros también, [D7]Aleluya, ale[G]luya.
+[G]El niño Dios ha nacido en Belén,
+[D7]Aleluya, alelu[G]ya.
+[G]Quiere nacer en nosotros también,
+[D7]Aleluya, alelu[G]ya.
 
-[G]Aleluya, (aleluya) [D7]Aleluya, (aleluya) [D7]Aleluya, (aleluya) [G]Aleluya.
+Alelu[G]ya, (aleluya)
+Alelu[D7]ya, (aleluya)
+Alelu[D7]ya, (aleluya)
+Alelu[G]ya.
 
-Solo los pobres y humildes lo ven, Aleluya, aleluya.
-Solo el amor nos conduce hasta Él, Aleluya, aleluya.
-Hay en los cielos mensajes de paz, Aleluya, aleluya.
-Para los hombres de Fe y voluntad, Aleluya, aleluya.
+Solo los pobres y humildes lo ven,
+Aleluya, aleluya.
+Solo el amor nos conduce hasta Él,
+Aleluya, aleluya.
+Hay en los cielos mensajes de paz,
+Aleluya, aleluya.
+Para los hombres de Fe y voluntad,
+Aleluya, aleluya.
 `
   },
   {
     id: 59,
     titulo: "14. ALELUYA",
     autor: "Anónimo",
-    categoria: "Aleluya",
+    categoria: "aleluya",
     tonoOriginal: "C#m",
     letra: `
-[C#m]Alelu[F#m]uya, alelu[B7]uya, [E]Aaa-[C#m]lelu[F#m]uu[B7]ya. [E](x2)
+[C#m]Ale[F#m]luu[B7]ya, ale[E]luu[C#m]ya,
+A[F#m]aa-le[B7]luuu[E]ya. (x2)
 `
   },
   {
     id: 60,
     titulo: "15. ALELUYA",
-    autor: "P. Cristobal fones, la mesa de todos",
-    categoria: "Aleluya",
+    autor: "P. Cristóbal Fones, La mesa de todos",
+    categoria: "aleluya",
     tonoOriginal: "G",
     letra: `
-[G] Ale[C]lu[D]ya, [C] ale[D]lu[G]ya,
-[G] ale[C]lu[D]ya, [C] ale[D]lu[G]ya.
+[G]Ale-[C]lu-[D]ya, [C]ale-[D]lu-[G]ya,
+[G]Ale-[C]lu-[D]ya, [C]ale-[D]lu-[G]ya.
 
-[G] El Padre [C] me ha en[D]viado para [C] anun[D]ciar,
-[G] la buena [C] nueva a los [Dsus4] pobres, ale[D7]luya.`
+[G]El padre m[C]e ha enviado [D]para anun[C/D]ciar,
+[G]La buena [C]nueva a los [Dsus4]pobres alelu[D7]ya.
+`
   },
   {
     id: 61,
-    titulo: "16. ESTE ES EL DÍA QUE ACTUÓ EL SEÑOR",
-    autor: "Anónimo",
-    categoria: "Aleluya",
+    titulo: "16. ESTE ES EL DÍA EN QUE ACTUÓ EL SEÑOR",
+    autor: "Miguel Manzano",
+    categoria: "aleluya",
     tonoOriginal: "D",
     letra: `
-[D]Este [F#m]es e[G]l d[F#m]ía en e[l] que actuó e[l] Señor,
-[Em]Sea [A7]nuestra a [D]legría y nuestro go-[A]zo. [E7] [A]
+[D]Este es el [F#m]día en el que ac[G]tuó el Se[F#m]ñor,
+[Em]Sea [A7]nuestra ale[D]gría y [A]nuestro [E7]go-[A]zo.
+Dad [D]gracias al Se[G]ñor porque es [F#m]bueno,
+[D7]Porque es [G]eter-[D]na [Em]su mi[A7]seri[D]cordia,
+[Bm]A-le-[E7]lu-[A]ya, [Em]a-[A7]le-lu-[D]ya.
+Que lo [D]diga la casa [A]de Isra[D]el
+Es [F#m]eterna su mi[E7]seri[A]cordia [A7]
+Que lo [D]diga la [D7]casa de Aa[G]rón
 
-[D]Dad gra[G]cias al Se[F#m]ñor por que es bueno, [D7] [G]Por que es [D]eter[Em]na su [A7]miseri[D]cordia,
-[Bm]A-le-[E7]lu-ya, [A]a-[Em]le[A7]lu-ya. [D] [A] [D]
-
-Que lo diga la casa de Israel, [F#m]Es [E7]eterna su [A]misericordia [A7]
-[D]Que lo [D7]diga la [G]casa de Aarón, [D]Es [Em]eterna su [A7]miseri[D]cordia.
-[D]Que lo [F#m]digan los [E7]fieles del Se[A]ñor, [A7] [D]Es [Em]eterna su [A7]miseri[D]cordia.
+Es [D]eterna [Em]su mi[A7]seri[D]cordia
+Que lo [D]digan los [F#m]fieles [E7]del Se[A]ñor, [A7]
+Es [D]eterna [Em]su mi[A7]seri[D]cordia.
 `
   },
   {
     id: 62,
     titulo: "17. HONOR Y GLORIA A TI",
     autor: "Anónimo",
-    categoria: "Aleluya",
+    categoria: "aleluya",
     tonoOriginal: "D",
     letra: `
-[D]Honor y g[Bm]loria a [Em]ti, Se[A]ñor Jesus.
-[D]Honor y g[Bm]loria a [Em]ti, Se[A]ñor Je-[D]sus.
+Ho[D]nor y gloria a [Bm]ti,
+Se[Em]ñor Je[A]sús.
+Ho[D]nor y gloria a [Bm]ti,
+Se[Em]ñor [A]Je-[D]sús.
 `
   },
   {
     id: 63,
     titulo: "18. ALELUYA",
     autor: "Anónimo",
-    categoria: "Aleluya",
+    categoria: "aleluya",
     tonoOriginal: "A",
     letra: `
-[A]Ale [D]luuuuu[E]uya, Ale [A]luuuuuuya, [D]El Se[E]ñor es nuestro [A]Rey.
-[A]Ale [D]luuuuu[E]uya, Ale [A]luuuuuuya, [E]El Se[A]ñor es nuestro Rey.
-
-[A]Can[D]tad al Se[A]ñor, un cantico nuevo, [D]Por[E]que ha hecho mara[A]villas.
-[A7]Su [D]diestra le ha dado la victoria, [E]Su santo braaa[A]azo.
+Ale[A]luuuuuu[D]ya, Ale[E]luuuuuu[A]ya,
+El Señor [D]es nuestro [E]Rey.
+Ale[A]luuuuuu[D]ya, Ale[E]luuuuuu[A]ya,
+El Señor [E]es nuestro [A]Rey.
+Can[A]tad al Señor, un [D]cántico [A]nuevo,
+Porque [D]ha hecho [E]maravi[A]llas.
+Su diestra le ha [A7]dado la vic[D]toria,
+Su [E]santo braa[A]aazo.
 `
   },
   {
     id: 64,
     titulo: "19. ALELUYA (VERBUM PANIS)",
     autor: "Anónimo",
-    categoria: "Aleluya",
+    categoria: "aleluya",
     tonoOriginal: "Bm",
     letra: `
-[Bm]A-le-[A]lu-[D]ya, alelu-[Em]u-ya [A] 
-[Bm]A-le-[A]lu-[D]ya, ale[Em]lu-[F#m]uu-[Bm]ya [G] 
+[Bm]A-le-[A]lu-[D]ya, ale[Em]lu-u-[A]ya
+[Bm]A-le-[A]lu-[D]ya, ale[Em]lu-[F#m]uu-[Bm]ya [G]
 `
   },
   {
     id: 65,
-    titulo: "20. ALELUYA",
+    titulo: "20. ALELUYA (SHALOM)",
     autor: "Comunidade Católica Shalom",
-    categoria: "Aleluya, boda",
+    categoria: "aleluya, boda",
     tonoOriginal: "G",
     letra: `
-[G] [F] [C] [D]
-[G]A-le-lu-[F]ya-a [C] [D] [G]A-le-lu-[F]ya-a. (x2)
+Intro: [G] [F] [C] [D]
+[G]A-[F]le-lu-[C]ya-[D]a [G]A-[F]le-lu-[C]ya-[D]a. (x2)
 
-[Em]Al oír tu [C]voz, nuestro cora[G]zón [D]se lle[Eb]nó de ale[Em]gría
-[C]Y con júbilo sin fin [D]cantaremos [C]a tu paz.
+Al [Em]oír tu [C]voz, nuestro [G]cora[D]zón [Eb]
+Se [Em]llenó de alegría
+Y [C]con júbilo sin fin
+Can[D]taremos
+A [C]tu paz
 
 A-le-lu-ya-a A-le-lu-ya-a. (x2)
 `
