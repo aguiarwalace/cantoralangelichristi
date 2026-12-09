@@ -717,60 +717,72 @@ Ho[C]sanna
     id: 24,
     titulo: "PIEDAD 1",
     autor: "A. Mejía Misa melódica",
-    categoria: "Piedad, boda",
+    categoria: "piedad, boda",
     tonoOriginal: "Dm",
     letra: `
-[Dm]Señor ten pie[A7]dad de nos[Dm]otros. (x2)
-[D7]De nos[Gm]otros Se[C7]ñor ten pie[F]dad, [Dm]
-[Gm]De nos[A7]otros Se[Dm]ñor ten piedad.
-
-[F]Cristo ten pie[C]dad de nos[F]otros,
-[A#]Cristo ten pie[C]dad de nos[Dm]otros.
-[D7]De nos[Gm]otros Se[C7]ñor ten pie[F]dad, [Dm]
-[Gm]De nos[A7]otros Se[Dm]ñor ten piedad.
+Se[Dm]ñor ten pie[A7]dad de no[Dm]sotros. (x2)
+[D7]De no[Gm]sotros Se[C7]ñor ten pie[F]dad, [Dm]
+De no[Gm]sotros Se[A7]ñor ten pie[Dm]dad.
+[F]Cristo ten pie[C]dad de noso[F]tros,
+[A#]Cristo ten pie[C]dad de noso[Dm]tros.
+[D7]De no[Gm]sotros Se[C7]ñor ten pie[F]dad, [Dm]
+De no[Gm]sotros Se[A7]ñor ten pie[Dm]dad.
 `
   },
   {
     id: 25,
     titulo: "PIEDAD 2",
     autor: "Anónimo",
-    categoria: "Piedad",
+    categoria: "piedad",
     tonoOriginal: "G",
     letra: `
-[G]Señor, [Bm](Señor) [C]Ten piedad, (ten piedad) (x2)
-[D]De nos[Em]otros, [D]Peca[Em]dores, [B7] [Em]Ten [B7]piedad.
+Se[G]ñor, (Se[Bm]ñor)
+Ten pie[C]dad, (ten piedad) (x2)
+
+[D]De no[Em]sotros, [D]Peca[Em]dores, [B7]
+Ten pie[Em]dad. [B7]
+
 [Em]Cristo ten pie[B7]dad. (x2)
 `
   },
   {
     id: 26,
     titulo: "PIEDAD 3",
-    autor: "Cesáreo Gabaraín, La misa es una fiesta",
-    categoria: "Piedad",
+    autor: "Cesáreo Gabaráin, La misa es una fiesta",
+    categoria: "piedad",
     tonoOriginal: "Dm",
     letra: `
-[Dm]Tú que siempre nos perdonas, [C]Por qué nos [A#]quieres [C]mu[Dm]cho,
-[Gm]Tú que [A]siempre nos per[Dm]donas, [C]Señor ten pie[Dm]dad.
+[Dm]Tú que siempre nos perdonas,
+[C]Por qué nos [A#]quie[C]res [Dm]mucho,
+[Gm]Tú que [A]siempre nos per[Dm]donas,
+Se[C]ñor ten pie[Dm]dad.
 
-Tú que siempre nos ayudas, por qué nos quieres mucho,
-Tú que siempre nos ayudas, Cristo ten piedad.
+Tú que siempre nos ayudas,
+Por qué nos quieres mucho,
+Tú que siempre nos ayudas,
+Cristo ten piedad.
 
-Tú que siempre nos escuchas, por qué nos quieres mucho,
-Tú que siempre nos escuchas, Señor ten piedad.
+Tú que siempre nos escuchas,
+Por qué nos quieres mucho,
+Tú que siempre nos escuchas,
+Señor ten piedad.
 `
   },
   {
     id: 27,
     titulo: "PIEDAD 4",
     autor: "A. Mejía Misa rítmica",
-    categoria: "Piedad",
+    categoria: "piedad",
     tonoOriginal: "Em",
     letra: `
 [Em]Señor, Señor, pie[B7]dad, pie[Em]dad. (x2)
-[Am]Señor, Señor, Se[Em]ñor, Señor, [B7]Piedad, pie[Em]dad, [B7]Piedad, Se[Em]ñor.
+Se[Am]ñor, Señor, Se[Em]ñor, Señor,
+Pie[B7]dad, pie[Em]dad, Pie[B7]dad, Se[Em]ñor.
 
 [Am]Cristo, pie[E7]dad, pie[Am]dad. (x2)
-[F]Cristo, Cristo, [Am]Piedad, pie[E7]dad [Am] [E7]Piedad Se[Am]ñor. [B7]
+[F]Cristo, Cris[Am]to, Pie[E7]dad, pie[Am]dad
+[E7]Piedad Se[Am]ñor. [B7]
+
 Señor Señor…
 `
   },
@@ -778,126 +790,140 @@ Señor Señor…
     id: 28,
     titulo: "PIEDAD 5",
     autor: "Anónimo",
-    categoria: "Piedad",
+    categoria: "piedad",
     tonoOriginal: "A",
     letra: `
-[A]Señor (Se[C#m]ñor) Ten piedad, [D]Señor [Bm]ten pie[E]dad, de nosotros. (x2)
-[D]Cristo ([C#m]Cristo) ten piedad. (x2)
-[A]Señor (Se[C#m]ñor) Ten piedad, [D]Señor [Bm]ten pie[E]dad, de nosotros, [A]Ten piedad.
+Se[A]ñor (Señor) Ten pie[C#m]dad,
+Señor ten pie[D]dad, [Bm]de no[E]sotros. (x2)
+[D]Cristo (Cristo) ten pie[C#m]dad. (x2)
+Se[A]ñor (Señor) Ten pie[C#m]dad,
+Señor ten pie[D]dad, [Bm]de no[E]sotros,
+Ten pie[A]dad. (Ten piedad, ten piedad)
 `
   },
   {
     id: 29,
     titulo: "PIEDAD 6",
     autor: "Anónimo",
-    categoria: "Piedad",
+    categoria: "piedad",
     tonoOriginal: "Em",
     letra: `
-[Em]Señor ten pie[Am]dad de noso-[Em]o-[B7]o-[Em]tros. (x2)
-[G]Cristo ten pie[Am]dad de noso-[Em]o-[B7]o-[Em]tros. (x2)
-[Em]Señor ten pie[Am]dad de noso-[Em]o-[B7]o-[Em]tros. (x2)
+Se[Em]ñor ten pie[Am]dad de nos[Em]o-[B7]o-[Em]tros. (x2)
+[G]Cristo ten pie[Am]dad de nos[Em]o-[B7]o-[Em]tros. (x2)
+Se[Em]ñor ten pie[Am]dad de nos[Em]o-[B7]o-[Em]tros. (x2)
 `
   },
   {
     id: 30,
     titulo: "PIEDAD 7",
     autor: "Anónimo",
-    categoria: "Piedad",
+    categoria: "piedad",
     tonoOriginal: "D",
     letra: `
-[D]Señor, Se[A]ñor, [G]ten pie[D]dad. (x2)
-[D]Cristo, [A]ten pie[G]dad. [D](x2)
-[D]Señor, Se[A]ñor, [G]ten pie[D]dad. (x2)
+Se[D]ñor, Se[A]ñor, [G]ten pie[D]dad. (x2)
+[D]Cris[A]to, [G]ten pie[D]dad. (x2)
+Se[D]ñor, Se[A]ñor, [G]ten pie[D]dad. (x2)
 `
   },
   {
     id: 31,
     titulo: "PIEDAD 8",
     autor: "C. Camacho, Misa de juventud",
-    categoria: "Piedad",
+    categoria: "piedad",
     tonoOriginal: "E",
     letra: `
-[E]Señor, ten piedad de no[F#]sotros, [F#m] 
-[E]Señor, ten pie[G#m]dad de nos[A]otros, [C#] 
-[F#m]Señor, ten pie[F#]dad de nos[B]otros. [Bdim] 
+Se[E]ñor, ten piedad de no[F#]sotros, [F#m]
+Se[E]ñor, ten pie[G#m]dad de noso[A]tros, [C#]
+Se[F#m]ñor, ten pie[F#]dad de noso[B]tros. [Bdim]
 
-[E]Cristo ten piedad de no[F#]sotros, [F#m] 
-[E]Cristo ten pie[G#m]dad de nos[A]otros, [C#] 
-[F#m]Cristo ten pie[F#]dad de nos[B]otros. [Bdim] 
+[E]Cristo ten piedad de no[F#]sotros, [F#m]
+[E]Cristo ten pie[G#m]dad de noso[A]tros, [C#]
+[F#m]Cristo ten pie[F#]dad de noso[B]tros. [Bdim]
 
-[E]Señor, ten piedad de no[F#]sotros, [F#m] 
-[E]Señor, ten pie[G#m]dad de nos[A]otros, [C#]
-[F#m]Señor, ten pie[B]dad de nos[E]otros. [D] [E] 
+Se[E]ñor, ten piedad de no[F#]sotros, [F#m]
+Se[E]ñor, ten pie[G#m]dad de noso[A]tros, [C#]
+Se[F#m]ñor, ten pie[B]dad de noso[E]tros. [D] [E]
 `
   },
   {
     id: 32,
     titulo: "PIEDAD 9",
     autor: "Anónimo",
-    categoria: "Piedad",
+    categoria: "piedad",
     tonoOriginal: "A",
     letra: `
-[A]Señor ten pie[C#m]dad, ten pie[D]dad de nos[E]otros. (x2)
-[D]Cristo ten pie[Dm]dad, ten pie[C#m]dad de nos[F#m]otros,
-[Bm]Cristo ten pie[D]dad, ten pie[Bm]dad de nos[E]otros,
-[A]Señor ten pie[C#m]dad, ten pie[D]dad de nos[E]otros. (x2) [A]Señor.
+Se[A]ñor ten pie[C#m]dad, ten pie[D]dad de noso[E]tros. (x2)
+Cris[D]to ten pie[Dm]dad, ten pie[C#m]dad de noso[F#m]tros,
+[Bm]Cristo ten pie[D]dad, ten pie[Bm]dad de noso[E]tros,
+Se[A]ñor ten pie[C#m]dad, ten pie[D]dad de noso[E]tros. (x2)
+Se[A]ñor.
 `
   },
   {
     id: 33,
     titulo: "PIEDAD 10",
     autor: "Anónimo",
-    categoria: "Piedad",
+    categoria: "piedad",
     tonoOriginal: "C",
     letra: `
-[C]Oh Señor, ten pie[Em]dad de nos[F]otros. [G](x2) [C]Oh Señor.
-[D]Cristo ten pie[F#m]dad de nos[G]otros. [A](x2) [D]Cristo.
-[E]Oh Señor, ten pie[F#m]dad de nos[A]otros. [B](x2) [E]Oh Señor.
+Oh Se[C]ñor, ten pie[Em]dad de noso[F]tros. [G](x2)
+Oh Se[C]ñor.
+Cris[D]to ten pie[F#m]dad de noso[G]tros. [A](x2)
+Cris[D]to.
+Oh Se[E]ñor, ten pie[F#m]dad de noso[A]tros. [B](x2)
+Oh Se[E]ñor.
 `
   },
   {
     id: 34,
     titulo: "PIEDAD 11",
-    autor: "Anónimo",
-    categoria: "Piedad",
+    autor: "Brotes de Olivo",
+    categoria: "piedad",
     tonoOriginal: "Am",
     letra: `
-[Am]Ten pie[G]dad, ten piedad, [Am]Ten pie[F]dad, [E7]ten pie[Am]dad. (x2)
-[Am]Ten pie[Dm]dad Señor ten pie[Am]dad, [F]soy peca[E7]dor, ten pie[Am]dad.
-[F]Y de mi Cristo a[G]piádate, contra [Am]ti yo pe[E7]que. (x2)
+[Am]Ten piedad, [G]ten piedad,
+Ten [Am]piedad, [F]ten [E7]pie[Am]dad. (x2)
+
+Ten pie[Am]dad Se[Dm]ñor ten pie[Am]dad,
+Soy pe[F]cador, [E7]ten pie[Am]dad.
+
+Y de [F]mí Cristo apiádate, contra [G]ti yo pe[Am]qué. [E7](x2)
 `
   },
   {
     id: 35,
     titulo: "PIEDAD 12",
-    autor: "Mario Ramos",
-    categoria: "Piedad",
+    autor: "Mario Ramos, Messe nr.2 G Dur",
+    categoria: "piedad",
     tonoOriginal: "Em",
     letra: `
-[Em]Piedad, ten pie[Am7]dad Señor, [Am7] [D] [D7] ([Em]) ([G] [Bm7] [B7])
-Piedad, piedad. (x2)
-[Em]Cristo ten pie[Am7]dad, [D]Cristo ten pie[Bm7]dad [Em]
+Pie[Em]dad, ten pie[Am7]dad Señor,
+[Am7]Pie[D]dad, [D7]pie([Em])dad. (x2) ([G] [Bm7] [B7])
+
+[Em]Cristo ten pie[Am7]dad, [D]Cristo [Bm7]ten pie[Em]dad.
 `
   },
   {
     id: 36,
     titulo: "PIEDAD 13",
-    autor: "Anónimo",
-    categoria: "Piedad",
+    autor: "Cristóbal Fones",
+    categoria: "piedad",
     tonoOriginal: "Em",
     letra: `
-[Em]Tú, que [C9]has sido en[C]viado a sanar,
+[Em]Tú, que has sido en[C9]viado a sa[C]nar,
 [Am7]Los cora[Am/G]zones afli[D]gidos.
-[G]Señor, [Bm7]ten pie[Em]dad de nos[Bm7]otros, [Am7] [D]
-[G]Señor, [Bm7]ten pie[Em]dad de nos[Bm7]otros.
+[G]Señor, [Bm7]ten pie[Em]dad [Bm7]de no[Am7]sotros, [D]
+[G]Señor, [Bm7]ten pie[Em]dad [Bm7]de no[Am7]sotros [D]
 
-Tú, que has venido a llamar, a todos los pecadores.
-Cristo, ten piedad de nosotros, Cristo, ten piedad de nosotros.
+Tú, que has venido a llamar,
+A todos los pecadores.
+Cristo, ten piedad de nosotros,
+Cristo, ten piedad de nosotros.
 
-[Em]Tú, que [C9]estás sen[F]tado a la [C]diestra del Padre,
-[Am7]Para inter[Am/G]ceder por nos[D]otros.
-[G]Señor, [Bm7]ten pie[Em]dad de nos[Bm7]otros, [Am7] [D]
-[G]Señor, [Bm7]ten pie[Em]dad de nos[Bm7]otros.
+[Em]Tú, que estás sen[C9]tado a la [F]diestra del [C]Padre,
+[Am7]Para inter[Am/G]ceder por no[D]sotros
+[G]Señor, [Bm7]ten pie[Em]dad [Bm7]de no[Am7]sotros, [D]
+[G]Señor, [Bm7]ten pie[Em]dad [Bm7]de no[Am7]sotros [D]
 `
   },
   {
