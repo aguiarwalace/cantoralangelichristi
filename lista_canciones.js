@@ -1201,7 +1201,7 @@ Porque [Em]solamente [F]Tú eres Santo,
 [C]A[F]mén. [G](x2)
 `
   },
-  /*
+  /*{
     id: 44,
     titulo: "GLORIA 8",
     autor: "Amigos",
