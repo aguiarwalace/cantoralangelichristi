@@ -25,15 +25,14 @@ Ejemplo: entrada, piedad, aspersion, gloria, aleluya, ofrendas, ofertorio, santo
 {Intro:}
  [Dm] [D7]
 {bold}
-[Gm]A ti levanto mis [Dm]ojos,
-[A7]a ti que habitas en el [Dm]cielo,[D7]
-[Gm]A ti levanto mis [Dm]ojos,
-por que es[A7]pero, [Dm]tu misericordia.{/bold}
+A [Gm]ti levanto mis [Dm]ojos, a [A7]ti que habitas en el [Dm]cielo, [D7]
+A [Gm]ti levanto mis [Dm]ojos, por que es[A7]pero,
+tu miseri[Dm]cordia.{/bold}
 
-[Dm]Como están los [Gm]ojos de los esclavos,
-[C7]Fijos en las manos de [F]sus señores,
-[Dm]Así están nuestros [Gm]ojos en el Señor,
-[A7]Esperando su [Dm]misericordia.
+Como es[Dm]tán los ojos de los es[Gm]clavos,
+[C7]Fijos en las manos de sus se[F]ñores,
+Así es[Dm]tán nuestros ojos en el Se[Gm]ñor,
+Espe[A7]rando su miseri[Dm]cordia.
 
 [Dm]Misericordia Se[Gm]ñor, misericordia,
 [C7]Estamos sa[F]ciados de burlas.
@@ -48,20 +47,21 @@ por que es[A7]pero, [Dm]tu misericordia.{/bold}
     categoria: "entrada",
     tonoOriginal: "D",
     letra: `
-[D]Este es el día y el [E]lugar,
+[D]Este es el día y [E]el lugar,
 [G]Dios está aquí y te [A]quiere hablar,
 [D]Abre la puerta y es[E]cúchalo,
-[G]Y déjalo en[A]trar.
+Y [G]déjalo en[A]trar.
 
-[D]Este es el día y el [E]lugar.
-[G]Dios esa aquí y te [A]quiere amar.
+[D]Este es el día y [E]el lugar.
+[G]Dios está aquí y te [A]quiere amar.
 [D]Dale tu vida y tu [E]corazón.
-[G]Y empieza a can[A]tar.
+Y [G]empieza a can[A]tar.
 
-[D]Alabanzas al Se[Bm]ñor,
-[G]Por sus obras y por [A]sus dones,
-[D]Alabanzas al Se[Bm]ñor, [G]por la vida y su pa[A]labra,
-[D]Y da [F#m]gracias al Se[Bm]ñor, nuestro [G]Dios, [A] por su A[D]mor.
+Ala[D]banzas al Se[Bm]ñor,
+Por sus [G]obras y por sus [A]dones,
+Ala[D]banzas al Se[Bm]ñor, por la [G]vida y su pa[A]labra,
+Y da [D]gracias [F#m]al Se[Bm]ñor, nuestro [G]Dios, [A]
+Por su A[D]mor.
 `
   },
   {
@@ -71,10 +71,11 @@ por que es[A7]pero, [Dm]tu misericordia.{/bold}
     categoria: "entrada",
     tonoOriginal: "Em",
     letra: `
-[Em]Cami[A]na[Am]ré en [Em]presencia del Se[B7]ñor. [Em](x2)
+[Em]Camina[A]ré [Am]en presen[Em]cia del [B7]Se[Em]ñor. (x2)
 
-[Em]Amo al Señor porque escu[D]cha mi voz supli[Em]cante.
-Porque inclina su [D]oído hacia [G]mí, [C]el día que lo in[B7]voco.
+[Em]Amo al Señor porque es[D]cucha mi voz supli[Em]cante.
+Porque inclina su [D]oído hacia [G]mí,
+El [C]día que lo in[B7]voco.
 
 [Em]Me envolvían [D]redes de muerte,
 Caí en tris[Em]teza y en angustia.
@@ -94,15 +95,15 @@ Mis [C]ojos de las lágrimas, mis pies de la ca[B7]ída.
     categoria: "entrada",
     tonoOriginal: "D",
     letra: `
-[D]Cuanto [A]gozo me [Em]dio al o[G]ír,
-[D]Vamos [A]ya a la [Em]casa de [G]Diooo[A]os.
-[D]A tus [A]puertas Je[Em]rusa[G]lén,
+[D]Cuanto [A]gozo me [Em]dio al [G]oír,
+Vamos [D]ya a la [A]casa de [Em]Diooo[G]os[A].
+[D]A tus [A]puertas Jeru[Em]sa[G]lén,
 Vamos [D]ya a la [A]casa de [D]Dios.
 
 [D]Fuerte y bien cons[A]truida,
-[G]Es la ciudad de [A]Sion,
-[D]En ellas se re[A]únen,
-[G]Las tribus del Se[A]ñor.
+Es [G]la ciudad de [A]Sion,
+En [D]ellas se re[A]únen,
+Las [G]tribus del Se[A]ñor.
 
 Llegamos a alabar a Dios
 Que nos mandó venir,
@@ -114,10 +115,10 @@ Completo bienestar
 Que reine en tus murallas
 La paz que Dios te da 
 
-A todos mi hermanos
+A todos mis hermanos
 Diré que tengas paz
 Que el Dios a quien servimos 
-Te de felicidad
+Te dé felicidad
 `
   },
   {
@@ -127,17 +128,17 @@ Te de felicidad
     categoria: "entrada",
     tonoOriginal: "G",
     letra: `
-[G]Como el cier[C]vo al agua [D7]va, [G]
-[G]Vamos ha[C]cia ti, Se[D7]ñor, [G]
-[G]Pues de ti [C]tenemos [D7]sed, [G]
-[G]Fuente del [C]eterno a[D7]mor. [G]
+[G]Como el [C]ciervo al [D7]agua [G]va,
+[G]Vamos [C]hacia [D7]ti, [G]Señor,
+[G]Pues de [C]ti [D7]tenemos [G]sed,
+[G]Fuente [C]del [D7]eterno [G]amor.
 
-[C]Cami[D7]namos ha[G]cia [Em]ti
-[C]Con a[D7]legres cán[G]ti[G7]cos;
-[C]Hoy ve[D7]nimos a [G]tu al[Em]tar,
-[C]Para a[D7]marte más, Se[G]ñor.
+[C]Cami[D7]namos [G]hacia [Em]ti
+[C]Con [D7]alegres [G]cánti[G7]cos;
+[C]Hoy [D7]venimos [G]a tu [Em]altar,
+[C]Para [D7]amarte [G]más, Señor.
 
-Quien escucha mí gemir,
+Quien escucha mi gemir,
 Dice “¿dónde está tu Dios?”
 El Señor se encuentra aquí
 En la voz de júbilo.
@@ -160,15 +161,15 @@ Que nos une en el amor.
     categoria: "entrada, boda",
     tonoOriginal: "D",
     letra: `
-[D]De aquí hasta el fi[A]nal con[Bm]tigo, [D7]
-[G]De hoy hasta la [E]eterni[A]dad.
-[D]Será el Señor [A]nuestro ca[Bm]mino, [D7]
-[G]Y su amor se[A]rá nuestra ra[D]zón.
+De [D]aquí hasta el [A]final [Bm]contigo, [D7]
+De [G]hoy hasta la [E]eterni[A]dad.
+[D]Será el Señor [A]nuestro [Bm]camino, [D7]
+Y su [G]amor será [A]nuestra [D]razón.
 
-[D]Para ti yo se[A]ré [Bm7]luz cuando no pue[D7]das ver,
-[G]Para mi se[E]rás sol cuando [A]llueva.
-[D]Trataré [F#7]para ti de [Bm7]ser cada vez me[D7]jor
-[G]Y lle[A]narte con mi a[D]mor.
+[D]Para ti [A]yo seré [Bm7]luz cuando no [D7]puedas ver,
+[G]Para mi [E]serás sol cuando [A]llueva.
+[D]Trataré [F#7]para ti [Bm7]de ser cada [D7]vez mejor
+[G]Y [A]llenarte con mi [D]amor.
 `
   },
   {
@@ -178,9 +179,10 @@ Que nos une en el amor.
     categoria: "entrada",
     tonoOriginal: "E",
     letra: `
-[E]Dios es[A]pera en el al[E]tar, [B7]Vamos todos hacia El,
-[A]Llevemos nuestra son[E]risa,
-[A]La inquie[B7]tud nuestra [E]hambre, nuestra sed.
+[E]Dios es[A]pera en el al[E]tar,
+Vamos todos hacia [B7]El,
+[A]Llevemos nuestra [E]sonrisa,
+La inquie[A]tud nuestra [B7]hambre, nuestra [E]sed.
 
 Dios sobre todo es Amor,
 Quiere nuestra salvación,
@@ -193,7 +195,7 @@ Llevar el alma tranquila,
 Y pensar que al salir más he de amar.
 
 [E]Ese es [B7]Cristo, ese es [E]Dios,
-[B7]Ese es Cristo, nuestro [E]Dios. (x2)
+Ese es [B7]Cristo, nuestro [E]Dios. (x2)
 `
   },
   {
@@ -203,14 +205,15 @@ Y pensar que al salir más he de amar.
     categoria: "entrada",
     tonoOriginal: "D",
     letra: `
-[D]Dios está a[A7]quí [Bm](si está aquí)
-[G]Es tan cierto como el [A]aire que res[D]piro, [D7]
-[G]Es tan cierto como la ma[A]ñana se le[F#m]vanta el [Bm]sol,
-[G]Es tan cierto como que te [A]canto y me puedes o[D]ír.
+[D]Dios [A7]está [Bm]aquí (si está aquí)
+Es tan [G]cierto como el aire [A]que res[D]piro, [D7]
+Es tan [G]cierto como la ma[A]ñana se le[F#m]vanta el [Bm]sol,
+Es tan [G]cierto como que te [A]canto y me puedes [D]oír.
 
 Lo puedes notar a tu lado en este mismo instante,
 Lo puedes llevar muy dentro de tu corazón,
-Ahora y siempre por los siglos de los siglos amen.
+Lo puede sentir en ese problema que tienes,
+Jesús está aquí si tú quieres lo puedes seguir.
 `
   },
   {
@@ -220,26 +223,26 @@ Ahora y siempre por los siglos de los siglos amen.
     categoria: "entrada",
     tonoOriginal: "F",
     letra: `
-Intro: [F] [Bb] [F] [Bb] [F] [Bb] [F] [Bb]
+Intro: [F] [A#] [F] [A#] [F] [A#] [F] [A#]
 
-[Dm]Hasta a[C]quí el Se[Bb]ñor nos ayudó
-[Dm]Siempre [C]con su brazo [Bb]fuerte
-[Dm]Resisti[C]remos para [Bb]testimoniar
+[Dm]Hasta a[C]quí el Se[A#]ñor nos ayudó
+[Dm]Siempre [C]con su brazo [A#]fuerte
+[Dm]Resisti[C]remos para [A#]testimoniar
 [F]Su po[Dm]der y [C]su amor
 
-[Dm]Hasta a[C]quí el Se[Bb]ñor nos ayudó
-[Dm]Su pro[C]mesa es [Bb]vida
-[F]Todo a[C]quel que en [Bb]él confiar
+[Dm]Hasta a[C]quí el Se[A#]ñor nos ayudó
+[Dm]Su pro[C]mesa es [A#]vida
+[F]Todo a[C]quel que en [A#]él confiar
 [Dm]Salva[F]ción y [C]vida tendrá
 
-[F]Ale[C]grense y rin[Bb]danle glória
+[F]Alé[C]grense y rín[A#]danle gloria
 [F]Cele[C]brar con can[Eb]ción de victoria
-[Dm]Si la [C]muerte no lo [Bb]pudo ven[Dm]cer
+[Dm]Si la [C]muerte no lo [A#]pudo ven[Dm]cer
 [Dm]¿Quién [Am]po[G]drá?
-[Bb]El [C]vive y rei[F]na[C]rá! (x2)
+[A#]Él [C]vive y rei[F]na[C]rá! (x2)
 
-[F]¡Él [Eb]vive, [Bb]Él [F]reina! [E] [Bb]
-[F]Él [Eb]vive [Bb]Él [F]vive y rei[E]na[Bb]rá! [F]
+[F]¡Él [Eb]vive, [A#]Él [F]reina! [E] [A#]
+[F]Él [Eb]vive [A#]Él [F]vive y rei[E]na[A#]rá! [F]
 `
   },
   {
@@ -249,18 +252,20 @@ Intro: [F] [Bb] [F] [Bb] [F] [Bb] [F] [Bb]
     categoria: "entrada",
     tonoOriginal: "F",
     letra: `
-[F]Toda la tierra te a[Dm]labe Señor,
-[A#]Te alabe la luna y el [C]sol.
-[F]Toda la tierra te a[Dm]labe Señor,
-[A#]Las estrellas te rindan lo[C]or.
+[F]Toda la tierra te [Dm]alabe Señor,
+Te [A#]alabe la luna y el [C]sol.
+[F]Toda la tierra te [Dm]alabe Señor,
+Las [A#]estrellas te rindan [C]loor.
 
 [Gm]Todos los reyes del [Dm]mundo Señor,
-[Gm]Se postren ante tu es[Dm]plendor,
+Se [Gm]postren ante tu es[Dm]plendor,
 [Gm]Exulten el cielo, la [Dm]tierra y el mar,
-[A#]Y estallen en una can[C]ción. (x2)
+Y es[A#]tallen en una can[C]ción. (x2)
 
-[F]Aleluya, a[Dm]leluya, [A#]Ha llegado el [C]reino de Dios,
-[F]Ha vencido el [Dm]Cordero, [A#]Ha triunfado con armas de [C]Amor. (x2)
+Ale[F]luya, ale[Dm]luya,
+Ha [A#]llegado el reino de [C]Dios,
+Ha [F]vencido el [Dm]Cordero,
+Ha [A#]triunfado con armas de [C]Amor. (x2)
 `
   },
   {
@@ -270,19 +275,25 @@ Intro: [F] [Bb] [F] [Bb] [F] [Bb] [F] [Bb]
     categoria: "entrada",
     tonoOriginal: "Gm",
     letra: `
-[Gm]Hacia ti, mo[D]rada Santa,
-[D7]hacia ti, tierra del sal[Gm]vador,
-[F]peregrinos, cami[D#]nantes,
-[D]vamos hacia ti.
+Hacia [Gm]ti, morada [D]Santa,
+hacia [D7]ti, tierra del [Gm]salvador,
+pere[F]grinos, cami[D#]nantes,
+vamos hacia [D]ti.
 
-[D7]Venimos a tu [Gm]mesa, [F]sellaremos tu pacto
-[D#]Comeremos tu carne, [Cm6]tu [D]sangre nos limpiará.
+[D7]Venimos a tu [Gm]mesa,
+sellaremos tu [F]pacto
+Comeremos tu [D#]carne,
+tu sangre nos [Cm6]limpia[D]rá.
 
-Reinaremos contigo, en tu morada santa,
-beberemos tu sangre, tu fe nos salvará.
+Reinaremos contigo,
+en tu morada santa,
+beberemos tu sangre,
+tu fe nos salvará.
 
-Somos tu pueblo santo que hoy camina unido.
-Tú vas entre nosotros, tu amor nos guiará.
+Somos tu pueblo santo
+que hoy camina unido.
+Tú vas entre nosotros,
+tu amor nos guiará.
 `
   },
   {
@@ -292,14 +303,15 @@ Tú vas entre nosotros, tu amor nos guiará.
     categoria: "entrada",
     tonoOriginal: "G",
     letra: `
-[G] [Bm] [C]Me acer[G]caré, al altar de Dios,
-[C]Al Dios que me [Am]da su ale[A7]gría y va[D]lor,
-[D7]A mi juven[G]tud. [Em]La, la, [Am]la, [D7]la…
+[G]Me [Bm]acercaré, [C]al altar de [G]Dios,
+[C]Al Dios que me [Am]da su [A7]alegría y [D]valor,
+A [D7]mi [G]juventud. [Em]La, la, [Am]la, la… [D7]
 
-[G]El Señor [Em]me ha creado, [C]Su amis[D7]tad me ha ofrecido,
-[G]En mi vida me [Em]orienta, en mi [C]muerte, [D7]Me es[G]pera,
-El Se[Em]ñor es mi [C]Padre, [D7]Y su [G]paz, [Em]un a[Am]migo. [D7]
-La, la, la, la…
+El [G]Señor me ha [Em]creado,
+Su [C]amistad me ha [D7]ofrecido,
+En mi [G]vida me orienta, en [Em]mi muerte, [C]
+Me [D7]espera, el [G]Señor es mi [Em]Padre,
+Y su [C]paz, [D7]un [G]amigo. [Em]La, la, la, [Am]la… [D7]
 `
   },
   {
@@ -309,32 +321,38 @@ La, la, la, la…
     categoria: "entrada",
     tonoOriginal: "Em",
     letra: `
-[Em]Nos has llamado al desierto [Am]Señor [B7]de la liber[Em]tad
-[F]Y esta el cora[B7]zón abi[Em]erto [Am]A la luz de tu ver[B7]dad
+Nos [Em]has llamado al desierto
+Se[Am]ñor de [B7]la liber[Em]tad
+Y está [F]el cora[B7]zón abier[Em]to
+A la [Am]luz de tu ver[B7]dad
 
-Subimos con esperanza la escalada Cuaresmal
-El pueblo de dios avanza hasta la cumbre pascual
+Subimos con esperanza
+La escalada Cuaresmal
+El pueblo de Dios avanza
+Hasta la cumbre pascual
 
-[Em]Tu pueblo, señor camina desde la aurora al ocaso
-[G]Tu pascua se encamina [D]Y te sigue paso a [Em]paso
+Tu [Em]pueblo, Señor camina
+Desde la aurora al ocaso
+Tu [G]pascua se encamina
+Y te [D]sigue paso a [Em]paso
 `
   },
   {
     id: 14,
     titulo: "JUNTOS CANTANDO LA ALEGRÍA",
-    autor: "Cesáreo Gabaraín",
+    autor: "Cesáreo Gabaráin",
     categoria: "entrada",
     tonoOriginal: "G",
     letra: `
-[G]Juntos can[D7]tando la ale[G]gría [G7]
-[C]De vernos unidos en la [Am]fe y el a[D7]mor;
-[G]Juntos sin[D7]tiendo en nuestras [G]vidas [G7]
-[C]La alegre pre[D7]sencia del Se[G]ñor.
+[G]Juntos [D7]cantando la [G]alegría [G7]
+De [C]vernos unidos en la [Am]fe y el [D7]amor;
+[G]Juntos [D7]sintiendo en nuestras [G]vidas [G7]
+La [C]alegre [D7]presencia del [G]Señor.
 
-[G]Somos la Iglesia pere[Em]grina que Él fundó,
-[C]Somos un pueblo que ca[Am]mina sin ce[D7]sar.
-[G]Entre cansancios y espe[Em]ranzas hacia Dios,
-[C]Nuestro a[D7]migo Je[G]sús nos llevará.
+[G]Somos la Iglesia [Em]peregrina que Él fundó,
+[C]Somos un pueblo que [Am]camina sin [D7]cesar.
+[G]Entre cansancios y [Em]esperanzas hacia Dios,
+Nuestro [C]amigo [D7]Jesús nos [G]llevará.
 
 Hay una fe que nos alumbra con su luz,
 Una esperanza que empapó nuestro esperar.
@@ -350,21 +368,29 @@ Nuestro amigo Jesús nos salvará.
   {
     id: 15,
     titulo: "JUNTOS COMO HERMANOS",
-    autor: "Cesáreo Gabaraín",
+    autor: "Cesáreo Gabaráin",
     categoria: "entrada",
     tonoOriginal: "D",
     letra: `
-[D]Juntos como her[Bm]manos [G]Miembros de una i[A]glesia,
-[D]Vamos cami[Bm]nando [G]Al en[A]cuentro del Se[D]ñor.
+[D]Juntos como [Bm]hermanos
+[G]Miembros de una [A]iglesia,
+[D]Vamos [Bm]caminando
+Al [G]encuentro [A]del [D]Señor.
 
-[D]Un largo cami[Bm]nar [G]Por el desierto bajo el [A]sol,
-[D]No podemos avan[Bm]zar [G]Sin la a[A]yuda del Se[D]ñor.
+[D]Un largo cami[Bm]nar
+Por el [G]desierto bajo el [A]sol,
+[D]No podemos avan[Bm]zar
+Sin la [G]ayuda [A]del [D]Señor.
 
-Unidos al rezar, unidos en una canción,
-Viviremos nuestra fe con la ayuda del Señor.
+Unidos al rezar,
+Unidos en una canción,
+Viviremos nuestra fe
+Con la ayuda del Señor.
 
-La iglesia en marche está, a un mundo nuevo vamos ya,
-Donde reinará el amor, donde reinará la paz.
+La iglesia en marcha está,
+A un mundo nuevo vamos ya,
+Donde reinará el amor,
+Donde reinará la paz.
 `
   },
   {
@@ -374,18 +400,17 @@ Donde reinará el amor, donde reinará la paz.
     categoria: "entrada",
     tonoOriginal: "E",
     letra: `
-Qué ale[E]gría [A]cuando me di[E]jeron,
+[B7]Qué [E]alegría [A]cuando [B7]me [E]dijeron,
 [F#m]Vamos a la [F#]casa del Se[B]ñor, [B7]
-[E]Ya están pi[E7]sando nuestros [A]pies, [Am]
-Tus um[E]brales [B]Jerusa[E]lén.
+Ya [E]están [E7]pisando nuestros [A]pies, [Am]
+Tus [E]umbrales [F#]Jerusa[B]lén. [E]
 
-[E]Jerusalén está fun[C#m]dada,
-Como ciu[F#]dad bien com[B]pacta, [B7]
-[E]Allá su[E7]ben las [A]tribus,
-[Am]las [E]tribus del Se[B7]ñor. [E]
+[E]Jerusalén [G#m]está [C#m]fundada, [F#]
+Como [B]ciudad [F#]bien [B]compacta, [B7]
+[E]Allá [E7]suben las [A]tribus, [Am]las [E]tribus [B7]del [E]Señor.
 
 Según las costumbres de Israel,
-A celebrar el nombre del señor,
+A celebrar el nombre del Señor,
 Ahí están los tribunales de justicia,
 En el palacio de David.
 
@@ -402,15 +427,15 @@ Te deseo todo bien.
     categoria: "entrada",
     tonoOriginal: "Em",
     letra: `
-[Em]Un pueblo que camina por el [D]mundo,
-[C]Gritando [B7]ven Se[Em]ñor.
-[Em]Un pueblo que busca en esta [D]vida,
-[C]La gran li[B7]bera[Em]ción.
+Un [Em]pueblo que camina por el [D]mundo,
+[C]Gritando [B7]ven [Em]Señor.
+Un [Em]pueblo que busca en esta [D]vida,
+La [C]gran [B7]liberación. [Em]
 
-[Am]Lo pobres siempre [D]esperan el ama[Em]necer,
-[Am]De un día más [D]justo y sin opre[Em]sión.
-[Am]Los pobres hemos [D]puesto la espe[Em]ranza,
-[C]En ti liber[B7]tador.
+Los [Am]pobres siempre [D]esperan el [Em]amanecer,
+De un [Am]día más [D]justo y sin [Em]opresión.
+Los [Am]pobres hemos [D]puesto la [Em]esperanza,
+En [C]ti [B7]libertador.
 `
   },
   {
@@ -420,13 +445,13 @@ Te deseo todo bien.
     categoria: "entrada",
     tonoOriginal: "C",
     letra: `
-[C]Vamos cami[Em]nado a la [F]casa del Se[G]ñor,
-[C]Juntos como her[Em]manos, en un [F]gran lazo de [G]amor.
-
-[F]Por qué Cristo ha de[G]mostrado, [C]Con sus [Em]obras la ver[Am]dad,
-[F]Porque solo un buen a[G]póstol, senti[C]rá feli[C7]cidad
-[F]Porque el mundo necesi[G]ta más a[Em]mor y liber[Am]tad,
-[F]Es por eso que ve[G]nimos a can[C]tar.
+[C]Vamos cami[Em]nando a la [F]casa del Se[G]ñor,
+[C]Juntos como [Em]hermanos, en un [F]gran lazo de [G]amor,
+Porque [F]Cristo ha [G]demostrado,
+Con sus [C]obras [Em]la ver[Am]dad.
+Porque [F]solo un buen [G]apóstol, [C]sentirá [C7]felicidad
+Porque el [F]mundo [G]necesita más [Em]amor y [Am]libertad,
+Es por [F]eso que [G]venimos a [C]cantar.
 `
   },
   {
@@ -437,43 +462,47 @@ Te deseo todo bien.
     tonoOriginal: "E",
     letra: `
 [E]Vamos, [C#m]vamos, [F#m]vamos,
-[B7]Vamos al al[E]tar, al [C#m]altar de [F#m]Dios,
-[B7]Que en Cristo te[E]nemos nuestr[C#m]a ale[F#m]gría,
-[B7]Y nuestra juven[E]tud: [C#m]la, [F#m]la, [B7]la, 
-[E]la, [C#m]la, [F#m]la, [B7]la, [E]laaa
+[B7]Vamos al [E]altar, al [C#m]altar de [F#m]Dios,
+[B7]Que en Cristo [E]tenemos nuestra [C#m]alegría, [F#m]
+Y [B7]nuestra [E]juventud: [C#m]la, la, [F#m]la, [D7]la… [G]
 
-[E]Cristo, [C#m]Cristo, [F#m]Cristo, 
-[B7]nos ofrece[E]rá, nos o[C#m]frece[F#m]rá,
-[B7]Su verdad y [E]vida, con [C#m]su pal[F#m]abra, 
-[B7]cantaremos [E]ya: [C#m]la, [F#m]la, [B7]la,
-[E]la, [C#m]la, [F#m]la, [B7]la, [E]laaa
+[E]Cristo, [C#m]Cristo, [F#m]Cristo,
+[B7]Nos ofrecerá, nos ofrecerá,
+Su verdad y vida, con su palabra,
+Cantaremos ya: [C#m]la, la, [F#m]la, [D7]la… [G]
 
-Gloria, gloria, gloria, al Dios del Amor, al Dios del Amor,
-Que nos ha reunido en torno a su mesa, para ser nuestro pan: la, la, la, la…
+Gloria, gloria, gloria,
+Al Dios del Amor, al Dios del Amor,
+Que nos ha reunido en torno a su mesa,
+Para ser nuestro pan: la, la, la, la…
 `
   },
   {
     id: 20,
     titulo: "VEN, VEN SEÑOR NO TARDES",
-    autor: "Cesáreo Gabaraín",
+    autor: "Cesáreo Gabaráin",
     categoria: "entrada",
     tonoOriginal: "E",
     letra: `
 [E]Ven, ven Señor no [F#m]tardes, [E]
-[F#m]Ven, ven que te [A]espera[E]mos. [B] [E]
-[E]Ven, ven Señor no [F#m]tardes, [E]
-[F#m]Ven [B]pronto Se[E]ñor.
+[F#m]Ven, ven que [A]te [E]espera [B]mos. [E]
+[E]Ven, ven Señor no [F#m]tardes,
+Ven [F#m]pronto [B]Se[E]ñor.
 
-[E]El mundo muere de [A]frío, [E]
-[F#m]El alma per[A]dió el ca[B]lor, [E]
-[E]Los hombres no son her[A]maanos, [E]
-[F#m]Al mundo le [A]falta a[E]mor.
+El [E]mundo muere de [A]frío, [E]
+El [F#m]alma [A]perdió el [B]calor, [E]
+Los [E]hombres no son [A]hermanos, [E]
+Al [F#m]mundo le [A]falta [E]amor.
 
-Envuelto en sombría noche, el mundo sin paz no ve.
-Buscando va una esperanza, buscando Señor tu Fe.
+Envuelto en sombría noche,
+El mundo sin paz no ve.
+Buscando va una esperanza,
+Buscando Señor tu Fe.
 
-Al mundo le falta vida, al mundo le falta luz,
-Al mundo le falta cielo, al mundo le faltas tú.
+Al mundo le falta vida,
+Al mundo le falta luz,
+Al mundo le falta cielo,
+Al mundo le faltas tú.
 `
   },
   {
@@ -483,16 +512,22 @@ Al mundo le falta cielo, al mundo le faltas tú.
     categoria: "entrada",
     tonoOriginal: "E",
     letra: `
-[E]Venid a cele[C#m]brar, la [E]Pascua del Se[C#m]ñor,
-[F#m]la juventud e[B7]terna de su a[E]mor. (x2) [B7]
+Ve[E]nid a cele[C#m]brar, la [E]Pascua del [C#m]Señor,
+la [F#m]juventud [B7]eterna de su [E]amor. [B7](x2)
 
-[E]Venid a contem[C#m]plar [F#m]la luz de un nuevo [B7]sol,
-[C#m]la paz podemos decla[A]rar, [F#]el triunfo del a[B7]mor,
-[E]hoy resuci[C#m]tó y [E]la liber[F#m]tad [B7]salió de su prisión.
+Ve[E]nid a contem[C#m]plar
+la [F#m]luz de un nuevo [B7]sol,
+la [C#m]paz podemos [A]declarar,
+el [F#]triunfo del [B7]amor,
+[E]hoy [C#m]resucitó y [E]la [F#m]libertad
+salió de [B7]su prisión.
 
-Venid a contemplar que todo estalla en flor,
-la primavera vuelve ya vestida de color
-hoy resucito, y la libertad nos abre el corazón.
+Venid a contemplar
+que todo estalla en flor,
+la primavera vuelve ya
+vestida de color
+hoy resucito, y la libertad
+nos abre el corazón.
 `
   },
   {
@@ -502,57 +537,70 @@ hoy resucito, y la libertad nos abre el corazón.
     categoria: "entrada",
     tonoOriginal: "G",
     letra: `
-[G]Venimos [Bm]hoy a tu altar, [C]A can[D]tarte Señor,
-[C]Pues Tú eres la ale[G]gría, [D7]De nuestro cora[G]zón.
+Ve[G]nimos hoy a tu [Bm]altar,
+A [C]cantarte [D]Señor,
+Pues [C]Tú eres la ale[G]gría,
+[D7]De nuestro [G]corazón.
 
-[G]Tú hiciste los [Em]cielos, [C]Los llenas de estrellas, [D]De luz y color.
-[G]Tú pintaste la au[Em]rora, [C]Hiciste las nubes, [D]Las puestas de sol.
+[G]Tú hiciste los [Em]cielos,
+Los llenas de es[C]trellas,
+De luz y co[D]lor.
+[G]Tú pintaste la [Em]aurora,
+Hiciste las [C]nubes,
+Las puestas de [D]sol.
 
-Tú creaste la risa, la paz y la dicha, la felicidad.
-Tú al darnos la vida, nos das la riqueza, tu eterna amistad.
+Tú creaste la risa,
+La paz y la dicha,
+La felicidad.
+Tú al darnos la vida,
+Nos das la riqueza,
+Tu eterna amistad.
 `
   },
   {
     id: 23,
     titulo: "VIENEN CON ALEGRÍA",
-    autor: "Cesáreo Gabaraín",
+    autor: "Cesáreo Gabaráin",
     categoria: "entrada",
     tonoOriginal: "E",
     letra: `
-[E]Vienen con ale[B7]gría Se[E]ñor,
-[B7]Cantando viene con ale[E]gría Señor,
+[E]Vienen con [B7]alegría [E]Señor,
+Cantando viene con [B7]alegría [E]Señor,
 [A]Los que caminan por la [E]vida Señor,
-[F#]Sembrando tu [C#m]Paz [F#]y A[B]mor. [B] [F#] [B] [E]
+Sem[F#]brando tu [C#m]Paz y [F#]Amor. [B]
+//Sem[B]brando tu [F#]Paz [B]y [E]Amor//
 
-[E]Vienen trayendo la espe[B7]ranza, [E]
-A un mundo cargado de ansiedad,
-A un mundo que busca y que no alcanza, [B7]caminos de Amor y de Amis[E]tad.
+[E]Vienen trayendo la esperanza,
+A un [B7]mundo cargado de an[E]siedad,
+A un [E]mundo que busca y que no alcanza,
+[B7]Caminos de Amor y de Amis[E]tad.
 
-Vienen trayendo entre sus manos, esfuerzos de hermanos por la Paz,
-Deseos de un mundo más humano, que hable del bien y la Verdad.
+Vienen trayendo entre sus manos,
+Esfuerzos de hermanos por la Paz,
+Deseos de un mundo más humano,
+Que hable del bien y la Verdad.
 `
   },
-    {
+  {
     id: 241,
     titulo: "ENTRA JESUS",
     autor: "Anónimo",
     categoria: "entrada",
     tonoOriginal: "C",
     letra: `
-[C]Cuando escuches la [A7]voz del Se[Dm]ñor, [G7]
-[C]Que te está hablando [Am]a tu corazón,
-[Dm]No te resistas, [G7]ni quieras seguir,
-[C]Como un rebelde.
+[C]Cuan[A7]do es[Dm]cuches la voz del Se[G7]ñor,
+Que te está ha[C]blando a tu cora[Am]zón,
+No te re[Dm]sistas, ni quieras se[G7]guir,
+Como un re[C]belde.
 
-[C]Porque Él está espe[A7]rando a la [Dm]puerta, [G7]
-[C]A que le habrás [Am]tu corazón,
-[Dm]Para entrar y mo[G7]rar junto a ti,
-[C]Toda la vida.
+Porque Él está esperando a la puerta,
+A que le abras tu corazón,
+Para entrar y morar junto a ti, toda la vida.
 
-[F]Entra Je[G]sús toma mi [C]ser, [Am]
-[F]Toma mi [G]vida que es para [C]ti,
-[F]Y entre tus [G]brazos quiero sa[Em]ber, [Am]
-[F]Cuánto me [G]amas. (x2) [C]
+[C]Entra [F]Jesús toma mi [G]ser,
+Toma mi [Em]vida que es para [Am]ti,
+Y entre tus [F]brazos quiero sa[G]ber,
+Cuánto me [C]amas. (x2)
 `
   },
     {
