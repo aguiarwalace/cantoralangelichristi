@@ -2557,341 +2557,480 @@ Veo tu grandeza y mi pequeñez,
     id: 72,
     titulo: "A TI SEÑOR",
     autor: "Anónimo",
-    categoria: "Ofertorio",
+    categoria: "ofertorio",
     tonoOriginal: "E",
     letra: `
-[E]A ti Señor, [A]Te ofrezco el [E]pan,
-[C#m]Acéptalo, es [F#m]nuestro [B7]don,
-[E]Salmo de a[A]mor, signo de uni[E]dad, [A]Bendi[E]celo, [A]con tu bon[B]dad. [E] [A] [E]
+A ti Se[E]ñor,
+[A]Te ofrezco el [E]pan,
+Acépta[C#m]lo, es nuestro [F#m]don, [B7]
+Salmo de a[E]mor, [A]signo de uni[E]dad,
+[A]Bendíce[E]lo, [A]con [B]tu bon[E]dad. [A] [E]
 
-El santo altar, nos reunirá, Al ofrecer oh Padre Dios,
-Este licor, fruto de la Vid, A ti Señor, te alabaré.
+El santo altar, nos reunirá,
+Al ofrecer oh Padre Dios,
+Este licor, fruto de la vid,
+A ti Señor, te alabaré.
 
-Congrega Dios, junto al altar, A los que en ti, han de vivir,
-Juntos están, para celebrar, Tu memorial, de redención.
+Congrega Dios, junto al altar,
+A los que en ti, han de vivir,
+Juntos están, para celebrar,
+Tu memorial, de redención.
 `
   },
   {
     id: 73,
     titulo: "BENDITO SEAS SEÑOR",
-    autor: "Anónimo",
-    categoria: "Ofertorio",
+    autor: "P. Cristóbal Fones, La mesa de todos",
+    categoria: "ofertorio",
     tonoOriginal: "E",
     letra: `
-[E]Bendito seas, Se[D]ñor, [A]Dios del Uni[B4]verso, [E]
-[G]Por este pan, fruto de la [D]tierra,
-[E]Y del tra[C#7]bajo del [F#]hombre, [B]Que recibimos de tu generosi[E]dad,
-[B]Y ahora te presen[E]tamos, [G]él será para nos[B]otros [F#]Pan [F#7]de Vi[B]daa,
-[G]Él será para nos[B]otros [F#]Pan [F#7]de Vi[B]daa.
+[E]Bendito seas, Se[D]ñor, [A]Dios del [B4]Uni[E]verso,
+[G]Por este pan, [D]fruto de la tierra,
+[E]Y del tra[C#7]bajo del [F#]hombre,
+[B]Que recibimos de tu [E]generosidad,
+[B]Y ahora te presen[E]tamos,
+[G]Él será para no[B]sotros [F#]Pan de [F#7]Vi[B]daa,
+[G]Él será para no[B]sotros [F#]Pan de [F#7]Vi[B]daa.
 
-Bendito seas, Señor, Dios del Universo, por este vino, fruto de la vid, y del trabajo del hombre que recibimos de tu generosidad, y ahora te presentamos, Él será para nosotros bebida de salvación.
+Bendito seas, Señor, Dios del Universo,
+Por este vino, fruto de la vid,
+Y del trabajo del hombre
+Que recibimos de tu generosidad,
+Y ahora te presentamos,
+Él será para nosotros bebida de salvación,
+Él será para nosotros bebida de salvación.
 `
   },
   {
     id: 74,
     titulo: "BENDITO SEAS SEÑOR (T2)",
     autor: "Anónimo",
-    categoria: "Ofertorio",
+    categoria: "ofertorio",
     tonoOriginal: "Dm",
     letra: `
-[Dm]Bendito seas Señor, [Gm]Por [A7]este [Dm]pan y este vino
-[A#]Que gene[Dm]roso nos diste [Gm]Para cami[A7]nar contigo
-[Dm]Y será para nos[Gm]otros [Dm]Alimento [A7]en el ca[D]mino
-[D]Te ofrecemos el tra[G]bajo, las [Em]penas [A7]y la ale[Dm]gría
-[Em]El [F#]pan nos ali[Bm]menta [G]y el a[A7]fán de cada día.
+[Dm]Bendito seas Señor,
+Por este [Gm]pan y [A7]este vi[Dm]no
+Que genero[Bb]so nos dis[Dm]te
+Para ca[Gm]minar con[A7]tigo
+Y se[Dm]rá para no[Gm]sotros
+[Dm]Alimento en [A7]el cami[D]no
+[D]Te ofrecemos el trabajo, las [G]penas [Em]y la [A7]alegrí[Dm]a
+El pan [Em]nos ali[F#]menta [Bm]y el a[G]fán de cada [A7]día
 
-Te ofrecemos nuestro barro que oscurece nuestras vidas,
-Y el vino que no empleamos para curar las heridas.
+Te ofrecemos nuestro barro
+Que oscurece nuestras vidas,
+Y el vino que no empleamos
+Para curar las heridas.
 `
   },
   {
     id: 75,
     titulo: "ESTE PAN Y VINO SEÑOR",
-    autor: "Anónimo",
-    categoria: "Ofertorio",
+    autor: "Carmelo Erdozain",
+    categoria: "ofertorio",
     tonoOriginal: "E",
     letra: `
-[E]Este pan y [A]vino Se[E]ñor, 
-[A]Se transfor[B7]mará, [E]
-[A]En tu Cuerpo y [E]Sangre Señor, 
-[A]Es [B7]nuestro man[E]jar.
+[E]Este pan y [A]vino Se[E]ñor, [A]se trans[B7]forma[E]rá,
+En tu Cuerpo y [A]Sangre Se[E]ñor,
+[A]Es nues[B7]tro man[E]jar.
 
-[E]Gracias al [A]sol y al la[E]brador, 
-[A]En el al[E]tar flo[E7]recen hoy,
-[A]Las es[B7]pigas, los ra[G#m]ci[C#m]mos, 
-[A]Que presen[B7]tamos a Dios.
+[E]Gracias al sol y [A]al labra[E]dor,
+En el altar [A]florecen [E]hoy, [E7]
+[A]Las es[B7]pigas, [G#m]los ra[C#m]cimos,
+[A]Que presentamos a [B7]Dios.
 
-Lo que sembré con mi dolor, 
-lo que pedí en mi oración,
-Hoy son frutos, son ofrendas, 
-que presentamos a Dios.
+Lo que sembré con mi dolor,
+Lo que pedí en mi oración,
+Hoy son frutos, son ofrendas,
+Que presentamos a Dios.
 `
   },
   {
     id: 76,
     titulo: "ESTO QUE TE DOY",
-    autor: "Anónimo",
-    categoria: "Ofertorio",
+    autor: "Eduardo Ortiz Tirado",
+    categoria: "ofertorio",
     tonoOriginal: "D",
     letra: `
-[D]Esto que te [F#m]doy, 
-es [G]vino y pan Se[A]ñor,
-[G]Esto que te [D]doy 
-es mi tra[A]bajo,
-[G]Es mi cora[A]zón, mi alma, [F#m]
-Es mi cuerpo y mi ra[Bm]zón,
-[G]El es[A]fuerzo de mí cami[D]nar. [A]
+[D]Esto que te [F#m]doy, es [G]vino y pan Se[A]ñor,
+[G]Esto que te [D]doy es mi tra[A]bajo,
+[G]Es mi cora[A]zón, mi alma,
+[F#m]Es mi cuerpo y [Bm]mi razón,
+[G]El esfuerzo [A]de mi cami[D]nar. [A]
 
-[D]Toma mi [F#m]vida, 
-[G]ponla en tu cora[A]zón,
-[D]Dame tu [F#m]mano 
-[G]y lléva[A]me,
-[G]Cambia mi [A]pan en tu Carne, 
-[F#m]Y mi vino en tu [Bm]Sangre,
-[G]Y a mi Se[A]ñor [D]renuéva[D7]me, 
+[D]Toma mi [F#m]vida, [G]ponla en tu cora[A]zón,
+[D]Dame tu [F#m]mano [G]y llé[A]vame,
+[G]Cambia mi [A]pan en tu Carne,
+[F#m]Y mi vino [Bm]en tu Sangre,
+Y a [G]mi Señor [A]renué[D]vame, [D7]
 [G]Límpiame [A]y sálva[D]me.
 
-Esto que te doy mi vida es Señor, es mi amor, también es mi dolor, es la ilusión mis sueños, es mi gozo y mi llorar, es mi canto y mi oración.
+Esto que te doy mi vida es Señor,
+Es mi amor, también es mi dolor,
+Es la ilusión mis sueños,
+Es mi gozo y mi llorar,
+Es mi canto y mi oración.
 
-Esto que te doy no sólo yo, Señor, esta voz también es de mi hermano. Es la unión, la paz, un orden, armonía y felicidad, es un canto en comunidad.
+Esto que te doy no sólo yo, Señor,
+Esta voz también es de mi hermano.
+Es la unión, la paz, el orden,
+Armonía y felicidad,
+Es un canto en comunidad.
 `
   },
   {
     id: 77,
     titulo: "EL SEMBRADOR",
     autor: "Anónimo",
-    categoria: "Ofertorio",
+    categoria: "ofertorio",
     tonoOriginal: "D",
     letra: `
-[D]Era un sembra[F#m]dor [G]Que iba en busca, de una [D]tierra
-[F#7]Donde sem[Bm]brar [G]Aquella se[D]milla, que al [G]mundo da[D]ría [G]La [D]paz, [G]la [D]paz [A7]
+[D]Era un sembra[F#m]dor
+[G]Que iba en busca, [D]de una tierra
+[F#7]Donde sembrar [Bm]
+[G]Aquella semi[D]lla, [G]que al mundo da[D]ría
+[G]La [D]paz, [G]la [D]paz [A7]
 
-[D]Con María [F#m]hoy te ofrecemos [G]Este vino y [A]este pan
-[F#7]Que en tu [Bm]cuerpo y en tu sangre [G]Pronto se [E7]converti[A7]rán.
+Con [D]María hoy te o[F#m]frecemos
+[G]Este vino y [A]este pan
+Que en tu [F#7]cuerpo y [Bm]en tu sangre
+[G]Pronto se [E7]conver[A7]tirán
 
-Y María era la tierra que en su seno se formó, la semilla más amada de la huerta del señor.
-Y por fin llegó el gran día la semilla germinó, Jesucristo había nacido y con Él la redención.
+Y María era la tierra
+Que en su seno se formó,
+La semilla más amada
+De la huerta del Señor
+Y por fin llegó el gran día
+La semilla germinó,
+Jesucristo había nacido
+Y con Él la redención.
 `
   },
   {
     id: 78,
     titulo: "HEMOS ENTREGADO",
-    autor: "Anónimo",
-    categoria: "Ofertorio, boda",
+    autor: "Federico Carranza",
+    categoria: "ofertorio, boda",
     tonoOriginal: "C",
     letra: `
 [C]Hemos entre[G]gado nuestras [Am]vidas al Se[Em]ñor,
 [F]No hay mayor bendi[Dm]ción que ser de [G]Él.
 [C]Hemos entre[G]gado nuestras [Am]vidas al Se[Em]ñor,
-[F]Y el ahora nos [Dm]da su vida e[C]te-[G]er-[F]na.
+[F]Y él ahora nos [Dm]da su vida e[C]te-[G]er-[F]na.
 
-[Am]Bendito seas Se[F]ñor por este pan,
+Ben[Am]dito seas Señor por [F]este pan,
 [G]Fruto de la tierra y del tra[C]bajo del [G]hombre.
-[Am]Bendito seas Se[F]ñor por este vino,
-[G]Que hemos recibido de tu a[C]mor y bon[G]dad.
+Ben[Am]dito seas Señor por [F]este vino,
+[G]Que hemos recibido de tu [C]amor y bon[G]dad.
 
-Y ahora Señor te presentamos el pan, y el vino que tú convertirás. En el cuerpo y sangre de tu hijo Jesús, pan de vida y bebida de salvación.
+Y ahora Señor te presentamos el pan,
+Y el vino que tú convertirás.
+En el cuerpo y sangre de tu hijo Jesús,
+Pan de vida y bebida de salvación.
 `
   },
   {
     id: 79,
     titulo: "HOY SEÑOR",
     autor: "Anónimo",
-    categoria: "Ofertorio",
+    categoria: "ofertorio",
     tonoOriginal: "C",
     letra: `
-[C]Hoy Se[G]ñor, [F]venimos a ofre[G]certe este hu[C]milde [G]pan,
-[F]Que es fruto del tra[G]bajo de la humani[C]dad, [G]
-[F]Que es digno de fraterni[G]da-a-[C]ad, [G] [F] [G]Fe, espe[C]ranza y cari[C7]dad.
+[C]Hoy Se[G]ñor,
+[F]venimos [G]a ofrecerte [C]este humilde [G]pan,
+[F]Que es fruto [G]del trabajo [C]de la humani[G]dad,
+[F]Que es digno [G]de fraterni[C]da-[G]a-[F]ad,
+Fe, espe[G]ranza y cari[C]dad. [C7]
 
-[F]Tómalo, a[G]cép[Em]talo, [Am] [F]Por amor trans[G]fórmalo, [C] [C7]
-[F]En el [G]cuerpo de Je[Em]sús, [Am] [F]Bendito [G]seas Se[C]ñor.
+[F]Tóma[G]lo, a[Em]cép[Am]talo,
+[F]Por [G]amor transfórma[C]lo, [C7]
+[F]En el [G]cuerpo [Em]de Je[Am]sús,
+[F]Bendito [G]seas Se[C]ñor.
 
-Hoy Señor, venimos a ofrecerte el Vino que nos das, para que lo recibas en tu santo altar, que digno de fraternidad, fe, esperanza y caridad. Tómalo, acéptalo. Por amor transfórmalo, en la sangre de Jesús, bendito seas Señor.
+Hoy Señor,
+Venimos a ofrecerte el vino que nos das,
+Para que lo recibas en tu santo altar,
+Que digno es de fraternidad,
+Fe, esperanza y caridad.
+
+Tómalo, acéptalo.
+Por amor transfórmalo,
+En la sangre de Jesús,
+Bendito seas Señor.
 `
   },
   {
     id: 80,
     titulo: "PADRE HOY TE OFREZCO ESTOS DONES",
     autor: "Anónimo",
-    categoria: "Ofertorio",
+    categoria: "ofertorio",
     tonoOriginal: "C",
     letra: `
-[C]Padre hoy te [Dm]ofrezco estos dones, [C]Y te pido ben[Dm]digas mis labores,
-[F]Son el fruto de la [G]tierra, [C]Son mi [C/B]diario cami[Am]nar,
-[F]Son mi vida son mi entrega, mi ver[G]dad.
+[C]Padre hoy te o[Dm]frezco estos dones,
+Y te [C]pido bendigas [Dm]mis labores,
+[F]Son el fruto [G]de la tierra,
+Son mi [C]diario [C/B]ca[Am]minar,
+Son mi [F]vida son mi entrega, mi ver[G]dad.
 
-Padre, hoy yo en ti me confío, y te ofrezco, cuanto he recibido, todo Tú me lo has dado es tuyo mi Dios, pues cuanto en mi tú has confiado, te doy cuentas Señor.
+Padre, hoy yo en ti me confío,
+Y te ofrezco, cuanto he recibido,
+Todo Tú me lo has dado es tuyo mi Dios,
+Pues cuanto en mí tú has confiado,
+Te doy cuentas Señor.
 
-[C]Tómalos, ben[Em]dícelos, [F]Conviértelos en Cuerpo y Sangre de Je[G]sús,
-[C]Tómalos, ali[Em]menta hoy, [F]Al pueblo que tú [G]compraste
-[C]Con la sangre de Je[Am]sús, [F]Al morir Él por nos[G]otros en la [C]cruz.
+Tóma[C]los, bendíce[Em]los,
+Conviérte[F]los en Cuerpo y Sangre de Je[G]sús,
+Tóma[C]los, alimenta [Em]hoy,
+Al pueblo [F]que tú com[G]praste
+Con la [C]sangre de Je[Am]sús,
+Al mo[F]rir Él por no[G]sotros en la [C]cruz.
 `
   },
   {
     id: 81,
     titulo: "POR AMOR",
     autor: "Anónimo",
-    categoria: "Ofertorio",
+    categoria: "ofertorio",
     tonoOriginal: "Am (capo4)",
     letra: `
 Capo: 4
 Intro: [Am] [Em] [F] [E]
 
 [Am]Padre a[Em]cepta con a[F]mor el [E]dulce sacri[Am]ficio
-[Em]Del justo que mu[F]rió pa[E]gando mi de[Am]lito
-[Em]Quisiera hoy Se[F]ñor ser [E]víctima de a[Am]mor
-[Em]Uniendo esta obla[F]ción mi [E]pobre cora[F]zón [E]
+Del jus[Em]to que mu[F]rió pa[E]gando mi de[Am]lito
+Quisie[Em]ra hoy Se[F]ñor ser víc[E]tima de [Am]amor
+U[Em]niendo esta obla[F]ción mi [E]pobre cora[F]zón [E]
 
-[F]Pan y vino en el al[E]tar [F]Serán a hora cuerpo y sangre del Se[E]ñor
-[F]Convertidos en dulce man[G]jar.
+[F]Pan y vino en el al[E]tar
+[F]Serán ahora cuerpo y [E]sangre del Señor
+[F]Convertidos en dul[G]ce manjar
 
 [C]Padre acepta con a[G]mor mi tierno cora[Dm]zón
-[Am]Lo hago por Je[G]sús lo hago por a[C]mor
-[G]Acepta con a[Dm]mor mi tierno cora[Am]zón [G]Lo hago por Je[C]sús lo hago por a[G]mor-[E]
+Lo hago por Je[Am]sús lo ha[G]go por a[C]mor
+Acepta con a[G]mor mi tierno cora[Dm]zón
+Lo hago por Je[Am]sús lo ha[G]go por a[C]mor
 
-[Am]Hoy y para [Em]siempre vivi[F]ré uni[E]da al cruci[Am]ficado
-[Em]Padre es[F]cucha la ora[E]ción que elevo con fer[Am]vor
-[Em]Quiero entre[F]garme hoy junto [E]con tu hijo a[Am]mado
-[Em]Ser uno [F]solo en [E]ti y vi[F]vir con el a[Em]mado [E]para ser
-[F]en tu cuerpo y sangre inmo[G]lado tam[C]bién.
+[G] [E]
 
-[G]Acepta con a[Dm]mor mi tierno cora[Am]zón [G]Lo hago por Je[C]sús lo hago por a[G]mor.
-[G]En tus manos [Dm]pongo mi ser mi gran debili[Am]dad [G]En ti con[C]fiaré cuando haya tempes[G]tad.
+[Am]Hoy y para siem[Em]pre vivi[F]ré uni[E]da al cru[Am]cificado
+Padre es[Em]cucha la o[F]ración que [E]elevo con fer[Am]vor
+Quie[Em]ro entregarme [F]hoy junto [E]con tu hijo
+[Am]amado
+Ser [Em]uno solo en [F]ti y vi[E]vir con el [F]a[Em]mado
+pa[E]ra ser
+[F]en tu cuerpo y sangre [G]inmolado tam[C]bién
 
-Padre acepta con amor mi tierno corazón... (hasta el final).
+Acepta [G]con amor mi tierno cora[Dm]zón
+Lo hago por Je[Am]sús lo ha[G]go por a[C]mor
+En tus manos pongo mi [G]ser mi gran debi[Dm]lidad
+En ti confia[Am]ré cuan[G]do haya tempes[C]tad
+Padre acepta con a[G]mor mi tierno cora[Dm]zón
+Lo hago por Je[Am]sús lo ha[G]go por a[C]mor a [G]Ti [Dm]
+Lo hago por Je[Am]sús lo ha[G]go por a[C]mor.
 `
   },
   {
     id: 82,
-    titulo: "SUBE A JERUSALEN",
+    titulo: "SUBE A JERUSALÉN",
     autor: "Anónimo",
-    categoria: "Ofertorio",
+    categoria: "ofertorio",
     tonoOriginal: "D",
     letra: `
-[D]Sube a Jeru[F#]salén [Bm]Virgen gene[G]rosa [A2]sin i[D]gual
-[F#]Ve a presentar a [Bm]Dios, tu niñito: [Em]luz que lle[G]gó en navi[A2]dad [A7]
-[D]Y, junto a [F#]su [Bm]cruz [G]cuando él mu[A2]rió, quedas de [D]pie. [D4] [D]
-[F#]Si el te sal[Bm]vó, más lo ofre[Em]ciste [A2]por nos[A2]otros con tu [D]fe. [A2]
+[D]Sube [F#]a Jeru[Bm]salén
+[Bm/A]Virgen gene[G]rosa [A2]sin i[D]gual
+[F#]Ve a presentar a [Bm]Dios, tu niñito:
+[Em]luz que lle[G]gó en na[A2]vidad [A7]
 
-Vamos a renovar este sacrificio de Jesús muerte y resurrección vida que brotó de su ofrenda en la cruz.
+[D]Y, jun[F#]to a [Bm]su cruz
+[G]cuando [A2]él murió, [D]quedas [D4]de [D]pie.
+[F#]Si él te sal[Bm]vó, mas lo [Em]ofreciste
+[A2]por no[A2]sotros con [D]tu fe. [A2]
 
-Madre, ven a enseñar a hacer la vida una oblación. Culto agradable a Dios es hacer la ofrenda del propio corazón.
+Vamos a renovar
+este sacrificio de Jesús
+muerte y resurrección
+vida que brotó
+de su ofrenda en la cruz.
+
+Madre, ven a enseñar
+a hacer la vida una oblación.
+Culto agradable a Dios es hacer
+la ofrenda del propio corazón
 `
   },
   {
     id: 83,
     titulo: "TE OFRECEMOS PADRE NUESTRO",
     autor: "Anónimo",
-    categoria: "Ofertorio",
+    categoria: "ofertorio",
     tonoOriginal: "C",
     letra: `
-[C]Te ofrecemos padre nuestro, [G7]Con el vino y con el pan
-Nuestras penas y alegrías [C]El trabajo y nuestro afán.
+Te ofre[C]cemos Padre nuestro,
+Con el vino y con el [G7]pan
+Nuestras penas y alegrías
+El trabajo y nuestro a[C]fán.
 
-[D]Como el trigo de los [G]campos, [D]Bajo el signo de la [G]cruz.
-[D]Se transforma en nuestras [G]vidas [D]Como el cuerpo de Je[G]sús. [G7]
+Como el [D]trigo de los [G]campos,
+Bajo el [D]signo de la [G]cruz.
+Se trans[D]forma en nuestras [G]vidas
+Como el [D]cuerpo de Je[G]sús. [G7]
 
-A los pobres de la tierra, a los que sufriendo están, cambia su dolor en vino como la uva en el agar.
+A los pobres de la tierra
+A los que sufriendo están
+Cambia su dolor en vino
+Como la uva en el lagar
 `
   },
   {
     id: 84,
     titulo: "TE PRESENTAMOS EL VINO Y EL PAN",
-    autor: "Anónimo",
-    categoria: "Ofertorio",
+    autor: "Juan Antonio Espinoza",
+    categoria: "ofertorio",
     tonoOriginal: "E",
     letra: `
 [E]Te presentamos el [A]vino y el [E]pan,
-[A]Bendito [E]seas por [B7]siempre Se[E]ñor. (x2)
+Ben[A]dito [E]seas por [B7]siempre Se[E]ñor. (x2)
 
-[E]Bendito seas Se[A]ñor, [E]Por [A]este pan que nos [E]diste,
-[A]Fruto de la tierra, [E]Y del tra[B7]bajo de los hombres.
+Ben[E]dito [A]seas Se[E]ñor,
+Por [A]este pan que nos [E]diste,
+[A]Fruto de la tierra,
+Y del [E]trabajo de los [B7]hombres.
 
-Bendito seas Señor, el vino tú nos lo diste, fruto de la tierra y del trabajo de los hombres.
+Bendito seas Señor,
+El vino tú nos lo diste,
+Fruto de la tierra
+Y del trabajo de los hombres.
 `
   },
   {
     id: 85,
     titulo: "TÚ VENDRÁS",
     autor: "Anónimo",
-    categoria: "Ofertorio",
+    categoria: "ofertorio",
     tonoOriginal: "C",
     letra: `
 Como espe[C]ramos, que [G7]venga,
-El [C]tiempo, de la [F]siega en [G]el [C]trigal;
+El [C]tiempo, de la [F]siega en [G]el tri[C]gal;
 Para transformar, los [F]granos
 Que obte[C]nemos en [D]un trozo de [G]pan,
 Pan que es espe[C]ranza, de que [G7]tú esta[C]rás,
-[F]Pronto a nuestro [G]la-[C]do. [C7] _
+[F]Pronto a nuestro [G]la-[C]do. [C7]
 {bold}
 Porque [F]tú, ven[G]drás Señor,
 [Em]Te converti[Am]rás,
-En el [F]pan que [G]da la salva[C]ción. [C7] _ (x2){/bold}
+En el [F]pan que [G]da la salva[C]ción. [C7] (x2)
+{/bold}
 
 Como espe[C]ramos, que [G7]venga,
 El [C]tiempo de la [F]uva en [G]el la[C]gar,
 Y ver transformar el [F]jugo,
 Que obte[C]nemos, en [D]vino de bond[G]ad,
-Vino que es cer[C]teza, de que [G7]Tú esta[C]rás,
+Vino que es cer[C]teza, de que [G7]tú esta[C]rás,
 [F]Siempre a nuestro [G]la-[C]do. [C7]
 
-{bold}Porque [F]tú, ven[G]drás Señor,
+{bold}
+Porque [F]tú, ven[G]drás Señor,
 [Em]Te converti[Am]rás,
-en be[F]bida que [G]da la salva[C]ción. [C7](x2){/bold}
+en be[F]bida que [G]da la salva[C]ción. [C7] (x2)
+{/bold}
 
 Pan y [F]vino que [G]da la salva[C]ción.
 `
   },
+  /*{
+    id: "85a",
+    titulo: "TÚ VENDRÁS",
+    autor: "Anónimo",
+    categoria: "ofertorio",
+    tonoOriginal: "C",
+    letra: `
+Como espe[C]ramos, que [G7]venga,
+El [C]tiempo, de la [F]siega en [G]el tri[C]gal;
+Para transformar, los [F]granos
+Que obte[C]nemos en [D]un trozo de [G]pan,
+Pan que es espe[C]ranza, de que [G7]tú esta[C]rás,
+[F]Pronto a nuestro [G]la-[C]do. [C7]
+
+Porque [F]tú, ven[G]drás Señor,
+[Em]Te converti[Am]rás,
+En el [F]pan que [G]da la salva[C]ción. [C7] (x2)
+
+Como esperamos, que venga,
+El tiempo de la uva en el lagar,
+Y ver transformar el jugo,
+Que obtenemos, en vino de bondad,
+Vino que es certeza, de que tú estarás,
+Siempre a nuestro lado.
+
+Porque tú, vendrás Señor,
+Te convertirás en bebida,
+Que da la salvación. (x2)
+
+Pan y [F]vino que [G]da la salva[C]ción.
+`
+  },*/
   {
     id: 86,
     titulo: "VINO Y PAN",
     autor: "Anónimo",
-    categoria: "Ofertorio",
+    categoria: "ofertorio",
     tonoOriginal: "D",
     letra: `
-[D]Vino y [A]pan se conver[Bm]tirán, [F#m]En tu [G]Cuerpo y en tu [D]Sangre, [A]Hoy mi Se[D]ñor.
+[D]Vino y [A]pan se [Bm]converti[F#m]rán,
+En tu [G]Cuerpo y en tu [D]Sangre,
+[A]Hoy mi Se[D]ñor.
 
-Pan es el fruto del inmenso amor, que nos viene mi buen Jesús.
-Vino es el fruto de gran dolor, que padeciste, por nosotros en la cruz.
+Pan es el fruto del inmenso amor,
+Que nos viene mi buen Jesús.
+
+Vino es el fruto de gran dolor,
+Que padeciste, por nosotros en la cruz.
 `
   },
   {
     id: 87,
     titulo: "VINO Y PAN EN OBLACIÓN",
-    autor: "Anónimo",
-    categoria: "Ofertorio",
+    autor: "Misa de Juventud, C. Camacho",
+    categoria: "ofertorio",
     tonoOriginal: "Am",
     letra: `
-[Am]Vino y [Dm]Pan [Am]en obla[G]ción, [C]Esperan el mi[F]lagro del Se[G]ñor.
-[C]Ve nuestra o[Em]frenda, [F]Sobre tu [G]santo al[C]tar.
-[G#]Era en Los [D#]campos [C#]dulce [C]vid y tri[G]gal.
-Pero, tú, por tu bondad, transformas nuestra ofrenda en ti, Señor.
-Toma mi vida, Y también cambiará, llena mi alma, De tu gracia y tu paz, amén.
+[Am]Vino y [Dm]Pan [Am] en obla[G]ción,
+[C]Esperan [F]el milagro [A#]del Se[G]ñor.
+
+[C]Ve nuestra o[Em]frenda,
+[F]Sobre [G]tu santo al[C]tar.
+[G#]Era en los [D#]campos [C#]dulce [C]vid y tri[G]gal.
+
+Pero, tú, por tu bondad,
+Transformas nuestra ofrenda en ti, Señor.
+
+Toma mi vida, y también cambiará,
+Llena mi alma, de tu gracia y tu paz, [C]amén.
 `
   },
-{
-  id: 391,
-  titulo: "Padre de Bondad",
-  autor: "Anónimo",
-  tonoOriginal: "C",
-  categoria: "Ofertorio",
-  letra: `
-[C] Padre de bon[Dm]dad hoy te ofre[G]cemos,
-[Dm] el fruto de la [G] tierra y de la humani[C]dad.
-[C/D] El pan de nuestro es[Am]fuerzo de la diaria fa[Dm]tiga,
-[G] el pan de nuestra [C] vida que se entrega a los de[E]más.
+  {
+    id: 391,
+    titulo: "PADRE DE BONDAD",
+    autor: "Anónimo",
+    categoria: "ofertorio",
+    tonoOriginal: "C",
+    letra: `
+[C]Padre de bondad hoy te ofre[Dm]ce[G]mos,
+El [Dm]fruto de la [G]tierra y de la humani[C]dad.
+[C/D] El [Am]pan de nuestro esfuerzo de [Dm]la diaria fatiga,
+El [G]pan de nuestra vida que se en[C]trega a los de[E]más.
 
-[Am] Recíbelo por las [Dm] manos de María,
-[G] transfórmalo en el [C] fuego de tu a[C7]mor.
-[F] Y conviértelo se[Dm]ñor en pan de vida
-[Bb] y bebida de salva[G]ción.
+Recíbe[Am]lo por las manos de Ma[Dm]ría
+Transfórma[G]lo en el fuego de tu a[C]mor [C7]
+Y con[F]viértelo Señor en pan de [Dm]vida
+Y be[Bb]bida de salva[G]ción.
 
-[C] Cristo Je[Dm]sús hoy te ofre[G]cemos,
-[Dm] el fruto de la [G] tierra y de la humani[C]dad,
-[C/D] el vino del do[Am]lor y de nuestra ale[Dm]gría,
-[G] el vino que es la [C] fuerza en nuestro diario cami[E]nar.`
-},
+Cristo Jesús hoy te ofrecemos,
+El fruto de la tierra y de la humanidad,
+El vino del dolor y de nuestra alegría,
+El vino que es la fuerza en nuestro diario caminar.
+`
+  },
   // --- SECCIÓN: CANTOS DE SANTO No terminado---
   {
     id: 88,
