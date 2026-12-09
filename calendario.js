@@ -363,12 +363,24 @@ const datosLiturgicos = {
     ],
 
     "Solemnidades": [
-        /*{ id: "sol_inmaculada", nombre: "Inmaculada Concepción", cantos: [19,2,5,4,20] },
-        { id: "sol_guadalupe", nombre: "Nuestra Señora de Guadalupe", cantos: [0] },
+        { id: "sol_inmaculada", nombre: "Inmaculada Concepción", cantos: [19,2,5,4,20] },
+        { id: "sol_guadalupe", nombre: "Nuestra Señora de Guadalupe",
+            cantos: [
+                    { momento: "Entrada", id: 292 },
+                    { momento: "Piedad", id: 32 },
+                    { momento: "Gloria", id: 112 },
+                    { momento: "Aleluya", id: 433 },
+                    { momento: "Ofertorio", id: 85 },
+                    { momento: "Santo", id: 431 },
+                    { momento: "Padre Nuestro", id: 114},
+                    { momento: "Cordero", id: 432 },
+                    { momento: "Comunión", id: 280 },
+                    { momento: "Final", id: 292 }
+            ] },
         { id: "sol_navid_noche", nombre: "Navidad del Señor - Noche", cantos: [393,25,112,65,322,97,128,318,394,336,395,107] },
         { id: "sol_navid_dia", nombre: "Navidad del Señor - Día", cantos: [393,25,112,65,322,97,128,318,394,336,395,107] },
         { id: "sol_maria_madre", nombre: "Santa María Madre de Dios", cantos: [0] },
-        { id: "sol_epifania", nombre: "Epifanía del Señor", cantos: [0] },
+        /*{ id: "sol_epifania", nombre: "Epifanía del Señor", cantos: [0] },
         { id: "sol_san_jose", nombre: "San José", cantos: [0] },
         { id: "sol_anunciacion", nombre: "Anunciación del Señor", cantos: [0] },
         { id: "sol_sstrinidad", nombre: "Santísima Trinidad", cantos: [2,9] },
@@ -376,7 +388,7 @@ const datosLiturgicos = {
         { id: "sol_sagrado_corazon", nombre: "Sagrado Corazón de Jesús", cantos: [0] },
         { id: "sol_nacim_juanbautista", nombre: "Nacimiento de San Juan Bautista", cantos: [0] },
         { id: "sol_pedro_pablo", nombre: "San Pedro y San Pablo", cantos: [0] },
-        { id: "sol_asuncion", nombre: "Asunción de la Virgen María", cantos: [0] },*/
+        { id: "sol_asuncion", nombre: "Asunción de la Virgen María", cantos: [0] },
         { id: "sol_todos_santos", nombre: "Todos los Santos",
             cantos: [
                     { momento: "Entrada", id: 22},
@@ -391,7 +403,7 @@ const datosLiturgicos = {
                     { momento: "Reflexión", id: 133 },
                     { momento: "Final", id: 414 }
             ] },
-        { id: "commem_fieles_difuntos", nombre: "Conmemoración de todos los Fieles Difuntos", cantos: [0] },
+        { id: "commem_fieles_difuntos", nombre: "Conmemoración de todos los Fieles Difuntos", cantos: [0] },*/
     ],
      "Eventos": [
         // EVENTOS
