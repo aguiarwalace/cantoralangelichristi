@@ -3776,21 +3776,21 @@ D[A]ona nobis p[Em]acem, d[F#m]ona nobis p[B/D#]acem. P[C#/F]ace [F#]em
     categoria: "comunion",
     tonoOriginal: "D",
     letra: `
-[D]Alma de [Bm]Cristo, [G]santi[A]fíca[D]me.
-[A]Cuerpo de [Bm]Cristo, [G]sálva[D]me.
-[A]Sangre de [Bm]Cristo, [A]embriá[G]game.
-[D]Agua del cos[A]tado de [D]Cristo, lávame.
+[D] Alma de [Bm]Cristo, [G]santifíca[D]me
+[A] Cuerpo de [Bm]Cristo, [G] [A]sálva[D]me.
+Sangre de Cristo, [A] embriága[Bm]me.
+[G] Agua del costado de [D]Cristo, [A] láva[D]me.
 
-[Em]Pasión de [D]Cristo, [Em]confórta[D]me.
-[Em]¡Oh, buen Je[D]sús!, [Em]óye[D7]me.
-[G]Y dentro de [D]tus llagas, [A]escónde[Bm]me.
-[A]No per[G]mitas que me a[D]parte de [A]Ti.
+[Em] Pasión de [D]Cristo, [Em] confórta[D]me.
+[Em] ¡Oh, buen [D]Jesús!, [Em] óye[D]me.
+Y [G]dentro de tus [D]llagas, [A] escónde[Bm]me.
+No [G]permitas que me [D]aparte de [A]Ti.
 
-[Em]Del ene[D]migo, [Em]defiénde[D]me.
-[Em]En la hora de mi [D]muerte, [Em]lláma[D][D7]me.
-[G]Y mándame i[D]r a Ti.
-[A]Para con tus [Bm]santos te a[G]labe
-[D]Por los siglos de los [A]siglos, [G]A[D]mén.
+[Em] Del [D]enemigo, [Em]defiénde[D]me.
+[Em] En la hora de mi [D]muerte, [Em]lláma[D]me.
+Y [G]mándame ir a [D]Ti.
+[A]Para con tus [Bm]santos te [G]alabe
+Por los [D]siglos de los [A]siglos, [G]Amén. [D]
 `
   },
   {
@@ -3803,19 +3803,19 @@ D[A]ona nobis p[Em]acem, d[F#m]ona nobis p[B/D#]acem. P[C#/F]ace [F#]em
 [D]Alma de Cristo, [C9]santi[G]fíca[D]me.
 [D]Cuerpo de Cristo, [C9]sál [G]va [D]me.
 [D]Sangre de Cristo, [C9]embriá [G]ga [D]me.
-[D]Agua de su costado, [C9]láva[G]me.
+[D]Agua de su costado, [C9]lá [G]va [D]me.
 
 [D]Pasión de Cristo, [C9]con [G]fórta[D]me,
 [D]Oh buen Jesús, [C9]ó [G]ye [D]me.
 
-[Bm]Dentro de tus [G]llagas, es[D]cónde[A]me.
-[Bm]No permitas que me a[G]parte de [D]Ti.
-[Bm]Del maligno ene[G]migo, de[D]fiénde[A]me.
+[Bm]Dentro de tus [G]llagas, [D]escónde[A]me.
+[Bm]No permitas que [G]me [D]aparte de [A]Ti.
+[Bm]Del maligno [G]enemigo, [D]defiénde[A]me.
 [Bm]En la hora de mi [G]muerte, [D]lláma[A]me,
 
 [Em]y mándame a ir a Ti
-[G]para que con tus [D]santos te a[A]labe
-[Em]por los siglos de los [G]siglos.
+[G]para que con tus [D]santos te [A]alabe
+por los [Em]siglos de los [G]siglos.
 [C9]A [D]mén.
 `
   },
@@ -3825,30 +3825,29 @@ D[A]ona nobis p[Em]acem, d[F#m]ona nobis p[B/D#]acem. P[C#/F]ace [F#]em
     autor: "Mons. Marco Frisina",
     categoria: "comunion",
     tonoOriginal: "Bbm",
-        linkPartitura: "https://www.andsolm.info/scores/AnimaChristi.pdf",
+    linkPartitura: "https://www.andsolm.info/scores/AnimaChristi.pdf",
+    letra: `
+[Bbm]Anima [Gb]Christi, [Ab]sanctifica [Bbm]me
+[Ebm]Corpus [Bbm]Christi, [Gb7]salva [F]me.
+[Bbm]Sanguis [Gb]Christi, [Ab]inebria [Gb]me
+[Bbm]Aqua [Ebm]lateris [Bbm]Christi, [F]lava [Bbm]me.
 
-    letra: 
-    `
-[Bbm] Anima [Gb] Christi, [Ab] sanctifica [Bbm] me.
-[Ebm] Corpus [Bbm] Christi, [Gb7] salva [F] me.
-[Bbm] Sanguis [Gb] Christi, [Ab] inebria [Gb] me.
-[Bbm] Aqua la[Ebm]teris [Bbm] Christi, [F] lava [Bbm] me.
+[Bbm]Passio [Gb]Christi, [Ab]conforta [Bbm]me.
+[Ebm]O [Bbm]bone Iesu, [Gb7]exaudi [F]me.
+[Bbm]Intra [Gb]vulnera [Ab]tu-[Gb]a
+[Ebm]Abs--conde [Bbm]abscon-[Gb7]de [F] [Bbm]me.
 
-[Bbm] Passio [Gb] Christi, [Ab] conforta [Bbm] me.
-[Ebm] O bone [Bbm] Iesu, [Gb7] exaudi [F] me.
-[Bbm] Intra [Gb] vulnera [Ab] tu[Gb]a
-[Ebm] Abs[Bbm]conde, [Gb7] abscon[F]de [Bbm] me.
+[Bbm]Ne per[Gb]mittas [Ab]a te me se[Bbm]parari.
+[Ebm]Ab hoste ma[Bbm]ligno [Gb7]defende [F]me.
+[Bbm]In hora [Gb]mortis [Ab]me[Gb]æ
+[Bbm]voca [Ebm]me, [Bbm]vo--[F]ca-[Bbm]me
 
-[Bbm] Ne per[Gb]mittas [Ab] a te me se[Bbm]parari.
-[Ebm] Ab hoste ma[Bbm]ligno [Gb7] defende [F] me.
-[Bbm] In hora [Gb] mortis [Ab] me[Gb]æ
-[Bbm] voca [Ebm] me, [Bbm] vo[F]ca [Bbm] me.
-
-[Bbm] Et iu[Gb]be me ve[Ab]nire ad [Bbm] te,
-[Ebm] ut cum sanctis [Bbm] tuis [Gb7] laudem [F] te,
-[Bbm] per infi[Gb]nita [Ab] sæcula sæcu[Gb]lorum.
-[Bb] Amen.`
-},
+[Bbm]Et iu[Gb]be me ve[Ab]nire ad [Bbm]te,
+[Ebm]ut cum sanctis [Bbm]tuis [Gb7]laudem [F]te
+[Bbm]per infi[Gb]nita [Ab]sæcula
+sæcu[Gb]lorum. A|----a-men
+`
+  },
   {
     id: 135,
     titulo: "AQUÍ HAY UN MUCHACHO",
@@ -3857,56 +3856,48 @@ D[A]ona nobis p[Em]acem, d[F#m]ona nobis p[B/D#]acem. P[C#/F]ace [F#]em
     tonoOriginal: "D",
     letra: `
 [D]Aquí hay un mu[A]chacho
-[Bm]Que solamente [F#m]tiene 
-cinco [G]panes y dos [D]peces
-Más ¿Qué es [Em]eso para [A]tanta gente?
-
+Que [Bm]solamente [F#m]tiene cinco [G]panes y dos [D]peces
+Mas ¿Qué es [Em]eso para [A]tanta gente?
 [D]Aquí hay un mu[A]chacho
-[Bm]Que sola[F#m]mente tiene 
-un [G]corazón dispuesto a [D]dar
-Más, ¿Qué es [Em]eso para [A]tanta gente?
-
-[Bm]Aquí esta este [F#m]corazón
-[G]Que quiere [D]serte fiel
-Más, ¿Qué es [Em]eso si [A]no tiene a [Bm]Ti? [G]
-[A]¿Si no te [D]tiene a [A]ti?
-
-[D]Toma [A]este cora[Bm]zón
-[G]Toma [A]cuanto [D]tengo y cuanto [A]soy
-[G]Toma mi pa[A]sado, mi pre[F#m]sente y mi fu[Bm]turo
-[G]¡Todo cuanto [A]tengo [D]tómalo!
+Que [Bm]solamente [F#m]tiene un [G]corazón dispuesto a [D]dar
+Mas, ¿Qué es [Em]eso para [A]tanta gente?
+[Em]Aquí está este [F]corazón
+Que [G]quiere serte [D]fiel
+Mas, ¿Qué es [Em]eso si [A]no tiene a [Em]ti? [G]
+[A]¿Si no te tiene [D]a ti? [A]
+[D]Toma [A]este cora[Em]zón
+[D]Toma [A]cuanto [D]tengo y cuanto [A]soy
+[G]Toma mi [A]pasado, mi [F]presente y mi [Bm]futuro
+¡Todo [G]cuanto tengo [A]tómalo! [D]
 
 [D]Mi corazón to[A]maste
 Mis [Bm]panes ben[F#m]dijiste
-A la [G]gente repar[D]tiste,
-y a [Em]todos alcan[A]zó
-
+A la [G]gente repar[D]tiste, y a [Em]todos alcan[A]zó
 Mi [G]vida está en tus [A]manos
-[F#m]Y quieres re[Bm]partirla
+Y [F]quieres re[Bm]partirla
 Como [G]hiciste con mis [Em]panes
-[G]Aquel día, [A]¡Oh Señor!
+Aquel [G]día, ¡Oh Se[A]ñor!
 
 [D]Aquí están mis pa[A]labras
-A[Bm]quí están mis [F#m]acciones, 
-aquí es[G]tán mis ilusi[D]ones
-Más, ¿Qué [Em]es eso sin tu [A]amor Señor?
+A[Bm]quí están mis [F#m]acciones, aquí es[G]tán mis ilusi[D]ones
+Mas, ¿Qué [Em]es eso sin tu [A]amor Señor?
+[Em]Aquí está este [F]corazón que [G]quiere serte [D]fiel
+Mas, ¿Qué es [Em]eso si [A]no tiene a [Bm]ti? [G]
+¿Si no [Em]te tiene a [A]ti?
+Aquí [Bm]está este [F]corazón, con mis [G]panes y mis [D]peces
+Toma [Em]todo y [A]¡repártelo, [D]Señor! [A]
 
-[Bm]Aquí esta este [F#m]corazón
-[G]Que quiere [D]serte fiel
-Más, ¿Qué es [Em]eso si [A]no tiene a [Bm]Ti? [G]
-[A]¿Si no te [D]tiene a [A]ti?
-
-[Bm]Aquí esta este [F#m]corazón
-Con mis [G]panes y mis [D]peces
-Toma [Em]todo y re[A]pártelo Se[D]ñor [A]
-
-[D]Toma [A]este cora[Bm]zón
-[G]Toma [A]cuanto [D]tengo y cuanto [A]soy
-[G]Toma mi pa[A]sado, mi pre[F#m]sente y mi fu[Bm]turo
-[G]¡Todo cuanto [A]tengo [D]tómalo!
-[G]¡Todo cuanto [A]tengo [D]tómalo!
-{solo Melisa}
-Aquí hay un muchacho
+[D]Toma [A]este cora[Em]zón
+[D]Toma [A]cuanto [D]tengo y cuanto [A]soy
+[G]Toma mi [A]pasado, mi [F]presente y mi [Bm]futuro
+¡Todo [G]cuanto tengo [A]tómalo! [D]
+(Tómalo)
+[D]Toma [A]este cora[Em]zón
+[D]Toma [A]cuanto [D]tengo y cuanto [A]soy
+[G]Toma mi [A]pasado, mi [F]presente y mi [Bm]futuro
+¡Todo [G]cuanto tengo [A]tómalo! [D]
+¡Todo [G]cuanto tengo [A]tómalo! [D]
+[D]Aquí hay un mu[A]chacho
 `
   },
   {
@@ -3916,23 +3907,23 @@ Aquí hay un muchacho
     categoria: "comunion",
     tonoOriginal: "E",
     letra: `
-[E]Bendito, ben[A]dito, ben[B7]dito, sea [E]Dios,
-[A]Los ángeles [E]cantan y a[B7]laban a [E]Dios. (x2)
+Ben[E]dito, bendito, ben[A]dito, [B7]sea [E]Dios,
+Los [A]ángeles [E]cantan y [B7]alaban a [E]Dios. (x2)
 
-[E]Yo creo Je[A]sús mío que es[B7]tás en el al[E]tar,
-[A]Oculto en la [E]hostia te [B7]vengo a ado[E]rar. (x2)
+Yo [E]creo Jesús mío que [A]estás en [B7]el [E]altar,
+[A]Oculto en la [E]hostia te [B7]vengo a [E]adorar. (x2)
 
-[E]Espera Je[A]sús mío de [B7]tu suma bon[E]dad,
-[A]Poder reci[E]birte con [B7]fe y cari[E]dad.
+Espera Jesús mío de tu suma bondad,
+Poder recibirte con fe y caridad.
 
-[E]Yo te amo [A]Dios mío de [B7]mi cora[E]zón,
-[A]De esto mis [E]culpas te [B7]pido per[E]dón.
+Yo te amo Dios mío de mi corazón,
+De esto mis culpas te pido perdón.
 
-[E]Por Amor al [A]hombre mo[B7]riste en la [E]cruz,
-[A]Y al cáliz des[E]ciendes por [B7]nuestra sa[E]lud.
+Por Amor al hombre moriste en la cruz,
+Y al cáliz desciendes por nuestra salud.
 
-[E]Quisiera Je[A]sús mío con [B7]puro cora[E]zón,
-[A]Llegarme a tu [E]mesa de [B7]santa comu[E]nión.
+Quisiera Jesús mío con puro corazón,
+Llegarme a tu mesa de santa comunión.
 `
   },
   {
@@ -3942,26 +3933,25 @@ Aquí hay un muchacho
     categoria: "comunion",
     tonoOriginal: "D",
     letra: `
-[D]Cantemos al a[A7]mor de los a[Bm]mores,
-[G]Cantemos [Em]al Se[A7]ñor.
-[D]Dios está a[Bm]quí, ve[Em]nid ado[G]radores,
-[Bm]Adore – [F#m]mos a [C#7]Cristo Reden[F#m]tor.
+Can[D]temos al [A7]amor de los [Bm]amores,
+Can[G]temos [Em]al [A7]Señor.
+[D]Dios [Bm]está [Em]aquí, [G]venid [A7]adoradores,
+[Bm]Adore – [F#m]mos a [C#7]Cristo [F#m]Redentor.
 
-[A7][D]Gloria a [B7]Cristo Je[Em]sús, [A7]Cielos y [D]tierra,
-[Bm]Benedecid al Se[A7]ñor.
-[G]Honor y [A7]gloria a [D]Ti, [F#7]Rey de la [G]Glo – [B7]ria,
-[Em]Amor por [A7]siem __ [D]pre a [Bm]Ti, [D]
-[Em]Dios [D]del a [A7]– [D]mor.
+[A7] [D]Gloria a [B7]Cristo [Em]Jesús, [A7]Cielos y [D]tierra,
+[Bm] Bendecid al [A7]Señor.
+[G]Honor y [A7]gloria a [D]Ti, [F#7] Rey de la [G]Glo – [B7]ria,
+[Em] [A7]Amor por [D]siem [Bm] pre a [D]Ti,
+[Em]Dios [D]del [A7]a – [D]mor.
 
-[D]Unamos nues[A7]tra voz a [Bm]los cantares
-[G]Del [Em]coro celes[A7]tial.
-[D]Dios está a[Bm]quí, al [Em]Dios de [G]los altares,
-[Bm]Alabe[F#m]mos con [C#7]gozo angeli[F#m]cal.
-
-[D]Cantemos al [A7]Amor de [Bm]los amores,
-[G]Cante[Em]mos sin ce[A7]sar.
-[D]Dios está a[Bm]quí, ve[Em]nid ado[G]radores,
-[Bm]Adore[F#m]mos a [C#7]Cristo en el al[F#m]tar.
+Por nuestro amor oculto en el sagrario,
+su gloria y esplendor;
+para nuestro bien, se queda en el santuario,
+esperando al justo y pecador.
+Oh gran prodigio del amor divino,
+milagro sin igual;
+prenda de amistad, banquete peregrino,
+do se come el Cordero celestial.
 `
   },
   {
@@ -3971,10 +3961,10 @@ Aquí hay un muchacho
     categoria: "comunion",
     tonoOriginal: "Dm",
     letra: `
-[Dm]Comiendo del [F]mismo Pan,
-[A#]Bebiendo del [A7]mismo [Dm]Vino,
-[Gm]Queriendo en el [A7]mismo A[Dm]mor,
-[A7]Sellamos tu A[Dm]lianza Cristo.
+Co[Dm]miendo del mismo [F]Pan,
+Be[A#]biendo del [A7]mismo [Dm]Vino,
+Que[Gm]riendo en el [A7]mismo [Dm]Amor,
+Se[A7]llamos tu Alianza [Dm]Cristo.
 
 [Dm]La noche de [F]su pasión,
 [A#]Tomo Pan en[A7]tre sus [Dm]manos,
@@ -3999,11 +3989,11 @@ Aquí hay un muchacho
     categoria: "comunion",
     tonoOriginal: "D",
     letra: `
-[D]El Se[Bm]ñor nos in[G]vita [A]ya,
-[D]Con A[Bm]mor su [G]Cuerpo a Comul[A]gar,
+[D]El [Bm]Señor [G]nos invita [A]ya,
+[D]Con [Bm]Amor su [G]Cuerpo a Comul[A]gar,
 [D]Ya no es [Bm]Vino [G]ya no es [A]Pan,
 [D]Cristo [Bm]mismo [G]se nos [A]da.
-[D]Ale[Bm]lu, ale[G]lu, a[A]lelu-[u]-[D]ya.
+Ale[D]lu, ale[Bm]lu, ale[G]lu-[A]u-[D]ya.
 
 [D]Hoy la Fa[Bm]milia [G]de [A]Dios,
 [D]Que en la [Bm]mesa [G]parte el [A]Pan,
@@ -4023,35 +4013,36 @@ Aquí hay un muchacho
     categoria: "comunion",
     tonoOriginal: "G",
     letra: `
-[G]En ti Señor encon[Bm]tré la respuesta a mis dudas,
+En [G]ti Señor encon[Bm]tré la respuesta a mis dudas,
 [C]Diste consuelo a mis angustias,
-[Cm]Y alegría en mis momentos de sole[G]dad.
+Y ale[Cm]gría en mis momentos de sole[G]dad.
+Con[G]tigo Señor tuve [Bm]mil momentos de felici[C]dad,
+Y aunque a [Cm]veces tuve que llorar,
+Tú lo [G]sabes nunca te dejé de a[D]mar.
 
-[G]Contigo Señor tuve [Bm]mil momentos de felicidad,
-[C]Y aunque a veces tuve que llorar,
-[Cm]Tú lo sabes nunca te de[G]je de a[D]mar.
-
-[G]Quisiera Señor, pa[Bm]garte lo que has hecho por mí,
+Qui[G]siera Señor, pa[Bm]garte lo que has hecho por mí,
 [C]Solo te ofrezco mi vida entera,
-[Cm]Se tu ahora el dueño de mi vi[G]vir. [D]
+[Cm]Sé tú ahora el dueño de mi vi[G]vir. [D]
 
-[G]Solo tu Señor me [D]diste el va[C]lor para se[G]guir,
-[D]Me diste la ra[G]zón de vi[G7]vir,
-[C]Y me mos[D]traste el camino para encon[G]trar,
-[Em]La ver[C]dad [D]gracias Se[G]ñor.
-
+Solo [G]tú Señor me [D]diste el va[C]lor para se[G]guir,
+Me diste la ra[D]zón de vi[G]vir, [G7]
+Y me [C]mostraste el ca[D]mino para encon[G]trar,
+La [Em]ver[C]dad gra[D]cias Se[G]ñor.
 [G]Gracias Señor por[D]que puedo [C]verte en mis her[G]manos,
 [D]Porque puedo reci[G]bir tu [G7]cuerpo,
 [C]Y pe[D]dir perdón por mis pe[G]cados.
 
-[C]_ Me has dado [D]tanto en ver[G]dad, [G7]
-[C] _Que nada [D]te puedo ofre[G]cer, [G7]
-[C] _Solo te ofrez[D]co en mi [G]canto, [G7]
-[C] _Lo que [D]siente mi [G]ser. [G7]
+Quisiera Señor...
 
-[C] _Y que me empuja a de[D]cir,
-[G]Y que me obliga a gritar:
-[C]Que [D]yo te [G]amo.
+[C] Me has dado [D]tanto en ver[G]dad, [G7]
+[C] Que nada [D]te puedo ofre[G]cer, [G7]
+[C] Solo te o[D]frezco en mi [G]canto, [G7]
+[C] Lo que [D]siente mi [G]ser. [G7]
+[C] Y que me empuja a de[D]cir,
+Y que me obliga a gri[G]tar:
+Que [C]yo te [D]a[G]mo.
+
+Solo tú Señor me diste…
 `
   },
   {
@@ -4061,28 +4052,29 @@ Aquí hay un muchacho
     categoria: "comunion",
     tonoOriginal: "E",
     letra: `
-[E]Es mi Cuerpo, to[A]mad y co[E]med,
-[E]Es mi Sangre, To[A]mad y Be[B7]bed,
-[E]Porque yo soy [A]Vida, yo soy A[Am]mor,
-[E]Oh Señor, nos reu[B7]niremos en tu A[E]mor.
+[E]Es mi Cuerpo, [A]tomad y co[E]med,
+[E]Es mi Sangre, [A]Tomad y [B7]Bebed,
+Porque [E]yo soy Vida, [A]yo soy A[Am]mor,
+Oh Se[E]ñor, nos reu[B7]niremos en tu A[E]mor.
 
-[E]El Señor nos da su A[A]mor como [E]nadie nos lo dio.
-[E]El nos guía como es[A]trella en la in[B7]mensa oscuridad.
-[E]Al partir juntos el [A]Pan, Él nos [E]llena de su Amor,
-[A]Pan de Dios, el [B7]Pan comamos de amis[E]tad.
+El Se[E]ñor nos da su Amor como [A]nadie nos lo [E]dio.
+Él nos [E]guía como estrella en la in[A]mensa oscuri[B7]dad.
+Al par[E]tir juntos el Pan, Él nos [A]llena de su A[E]mor,
+Pan de [A]Dios, el Pan co[B7]mamos de amis[E]tad.
 
-[E]El Señor nos da su A[A]mor como [E]nadie nos lo dio.
+El Se[E]ñor nos da su Amor como [A]nadie nos lo [E]dio.
 [E]Como todos sus a[A]migos traba[B7]jaba en Nazaret,
 [E]Carpintero se ale[A]gró, traba[E]jando en su taller:
 [A]Con sus manos [B7]Cristo obrero traba[E]jó.
 
-[E]El Señor nos da su A[A]mor como [E]nadie nos lo dio.
-[E]Era tan grande y tan [A]hondo que mu[B7]rió sobre una cruz,
+El Se[E]ñor nos da su Amor como [A]nadie nos lo [E]dio.
+[E]Era tan grande y tan [A]hondo
+que mu[B7]rió sobre una cruz,
 [E]Era tan fuerte su A[A]mor, que de la [E]muerte triunfó,
 [A]De la tumba [B7]sale libre y vence[E]dor.
 
-[E]El Señor nos da su A[A]mor como [E]nadie nos lo dio.
-[E]El reúne a sus a[A]migos en la [B7]mesa del Amor.
+El Se[E]ñor nos da su Amor como [A]nadie nos lo [E]dio.
+[E]Él reúne a sus a[A]migos en la [B7]mesa del Amor.
 [E]En el mundo todos [A]son Carne y [E]Sangre del Señor,
 [A]Nada puede sepa[B7]rarnos de su A[E]mor.
 `
@@ -4094,54 +4086,55 @@ Aquí hay un muchacho
     categoria: "comunion",
     tonoOriginal: "C",
     letra: `
-    Intro: [C] [Am] [F] [G]
-           [Em] [Am] [F] [G] [C]
-           
-[C]Estás a[Em]quí, aunque [F]no te pueda [G]ver,
-[F]Pues es[Dm]condes tu gloria y majes[G]tad.
-[C]Estás a[Em]quí reves[F]tido sola[Dm]mente del a[G]mor,
+Intro: [C] [Am] [F] [G]
+       [Em] [Am] [F] [G] [C]
+
+Es[C]tás a[Em]quí, aunque [F]no te pueda [G]ver,
+Pues es[F]condes tu [Dm]gloria y majes[G]tad.
+Es[C]tás a[Em]quí reves[F]tido sola[Dm]mente del a[G]mor,
 [F]Bajo la [G]forma de un [C]Pan.
 
-[Am]Con senci[Em]llez, te me [F]vienes a entre[G]gar,
-[Am]Y en mi inte[F]rior vas haciendo mara[G]villas,
-[F]Corazón con cora[G]zón, en pro[F]funda comu[G]nión, [Am]
-[F]Me haces [G]templo de la Santa Trini[C]dad.
+Con [Am]sen[Em]cillez, te me [F]vienes a entre[G]gar,
+Y en mi in[Am]terior vas ha[F]ciendo mara[G]villas,
+Cora[F]zón con cora[G]zón, en pro[F]funda comu[G]nión, [Am]
+Me haces [F]templo de la [G]Santa Trini[C]dad.
 
 [C]Ven y cena con[G]migo,
 [F]Ven y mora en mi ho[G]gar,
 [C]Ven y nunca me [G]dejes,
-[F]Pues sin ti me mo[G]riría.
+Pues sin [F]ti me mori[G]ría.
 
-[Am]Me has herido con tu a[Em]mor,
-[F]Ven y mora en mi inte[G]rior,
-[F]De ti quiero co[G]mulgar Se[Am]ñor,
-[F]De ti quiero co[G]mulgar Se[C]ñor.
+Me has he[Am]rido con tu a[Em]mor,
+Ven y [F]mora en mi inte[G]rior,
+De ti [F]quiero comul[G]gar Se[Am]ñor,
+De ti [F]quiero comul[G]gar Se[C]ñor.
 `
   },
   {
     id: 143,
-    titulo: "HACIENDOTE PAN",
-    autor: "Anónimo",
+    titulo: "HACIÉNDOTE PAN",
+    autor: "P. Eduardo Meana",
     categoria: "comunion",
     tonoOriginal: "F#m",
     letra: `
-[F#m] _Comenzaste a ha[A]certe pan, en Be[E]lén,
-[D]Sol pequeñito en nuestra [C#7]noche.
-[F#m] _Aprendiste en Naza[A]ret, de ellos [E]dos,
-[D]El gesto manso de la en[C#7]trega.
+[F#m] Comenzaste a hacerte [A]pan, en Be[E]lén,
+Sol peque[D]ñito en nuestra [C#7]noche.
+[F#m] Aprendiste en Naza[A]ret, de ellos [E]dos,
+El gesto [D]manso de la en[C#7]trega.
 
-[F#m] _Niño que en Jerusa[D]lén te en[E]tregaste de una [F#m]vez,
-[D]A las [E]cosas de tu [F#m]padre.
-[F#m] _Debe tu cuerpo cre[D]cer, para po[E]derse ofre[F#m]cer,
-[D]Como [E]pan a nuestra [F#m]hambre.
+[F#m] Niño que en Jerusa[D]lén te entre[E]gaste de una [F#m]vez,
+A las [D]cosas [E]de tu [F#m]padre. [D] [E] [F#m]
+[F#m] Debe tu cuerpo cre[D]cer, para [E]poderse ofre[F#m]cer,
+Como [D]pan a [E]nuestra [F#m]hambre. [D] [E] [F#m]
 
-[F#m] _Mi Cuerpo es [D]esto, _mi Sangre es [E]esta,
-Que por us[F#m]tedes doy.
-[F#m] _Coman y [D]vivan, _crean y [E]vivan,
-Que para [F#m]siempre soy. [D]Soy yo, [E]soy yo, [F#m]soy yo.
+[F#m] Mi Cuerpo es esto, [D] mi Sangre es esta,
+[E] Que por ustedes [F#m]doy.
+[F#m] Coman y vivan, [D] crean y vivan,
+[E] Que para siempre [F#m]soy.
+Soy [D]yo, soy [E]yo, soy [F#m]yo.
 
 [F#m] Se multipli[A]có tu amor, se par[E]tió,
-[D]Todos saciados y aun so[C#7]braba.
+[D]Todos saciados y aún so[C#7]braba.
 [F#m] Se mostró tu inti[A]midad, eres [E]pan,
 [D]Que solo vive por do[C#7]narse.
 
@@ -4154,33 +4147,33 @@ Que para [F#m]siempre soy. [D]Soy yo, [E]soy yo, [F#m]soy yo.
   {
     id: 144,
     titulo: "IN PERSONA CHRISTI",
-    autor: "Anónimo",
+    autor: "Jesed",
     categoria: "comunion, boda",
     tonoOriginal: "C",
     letra: `
 [C]Ya no soy yo quien [G]vive,
-[F]Tú eres quien vive en [C]mí;
-[Am]mi vida la he per[Em]dido,
-[F]pues todo lo vivo en [G]ti.
+Tú [F]eres quien vive en [C]mí;
+mi [Am]vida la he per[Em]dido,
+pues [F]todo lo vivo en [G]ti.
 
 [Am]Tú pronuncias con mis [Em]labios,
-[Dm]las palabras de tu [C]boca;
-[Am]y levantas en mis [Em]manos,
-[F]el misterio de tu [Dm]cuer[G]po.
-
-[Dm]Tu Espíritu mora en [G]mí,
-[F]Y mi espí[G]ritu mora en [C]ti.
+las pa[Dm]labras de tu [C]boca;
+y le[Am]vantas en mis [Em]manos,
+el mis[F]terio de tu [Dm]cuer[G]po.
+Tu Es[Dm]píritu mora en [G]mí,
+Y mi es[F]píritu [G]mora en [C]ti.
 
 [C]In per[Em]sona [F]Chris[G]ti, [Am]in per[Em]sona [F]Chris[G]ti;
 [Am]este es mi [Em]cuerpo, [F]esta es mi [C]sangre.
 [Am]In per[Em]sona [F]Chris[G]ti.
 [Am]Tomen y [Em]coman, [F]tomen y [C]beban;
-[Dm]Que este soy [G]yo. [F]In per[G]sona [C]Christi.
+Que [Dm]este soy [G]yo.
+[F]In persona [G]Chris[C]ti.
 
 [C]Ya todo lo he per[G]dido para ga[F]narte a [C]ti,
 [Am]Y ahora lo tengo [Em]todo pues todo lo [F]tengo en [G]ti;
 [Am]Con tu amor me has se[Em]ducido, me de[Dm]jé sedu[C]cir.
-[Am]Mi corazón en[Em]cendido arde de [F]amor por [Dm]ti;[G]
+[Am]Mi corazón en[Em]cendido arde de [F]amor por [Dm]ti; [G]
 Sólo quiero cono[Dm]certe y solo [G]para [F]ti vi[C]vir.
 `
   },
@@ -4191,24 +4184,24 @@ Sólo quiero cono[Dm]certe y solo [G]para [F]ti vi[C]vir.
     categoria: "comunion",
     tonoOriginal: "E",
     letra: `
-[C#m]Hoy te quiero con[B]tar, Jesús amigo,
-[A]Que Contigo es[B]toy feliz.
-[C#m]Si tengo tu amis[B]tad lo tengo todo,
-[A]Pues estás den[B]tro de mí.
+Hoy te quiero con[C#m]tar, Jesús a[B]migo,
+Que Con[A]tigo estoy fe[B]liz.
+Si tengo tu amis[C#m]tad lo tengo [B]todo,
+Pues es[A]tás dentro de [B]mí.
 
-[E]Después de comul[B]gar me haces como [A]Tú,
-Me llenas con tu [B]paz,
-[E]En cada pedi[B]cito de este [A]Pan,
-Completo estás y a[B]sí te das.
+Después de comul[E]gar me haces [B]como Tú,
+Me [A]llenas con tu [B]paz,
+En cada peda[E]cito de este [B]Pan,
+Completo es[A]tás y así te [B]das.
 
-[C#m]Estas ahí por [B]mí, porque co[A]noces,
+[C#m]Estás ahí por [B]mí, porque co[A]noces,
 Que sin ti pe[B]queño soy.
 [C#m]De ahora en ade[B]lante nada,
-[A]Nos separa[B]ra ya lo veras.
+[A]Nos separa[B]rá ya lo verás.
 
-[E]Te escondes en el Pan,
-[A]Y aunque no te [B]pueda ver,
-[G#m]Te puedo acompa[C#m]ñar, es mi lu[A]gar prefe[B]rido.
+Te escondes en el [E]Pan,
+Y [A]aunque no te pueda [B]ver,
+Te [G#m]puedo acompa[C#m]ñar, es mi [A]lugar prefe[B]rido.
 [E]Hoy quiero comul[B]gar, abrirte mi [A]corazón
 Así de par en [B]par, eres mi mejor a[E]migo.
 
@@ -4217,12 +4210,19 @@ Así de par en [B]par, eres mi mejor a[E]migo.
 Que con ellos por [B]siempre ibas a es[A]tar,
 Y ahora cada vez que el sa[B]cerdote
 [E]Eleva el Pan en el al[B]tar, me pongo de ro[A]dillas
-Porque sé que en esa [B]hostia Tu estas.
+Porque sé que en esa [B]hostia Tú estás.
 
-[C]Me vuelves a sal[F]var como lo hi[A#]ciste en la [C]cruz,
-[Am]En cada misa [Dm]Tú repites [A#]tu sacri[C]ficio.
+Te escondes en el [E]Pan,
+Y [A]aunque no te pueda [B]ver,
+Te [G#m]puedo acompa[C#m]ñar, es mi [A]lugar prefe[B]rido.
+[E]Hoy quiero comul[B]gar, abrirte mi [A]corazón
+Así de par en [B]par, eres mi mejor a[E]migo.
+
+Me [C]vuelves a sal[F]var [A#]como lo hiciste en la [C]cruz,
+En [Am]cada misa [Dm]Tú renuevas [A#]tu sacri[C]ficio.
 Hoy quiero comul[F]gar, abrirte mi [A#]corazón
-Así de par en [C]par, eres mi mejor a[F]migo, Jesús.
+Así de par en [C]par, eres mi mejor amigo,
+Je[F]sús.
 `
   },
   {
@@ -4232,27 +4232,27 @@ Así de par en [C]par, eres mi mejor a[F]migo, Jesús.
     categoria: "comunion",
     tonoOriginal: "E",
     letra: `
-[E]Jesús [B]aquí pre[C#m]sente de forma real,
-[A]Te pido [F#m]un poco más de [D]Fe y de Humil[B]dad.
+Je[E]sús [B] aquí presente de [C#m]forma real,
+Te [A]pido [F#m] un poco más de [D]Fe y de Humil[B]dad.
 [E]Quisiera [B]poder ser [C#m]digno de compartir,
 [A]Contigo el [F#m]milagro más [D]grande de A[B]mor.
 
-[E]Milagro de A[B]mor tan infi[C#m]nito,
-[B]En que Tú mi [A]Dios te has hecho,
-[F#m]Tan pequeño y tan hu[B]milde, Para entrar en mí.
-[E]Milagro de A[B]mor tan infi[C#m]nito,
+Mi[E]lagro de A[B]mor tan infi[C#m]nito,
+En que [B]Tú mi Dios te has [A]hecho,
+Tan pe[F#m]queño y tan hu[B]milde, Para entrar en mí.
+Mi[E]lagro de A[B]mor tan infi[C#m]nito,
 [B]En que Tú mi [A]Dios te olvidas,
 [F#m]De tu gloria y de tu ma[B]jestad por mí.
 
-[G]Y hoy vengo [D]lleno de ale[Em]gría,
-[C]A reci[Am]birte en esta [F]Eucaris[D]tía.
+Y hoy [G]vengo [D] lleno de ale[Em]gría,
+A reci[C]birte en [Am]esta Eucaris[F]tí[D]a.
 [G]Te doy gracias por [D]llamarme a esta [Em]cena,
 [D]Porque aunque no soy [C]digno, visi[Am]tas Tú mi [D]alma.
 
-[G]Milagro de A[D]mor tan infi[Em]nito,
-[D]En que Tú mi [C]Dios te has hecho,
-[Am]Tan pequeño y tan hu[D]milde, Para entrar en mí.
-[G]Milagro de A[D]mor tan infi[Em]nito,
+Mi[G]lagro de A[D]mor tan infi[Em]nito,
+En que [D]Tú mi Dios te has [C]hecho,
+Tan pe[Am]queño y tan hu[D]milde, Para entrar en mí.
+Mi[G]lagro de A[D]mor tan infi[Em]nito,
 [D]En que Tú mi [C]Dios te olvidas,
 [Am]De tu gloria y de tu ma[D]jestad por mí.
 `
@@ -4314,8 +4314,8 @@ sea un [C]día reuni[D]da en el [G]cielo [C/G] [D/G] [C/G] [bis.]
 [C]Pan transfor[Am]mado en el [Dm]Cuerpo de [G7]Cristo,
 [C]Vino transfor[Am]mado en la [Dm]Sangre del Se[G7]ñor.
 
-[C]Euca[Em]ristía Mi[F]lagro de A[C]mor,
-[F]Euca[C]ristía Pre[G7]sencia del Se[C]ñor.
+[C]Eucaris[Em]tía Mi[F]lagro de A[C]mor,
+[F]Eucaris[C]tía Pre[G7]sencia del Se[C]ñor.
 
 [C]Cristo nos [Am]dice To[Dm]men y Co[G7]man,
 [C]Este es mi [Am]Cuerpo que [Dm]ha sido entre[G7]gado.
@@ -4340,24 +4340,24 @@ sea un [C]día reuni[D]da en el [G]cielo [C/G] [D/G] [C/G] [bis.]
     categoria: "comunion",
     tonoOriginal: "D",
     letra: `
-[D]Señor, [A]¿A quién i[Bm]remos?
-[G]Tú tienes pa[A]labras de vida,
-[D]Nosotros [A]hemos cre[Bm]ído,
-[G]Que tú [A]eres el hijo de [D]Dios.
+Se[D]ñor, ¿A [A]quién i[Bm]remos?
+Tú [G]tienes palabras de [A]vida,
+No[D]sotros he[A]mos cre[Bm]ído,
+Que [G]tú eres el [A]hijo de [D]Dios.
 
-[D]Soy el Pan que os da la [Bm]vida eterna,
-[G]El que viene a [E]mí no tendrá [A]hambre,
-[D]El que viene a [D7]mí no tendrá [G]sed, [Gm]
-[D]Así ha ha[Em]blado Je[A]sús.
+Soy el [D]Pan que os da la vida e[Bm]terna,
+El que [G]viene a [E]mí no tendrá [A]hambre,
+El que [D]viene a [D7]mí no tendrá [G]sed, [Gm]
+A[D]sí ha [Em]hablado Je[A]sús.
 
 [D]No busquéis ali[Bm]mento que perece,
 [G]Sino aquel que per[E]dure eterna[A]mente,
 [D]El que ofrece el [D7]hijo del [G]hombre, [Gm]
 [D]Que el [Em]Padre os ha en[A]viado.
 
-[D]No es moisés quien os [Bm]dio Pan del cielo,
+[D]No es Moisés quien os [Bm]dio Pan del cielo,
 [G]Es mi Padre quien os [E]da Pan verda[A]dero,
-[D]Por que el Pan de [D7]Dios baja del [G]cielo, [Gm]
+[D]Porque el Pan de [D7]Dios baja del [G]cielo, [Gm]
 [D]Y [Em]da la vida al [A]mundo.
 
 [D]Pues si yo he ba[Bm]jado del cielo,
@@ -4366,9 +4366,9 @@ sea un [C]día reuni[D]da en el [G]cielo [C/G] [D/G] [C/G] [bis.]
 [D]Que es [Em]dar al mundo la [A]vida.
 
 [D]El que viene al ban[Bm]quete de mi Cuerpo,
-[G]En mi vive [E]y yo vivo en [A]Él,
+[G]En mí vive [E]y yo vivo en [A]Él,
 [D]Brotará en [D7]él la vida e[G]terna, [Gm]
-[D]Y [Em]yo lo resuci[A]taré.
+[D]Y [Em]lo resuci[A]taré.
 `
   },
   {
@@ -4379,9 +4379,9 @@ sea un [C]día reuni[D]da en el [G]cielo [C/G] [D/G] [C/G] [bis.]
     tonoOriginal: "E",
     letra: `
 [E]Una es[A]piga do[D]rada por el [A]sol,
-[E]El ra[A]cimo que [F#m]corta el viña[E]dor,
-[D]Se convierten ahora en pan y vino de a[A]mor,
-[Bm]En el [E]cuerpo y la [A]sangre del Señor.
+[E]El ra[A]cimo que [F#m]corta el vi[E]ñador,
+Se con[D]vierten ahora en pan y [A]vino de amor,
+En el [Bm]cuerpo y la [E]sangre del Se[A]ñor.
 
 [E]Comul[A]gamos la [D]misma comu[A]nión,
 [E]Somos [A]trigos del [F#m]mismo sembra[E]dor,
@@ -4406,18 +4406,18 @@ sea un [C]día reuni[D]da en el [G]cielo [C/G] [D/G] [C/G] [bis.]
     categoria: "comunion",
     tonoOriginal: "Dm",
     letra: `
-[Dm]Vamos can[F]tando a comulgar,
-[Dm]Con el Se[F]ñor que nos dejó,
-[Dm]La misma [A#]Fe para mirar
-[C]La vida e[Dm]terna que nos dio.
+[Dm]Vamos cantando a comul[F]gar,
+[Dm]Con el Señor que nos de[F]jó,
+[Dm]La misma Fe para mi[A#]rar
+[C] La vida eterna que nos [Dm]dio.
 
-[Dm]Porque tú [A#]y yo,
-[C]Somos en [Dm]El un solo ser. (x2)
+[Dm] Porque tú y [A#]yo,
+Somos en [C]Él un solo [Dm]ser. (x2)
 
 [Dm]Vamos her[F]manos a comer,
 [Dm]El mismo [F]Cuerpo del Señor,
 [Dm]Que compro[A#]mete nuestro amor,
-[C]Para que a[Dm]memos como El.
+[C]Para que a[Dm]memos como Él.
 
 [Dm]Vamos can[F]tando a comulgar,
 [Dm]Para de[F]cirnos con valor,
@@ -4433,23 +4433,27 @@ sea un [C]día reuni[D]da en el [G]cielo [C/G] [D/G] [C/G] [bis.]
   {
     id: 152,
     titulo: "VERBUM PANIS",
-    autor: "Mite Balduzzi",
+    autor: "Mite Balduzzi, Verbum Panis",
     categoria: "comunion",
     tonoOriginal: "Em",
     letra: `
 [Em]Antes del [D/E]tiempo, mucho [Em]antes que la [D/E]tierra,
-[Em]Comen[D/E]zase a exis[Em]tir el [D/E]Verbo estaba [Em]junto a Dios.
+Comen[Em]zase a exis[D/E]tir [Em]el Verbo es[D/E]taba junto a [Em]Dios.
 [Em]Vino a este [D/E]mundo para [Em]no abando[D/E]narnos,
-[Em]En el [D/E]viaje nos de[Em]jó, su [D/E]Cuerpo hecho [Em]Pan de Vida.
+En el [Em]viaje nos de[D/E]jó, [Em]su Cuerpo [D/E]hecho Pan de [Em]Vida.
 
-[Em]Verbum Caro [C]factum est,
-[D4]Verbum [D]Panis factum est. (x2)
+[Em] Verbum Caro factum est,
+Verbum Panis factum [C]est. (x2) [D4] [D]
 
-[G]Tú sigues [D/F#]repartién[C]donos tu [D]Pan,
-[G]Y quien [D/F#]coma de este [C]pan, [D]No tendrá más [G]hambre.
+[G]Tú [D/F#]sigues repar[C]tiéndonos tu [D]Pan,
+Y quien [G]coma de este [D/F#]pan,
+[C]No tendrá más [D]hambre.
 
-[G]Tú sigues [D/F#]habitán[C]donos, Se[D]ñor,
-[G]En tu [D/F#]Iglesia vives [C]hoy, [D]Esta es nuestra [G]casa.
+[G]Tú [D/F#]sigues habi[C]tándonos, Se[D]ñor,
+En tu I[G]glesia vives [D/F#]hoy,
+[C]Esta es nuestra [D]casa.
+
+Verbum caro factum est….
 
 [Em]Antes del [D/E]tiempo, cuando el u[Em]niverso fue cre[D/E]ado,
 [Em]De la os[D/E]curidad, el [Em]Verbo es[D/E]taba junto a [Em]Dios.
@@ -4465,46 +4469,60 @@ sea un [C]día reuni[D]da en el [G]cielo [C/G] [D/G] [C/G] [bis.]
     tonoOriginal: "D",
     letra: `
 [D]Ya no eres [G]pan y [D]vino,
-[D]Ahora que eres [G]cuerpo y [D]sangre, vives en [A]mí,
-[G]De rodillas yo caigo al contem[D]plar tu bondad,
-[Gdism]Como no te voy a ado[A]rar.
+A[D]hora que eres [G]cuerpo y [D]sangre, vives en [A]mí,
+De ro[G]dillas yo caigo al contem[D]plar tu bondad,
+[Gdism]Cómo no te voy a ado[A]rar.
 
 [D]Mientras te [G]pierdes en mis [D]labios,
 [D]Tu gracia va inun[G]dando [D]todo mi cora[A]zón,
 [G]Por esa paz que me llena de ale[D]gría mi ser,
-[Gdism]Como no te voy a ado[A]rar.
+[Gdism]Cómo no te voy a ado[A]rar.
 
-[D]Señor Je[A]sús, mi salva[Bm]dor,
-[G]Amor e[D]terno, amor di[A]vino,
+Señor Je[D]sús, mi sal[A]vador,
+Amor e[Bm]terno, a[G]mor di[D]vino,
 [G]Ya no falta [D]nada, lo tengo [A]todo, te tengo a [Bm]ti
 [G]Ya no falta [D]nada, lo tengo [A]todo, te tengo a [D]ti.
 
 [D]Dueño y [G]Rey del uni[D]verso,
-[D]Como puede ser po[G]sible que [D]busques mi a[A]mor,
-[G]Tú tan grande y yo pe[D]queño y te fijas en mi,
-[Gdism]Como no te voy a ado[A]rar.
+[D]Cómo puede ser po[G]sible que [D]busques mi a[A]mor,
+[G]Tú tan grande y yo pe[D]queño y te fijas en mí,
+[Gdism]Cómo no te voy a ado[A]rar.
 
 [D]De rodillas [G]yo te [D]pido,
 [D]Que el día cuando [G]tú me [D]llames sea como [A]hoy,
 [G]Para mirarte a los [D]ojos y poderte de[A]cir,
-[Gdism]Que como no te voy a ado[A]rar.
+[Gdism]Que cómo no te voy a ado[A]rar.
 `
   },
   {
     id: 154,
     titulo: "YO SOY EL PAN DE VIDA",
-    autor: "Cesáreo Gabaráin",
+    autor: "Suzanne Toolan RSM / Cesáreo Gabaráin",
     categoria: "comunion",
     tonoOriginal: "G",
     letra: `
-[G]Yo soy el [Bm]pan de vida,
-[C]El que viene a [Am]mí no tendrá [D]hambre,
-[G]El que viene a [Bm]mí no tendrá [C]sed,
+[G]Yo soy el pan de [Bm]vida,
+El que [C]viene a [Am]mí no tendrá [D]hambre,
+El que [G]viene a [Bm]mí no tendrá [C]sed,
 [G]Nadie [G7]viene a [C]mí,
-[Am]Si mi [A7]Padre no lo [D]llama. [D7]
+Si mi [Am]Padre [A7]no lo [D]llama. [D7]
 
-[G]Yo [D7]lo re[G]su-ci-[G7]tare, [C]yo [Am]lo re[D]su-ci-[D7]taré,
-[G]Yo [G7]lo re[C]su-ci-[Am]tare - e - [D]en [D7]el dí-a [G]final. (x2)
+Yo lo re[G]su-[D7]ci-ta[G]re, [G7] yo lo re[C]su-[Am]ci-ta[D]ré, [D7]
+Yo lo re[G]su-[G7]ci-ta[C]re - [Am]e - en el [D]dí-[D7]a [G]final. (x2)
+
+El pan que yo les daré,
+Es mi cuerpo vida del mundo,
+El que coma de mi carne,
+Tendrá vida eterna, tendrá vida eterna.
+
+Mientras tú no comas,
+El Cuerpo del Hijo del hombre,
+Y bebas de su sangre,
+No tendrá vida en ti, no tendrá vida en ti.
+
+Yo soy la resurrección, yo soy la vida,
+El que crea en mí, aunque muriera,
+Tendrá vida eterna, tendrá vida eterna.
 
 [G]El pan que [Bm]yo le daré,
 [C]Es mi [Am]Cuerpo y la [D]vida del mundo,
@@ -4529,6 +4547,83 @@ sea un [C]día reuni[D]da en el [G]cielo [C/G] [D/G] [C/G] [bis.]
 [G]Que en[Bm]viado por tu [C]Padre,
 [G]Has ve[G7]nido al [C]mundo,
 [Am]Para [A7]darnos vida e[D]terna. [D7]
+`
+  },
+  {
+    id: 455,
+    titulo: "COMUNIÓN",
+    autor: "Betsaida",
+    categoria: "comunion",
+    tonoOriginal: "E",
+    letra: `
+[E] Cada vez que te [A]recibo Señor
+[B7] algo grande pasa en [G#m]mí
+[C#m] cada vez que estoy con[A]tigo, mi Dios
+[B7] me acerco un poco más a [G#m]ti.
+porque en la [A]hostia estás, mi [B7]Jesús de verdad
+yo estoy a un [E]paso del [G#7]cielo [C#m]aquí, [B]
+estoy a un [A]paso del [B7]cielo [E]sí.
+
+De [C#m]tanto amor, te entre[B]garás, en la [C#m]cruz y en [G#m]el [A]altar
+tu [F#m]cuerpo está, tu [B7]sangre das, tu alma y [E]tu [G#7]divini[C#m]dad, [B]
+todo [A]Dios escon[B7]dido en un [E]pan. [C] [F]
+
+Cada vez que te [A#]recibo Señor, [C]
+algo grande pasa en [Am]mí, [Dm]
+cada vez que estoy con[A#]tigo mi Dios, [C]
+me acerco un poco más a [Am]ti.
+porque en la [A#]hostia estás, mi [C]Jesús de verdad,
+yo estoy a un [F]paso del [A7]cielo [Dm]aquí, [C]
+estoy a un [A#]paso del [C]cielo [F]sí. [Dm] [Am] [F]
+
+Al [Dm]comulgar, me [C]abrazará, Jesús en [Dm]santa [Am]trini[A#]dad
+me [Gm]inundará, me [C]amará,
+Con su alma y su [F]divini[A7]dad [Dm] [C]
+todo [A#]Dios para mí en el [C7]pan. [F]
+
+Cada vez que te [A#]recibo Señor, [C]
+algo grande pasa en [Am]mí, [Dm]
+cada vez que estoy con[A#]tigo mi Dios, [C]
+me acerco un poco más a [Am]ti.
+porque en la [A#]hostia estás, mi [C]Jesús de verdad,
+yo estoy a un [F]paso del [A7]cielo [Dm]aquí, [C]
+estoy a un [A#]paso del [C7]cielo [F]aquí. [G7] [A#] [F]
+`
+  },
+  {
+    id: 456,
+    titulo: "PACTO DE ESPERANZA",
+    autor: "Martin Valverde",
+    categoria: "comunion",
+    tonoOriginal: "D",
+    letra: `
+Me sor[D]prende [Bm7]Señor,
+[Em]Hallarte tan pe[A7]queño
+En un [F#m]humilde [Bm]pan
+Que mi [Em*]boca puede tri[F#7]turar,
+Y poder [Dm*]tener [Em]dentro de [E7]mí,
+A un [Em7]amigo de ver[A7]dad.
+
+Me sorprende Señor,
+Que siendo tú el más grande puedas ahí estar
+Demostrando toda tu humildad
+Demostrando cuánto eres capaz de amar
+
+Hoy me a[D]legra [Bm]Señor
+[Em]Saberme convi[A7]dado a tu cele[F#m]bración [Bm]
+[Em]Sentarme aquí en tu [A7]mesa y de cora[F#m]zón [Bm]
+[Bb]Sellar contigo un pacto de espe[D]ranza [Bm]
+De [Bb]llevar a los demás tu pan de [D]vida. [Bm]
+Y [Em]llenar el cora[A7]zón que triste es[D]tá.
+
+Oh Gran invento de Cristo sabio y bueno,
+Para alimentarnos con su Sangre y con su Cuerpo.
+
+Con este Pan tenemos vida eterna,
+Cristo nos invita a la gran resurrección.
+
+Este alimento renueva nuestras fuerzas,
+Para caminar a la gran liberación.
 `
   },
   {
@@ -13065,4 +13160,4 @@ Todo es [C/E]tuyo Señor[A]
 },
 //realocar a partir de aquí
 ]; 
-// último id:454
+// último id:456
