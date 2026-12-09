@@ -989,161 +989,215 @@ Cristo, ten piedad de nosotros.
     id: 37,
     titulo: "GLORIA 1",
     autor: "Anónimo",
-    categoria: "Gloria",
+    categoria: "gloria",
     tonoOriginal: "D",
     letra: `
-[D]Gloria [A]al Se[D]ñor, [A]Que reina en el [D]cielo,
-[G]Y en la tierra [D]paz, [A]A los hombres que [D]ama Él.
+[D]Glo[A]ria al Se[D]ñor,
+Que [A]reina en el [D]cielo,
+Y [G]en la tierra [D]paz,
+A los [A]hombres que ama [D]Él.
 
-[D]Señor te ala[A]bamos, [D]Señor te bendi[A]cemos, [D]
-[G]Todos te ado[D]ramos, [A]Gracias por tu [D]Gloria.
+Se[D]ñor te [A]ala[D]bamos,
+Se[A]ñor te bende[D]cimos,
+[G]Todos te ado[D]ramos,
+[A]Gracias por tu [D]Gloria.
 
-Tú eres el Cordero, que quita el pecado, ten piedad de nosotros, y escucha nuestra oración.
-Tú solo eres Santo, Tú solo el Altísimo, con el Espíritu Santo, en la Gloria de Dios Padre.
+Tú eres el Cordero,
+Que quita el pecado,
+Ten piedad de nosotros,
+Y escucha nuestra oración.
+
+Tú solo eres Santo,
+Tú solo el Altísimo,
+Con el Espíritu Santo,
+En la Gloria de Dios Padre.
 `
   },*/
   {
     id: 38,
     titulo: "GLORIA 2",
     autor: "Mejía, Misa melódica",
-    categoria: "Gloria, boda",
+    categoria: "gloria, boda",
     tonoOriginal: "E",
     letra: `
-[E]Gloria, [B]gloria, [C#m]gloria, [F#m]Gloria [A]Dios en el [B]cielo.
-[E]Y en la [B]tierra [C#m]paz, [A]A los hombres que [B]aman al Se[E]ñor.
+[E]Gloria, [B]gloria, [C#m]gloria,
+Gloria [F#m]Dios [A]en el [B]cielo.
+Y [E]en la [B]tierra [C#m]paz,
+A los [A]hombres que [B]aman al Se[E]ñor.
+Te ala[A]bamos, [F#]te bende[B]cimos
+[G#]Te ado[C#m]ramos, [F#]te glorifi[B]camos.
+Te [E]damos gracias Se[C#]ñor,
+Por tu inmensa [F#m]gloria, te damos [D#]gracias.
+Señor, Se[G#m]ñor.
+Dios [C#]rey celes[F#m]tial, Dios [B7]Padre [E]todo [F#m]po[F#]de[B]roso.
 
-[A]Te ala[F#]bamos, te bendi[B]cemos
-[G#]Te ado[C#m]ramos, te glori[F#]ficalos. [B]
+Se[C#m]ñor, hijo [F#m]único Jesu[G#7]cristo.
+Se[F#m]ñor, Dios Cordero de [C#m]Dios,
+Hijo del [G#]Padre.
+Tú que [F#m]quitas el pe[B7]cado del [E]mundo,
+[C#m]Ten pie[F#m]dad, ten pie[G#]dad, de no[C#m]sotros. [C#7]
+Tú que [F#m]quitas el pe[B7]cado del [E]mundo,
+[C#m]A[A]tiende a nuestras [F#m]súplica,
+A[G#]tiende a nuestras sú[C#m]plica.
+[C#]Tú que es[F#m]tás sentado a la de[B7]recha del [E]Padre,
+[C#m]Ten pie[F#m]dad, ten pie[G#]dad, de no[C#m]sotros. [B7]
 
-[E]Te damos gracias Se[C#]ñor, [F#m]Por tu inmensa gloria, te damos [D#]gracias.
-[G#m]Señor, Señor.
-[C#]Dios reyceles[F#m]tial, [B7]Dios Padre [E]todo po[F#m]de[F#]ro[B]so.
-
-[C#m]Señor, hijo [F#m]único Jesu[G#7]cristo.
-[F#m]Señor, Dios Cordero de [C#m]Dios, [G#]Hijo del Padre.
-
-[F#m]Tú que quitas el pe[B7]cado del [E]mundo,
-[C#m]Ten pie[F#m]dad, ten pie[G#]dad, de nos[C#m]otros. [C#7]
-
-[F#m]Tú que quitas el pe[B7]cado del [E]mundo,
-[C#m]Atiende [A]a nuestras [F#m]suplica, [G#]Atiende a nuestras [C#m]suplica.
-
-[C#]Tú que estas sen[F#m]tado a la de[B7]recha del [E]Padre,
-[C#m]Ten pie[F#m]dad, ten pie[G#]dad, de nos[C#m]otros. [B7]
-
-[E]Porque solo [B]Tú eres [C#m]Santo, [F#]Solo [A]Tú Señor Al[B]tísimo,
-[E]Con el Es[B]píritu [C#m]Santo, [A]En la gloria de [B]Dios [E]Padre.
-
-[C#m]Aaaaa [F#m]men, [G#7] [C#]aaa [F#m]men. [B7] [E]
+[E]Porque solo [B]Tú eres [C#m]Santo,
+Solo [F#]Tú Se[A]ñor Al[B]tísimo,
+[E]Con el Es[B]píritu [C#m]Santo,
+En la [A]gloria de [B]Dios [E]Padre.
+[C#m]Aaaaa [F#m]men, [G#7] [C#] [F#m]aaa [B7]men. [E]
 `
   },
   /*{
     id: 39,
     titulo: "GLORIA 3 (LA, LA, LA)",
     autor: "Anónimo",
-    categoria: "Gloria",
+    categoria: "gloria",
     tonoOriginal: "G",
     letra: `
-[G]Gloria a [Bm]Dios en el cielo, [C]Y en la [D]tierra paz a los hombres. (x2)
+[G]Gloria a Dios en el [Bm]cielo,
+[C]Y en la tierra [D]paz a los hombres. (x2)
 
-[B7]Te ala[Em]bamos y te bendecimos, [B7]Te ado[Em]ramos te glorificamos,
-[C]Te damos gracias Señor, [Am]Por tu inmensa [D]gloria. [D7]
+[B7]Te alabamos [Em]y te bendecimos,
+[B7]Te adoramos [Em]te glorificamos,
+[C]Te damos gracias Señor,
+[Am]Por tu inmensa [D]gloria. [D7]
 
-Porque solo Tú eres el Cordero, el que quita el pecado del mundo, ten Piedad de nosotros Señor.
+Porque solo Tú eres el Cordero,
+El que quita el pecado del mundo,
+Ten Piedad de nosotros Señor.
 
-[C]Solo Tú eres [Cm]Santo, [G]solo Tú Se[Em]ñooor,
-[Am]Con el Es[D7]píritu Santo, [Am]En la [D7]Gloria de Dios [G]Padre, Amen.
+[C]Solo Tú eres Santo, [Cm]solo Tú Se[G]ñooor, [Em]
+[Am]Con el Espíritu [D7]Santo,
+[Am]En la Gloria de Dios [D7]Padre,
+A[G]men.
 `
   },
   {
     id: 40,
     titulo: "GLORIA 4",
     autor: "Mejía, Misa rítmica",
-    categoria: "Gloria",
+    categoria: "gloria",
     tonoOriginal: "Em",
     letra: `
-[Em]Gloria, [G]Gloria a [B7]Dios en el [Em]cielo,
-[G]Y en la [D]tierra a los [C]hombres [B7]paz. [Em](x2)
+[Em]Gloria, [G]Gloria [B7]a Dios en el [Em]cielo,
+[G]Y en la [D]tierra [C]a los [B7]hombres [Em]paz. (x2)
 
-[Em]Te ala[D]bamos y te bendecimos, [C]Te ado[B7]ramos, te glorificamos,
-[Em]Y nosotros hoy te damos [D]gracias, [C]Por tú [B7]grande y eterna Gloria.
+Te ala[Em]bamos y te bende[D]cimos,
+Te ado[C]ramos, te glorifi[B7]camos,
+Y no[Em]sotros hoy te damos [D]gracias,
+Por tu [C]grande y eterna [B7]Gloria.
 
-[Em]Señor Dios [B7]nuestro, [Em]Padre, [Am]Padre, [Em]Padre,
-[D]Señor Dios [Em]Hijo, [B7]Piedad, pie[Em]dad, pie[B7]dad Se[Em]ñor,
-[D]Tú que quitas el pe[Em]cado del mundo, [B7]Escú[Em]chanos, es[B7]cúcha[Em]nos,
-[D]Tú que estás a la de[Em]recha del Padre, [B7]Piedad, pie[Em]dad, pie[B7]dad Se[Em]ñor.
+Se[Em]ñor Dios [B7]nuestro,
+[Em]Padre, [Am]Padre, [Em]Padre,
+Se[D]ñor Dios [Em]Hijo,
+Pie[B7]dad, pie[Em]dad, pie[B7]dad Se[Em]ñor,
+Tú que [D]quitas el pecado del [Em]mundo,
+Es[B7]cúcha[Em]nos, escú[B7]cha[Em]nos,
+Tú que es[D]tás a la derecha del [Em]Padre,
+Pie[B7]dad, pie[Em]dad, pie[B7]dad Se[Em]ñor.
 
-[Em]Solo Tú [G]eres Santo, [B7]solo Tú Se[Em]ñor, [G]solo Tú Al[D]tísimo,
-[C]Jesu[B7]criis[Em]to, [Em]con el [G]Santo Espíritu, [B7]En la [Em]Gloria de Dios Padre,
-[G]Amén, a[D]mén, aaa[C]mén. [B7] [Em]
+[Em]Solo Tú eres [G]Santo,
+[B7]Solo Tú Se[Em]ñor, [G]solo Tú Al[D]tísimo,
+[C]Jesu[B7]crii[Em]sto,
+[Em]Con el Santo Espíri[G]tu,
+En la [B7]Gloria de Dios [Em]Padre,
+[G]A[D]mén, aa[C]aa[B7]mén. [Em]
 `
   },*/
   {
     id: 41,
     titulo: "GLORIA 5",
     autor: "C. Camacho Misa de Juventud",
-    categoria: "Gloria",
+    categoria: "gloria",
     tonoOriginal: "E",
     letra: `
-[E]Gloria a [D]Dios en el [E]cielo, [E]Gloria a [D]Dios en el [A]cielo,
-[D]Y [G]en la [D]tierra [E]paz, [A]A los [E]hombres de [B7]buena voluntad.
+[E]Gloria a Dios en [D]el [E]cielo,
+[E]Gloria a Dios en [D]el [A]cielo,
+[D]Y [G]en la [D]tierra [E]paz,
 
-[G]Te ala[B7]bamos, te bendecimos, [G]Te ado[B7]ramos, te glorificamos,
-[C]Te damos gracias por tu in[E]mensa Gloria.
+A los [A]hombres de [E]buena volun[B7]tad.
+Te ala[G]bamos, te bende[B7]cimos,
+Te ado[G]ramos, te glorifi[B7]camos,
+Te damos [C]gracias por tu inmensa [E]Gloria.
 
-[Bmaj7]Señor Dios rey celes[Amaj7]tial, [Bmaj7]Dios Padre todo pode[Amaj7]roso,
-[E]Señor [D]Hijo [A]único Jesu[B]cristo, [E]Señor Dios Cor[D]dero de Dios, [C]Hijo del Pa[B7]adre. [Em]
+Se[Bmaj7]ñor Dios rey celes[Amaj7]tial,
+[Bmaj7]Dios Padre todo pode[Amaj7]roso,
+Se[E]ñor Hijo único [D]Jesu[A]cris[B]to,
+Se[E]ñor Dios Cordero de [D]Dios,
+[C]Hijo del [B7]Paa[Em]dre.
 
-[Em]Tú que quitas el pe[D]cado del [Em]mundo, [C]Ten piedad de nos[G]otros,
-[Em]Tú que [D]quitas el pe[Em]cado del mundo, [C]Atiende a nuestras [G]suplicas,
-[Em]Tú que estás sen[D]tado a la de[Em]recha del Padre, [C]Ten pie[B7]dad, de nos[E]otros.
+[Em]Tú que quitas el pe[D]cado del [Em]mundo,
+[C]Ten piedad de no[G]sotros,
+[Em]Tú que quitas el pe[D]cado del [Em]mundo,
+[C]Atiende a nuestras [G]súplicas,
+[Em]Tú que estás sentado [D]a la derecha del [Em]Padre,
+[C]Ten pie[B7]dad, de no[E]sotros.
 
-[E]Por qué [D]solo Tú eres [E]Santo, [E]Por qué [D]solo Tú Se[A]ñor,
-[D]Solo [G]Tú [D]eres Al[E]tísimo, [A]Solo [E]Tú Jesuc[B7]risto,
-[G]Con el Es[B7]píritu Santo, [C]En la [E]Gloria de Dios Padre,
-[D]Aa[E]men, aa[D]men, aa[D]men. [E]
+[E]Porque solo [D]Tú eres [E]Santo,
+[E]Porque solo [D]Tú Se[A]ñor,
+[D]Solo [G]Tú [D]eres Al[E]tísimo,
+[A]Solo [E]Tú Jesu[B7]cristo,
+Con [G]el Espíritu [B7]Santo,
+En la [C]Gloria de Dios [E]Padre,
+[D]Aa[E]men, [D]aa[E]men, [D]aa[E]men.
 `
   },
-
   /*{
     id: 42,
     titulo: "GLORIA 6",
     autor: "Anónimo",
-    categoria: "Gloria",
+    categoria: "gloria",
     tonoOriginal: "C",
     letra: `
-[C]Gloria [F]a Dios en las al[G]turas, [F]Paz, [G]paz en la [C]tierra,
-[F]A los hombres que [G]aman al Se[C]ñor.
+[C]Gloria a [F]Dios en las al[G]turas,
+[F]Paz, [G]paz en la [C]tierra,
+A los [F]hombres que [G]aman al Se[C]ñor.
 
-[C]Te alabamos, te bendecimos, [G]Te adoramos, te glorificamos.
-Gloria al Padre, Dios Creador, Gloria al Espíritu santificador.
-Solo tú eres Santo, solo tu Señor, solo tú Altísimo, Jesucristo.
+Te ala[C]bamos, te bendecimos,
+Te adoramos, te glorifi[G]camos.
+
+Gloria al Padre, Dios Creador,
+Gloria al Espíritu santificador.
+
+Solo tú eres Santo, solo tu Señor,
+Solo tú Altísimo, Jesucristo.
 `
   },*/
   {
     id: 43,
     titulo: "GLORIA 7",
     autor: "Jeséd",
-    categoria: "Gloria",
+    categoria: "gloria",
     tonoOriginal: "G",
     letra: `
 [G]Gloria [F]a Dios en el [G]cielo. [F]
 [G]Y en la [F]tierra a los hombres [G]paz. [F](x2)
 
-[A#]Te ala[G]bamos, te bendecimos, [A#]Te ado[G]ramos, te glorificamos.
+Te [A#]alabamos, te [G]bendecimos,
+[A#]Te adoramos, te [G]glorificamos.
 [G]Te damos [F]gracias por tu in[G]mensa gloria. [F]
 [G]Señor [F]Dios, Rey celes[G]tial. [F]
-[Em]Dios Padre todo[F]poderoso, [G]Señor Hijo único, Jesu[F]cristo,
-[C]Señor, Dios, Cordero de [F]Dios; Hijo del [G]Pa[F/Gm]dre.
 
-[Gm]Tú que quitas el pe[F]cado del mundo, [C]Ten piedad de nos[Gm]otros;
-[Gm]Tú que quitas el pe[F]cado del mundo, [C]Atiende a nuestras [A#]suplicas;
-[F]Tú que estas a la derecha del Padre; [C]Ten piedad de nos[G]otros.
+Dios [Em]Padre to[F]dopoderoso,
+Se[G]ñor Hijo único, [F]Jesucristo,
+Se[C]ñor, Dios, Cordero de [F]Dios; Hijo del [G]Padre. [F] [Gm]
 
-[Em]Porque sola[F]mente Tú eres [G]Santo, [G]Solo tu al[F]tísimo Jesucristo;
-[C]con el Es[F]píritu Santo en la Gloria del [G]Pa[F]dre.
+[Gm]Tú que quitas el pe[F]cado del mundo,
+[C]Ten piedad de noso[Gm]tros;
+[Gm]tú que quitas el pe[F]cado del mundo,
+[C]Atiende a nuestras [A#]suplicas;
+Tú que estas a la de[F]recha del Padre;
+[C]Ten piedad de noso[G]tros.
 
-[G]Gloria [F]a Dios en el [G]cielo. [F] [G]Y en la [F]tierra a los hombres [G]paz. [F]
+Porque [Em]solamente [F]Tú eres Santo,
+[G]Solo tu altísimo [F]Jesucristo;
+
+[C]con el Espíritu [F]Santo en la Gloria del [G]Padre. [F]
+
+[G]Gloria [F]a Dios en el [G]cielo. [F]
+[G]Y en la [F]tierra a los hombres [G]paz. [F]
 [C]A[F]mén. [G](x2)
 `
   },
@@ -1151,62 +1205,119 @@ Solo tú eres Santo, solo tu Señor, solo tú Altísimo, Jesucristo.
     id: 44,
     titulo: "GLORIA 8",
     autor: "Amigos",
-    categoria: "Gloria",
+    categoria: "gloria",
     tonoOriginal: "D",
     letra: `
+Intro: [D] [A] [Em] [G]
+
 [D]Gloria [A]a Dios en el [Em]cielo. [G]
-[D]Y en la [A]tierra paz a los [Em]hombres que [G]ama él. (x2)
+[D]Y en la [A]tierra paz a los [Em]hombres [G]que ama él.
+(x2)
 
-[Em]Te ala[A]bamos señor, [D]Te bendi[Em]cemos, te adoramos
-[G]Te damos [A]gracias, señor, [A#]Por tu in[A]mensa gloria.
+[Em]Te alabamos se[A]ñor
+[D]Te bendecimos, te [Em]adoramos
+[G]Te damos gracias, se[A]ñor
+[A#]Por tu inmensa [A]gloria
 
-Gloria a Dios en el cielo... (x2)
+[D]Gloria [A]a Dios en el [Em]cielo. [G]
+[D]Y en la [A]tierra paz a los [Em]hombres [G]que ama él.
+(x2)
 
-Tu eres el cordero, El que quita el pecado, Damos gracias, señor, Escucha nuestra oración.
+Tu eres el cordero
+El que quita el pecado
+Damos gracias, señor
+Escucha nuestra oración.
 
-Gloria a Dios en el cielo... (x2)
+[D]Gloria [A]a Dios en el [Em]cielo. [G]
+[D]Y en la [A]tierra paz a los [Em]hombres [G]que ama él.
+(x2)
 
-[F#m]Solo tu [Bm]eres santo, [G] [A] [F#]
-[Bm]Solo tu se[A]ñor, [G]solo tu al[D]tísimo Jesús
-[Em]Con el es[G]píritu [A]santo, [D]En la [G]gloria de [Em]Dios, [A]padre.
+[F#m]Solo tu eres [Bm]santo [G] [A] [F#]
+Solo tu se[Bm]ñor, solo tu al[A]tísimo [G]Je[D]sús
+Con el espíri[Em]tu [G]san[A]to
+En la [D]gloria de [G]Dios, [Em]padre. [A]
 
-Gloria a Dios en el cielo... (x2)
+[D]Gloria [A]a Dios en el [Em]cielo. [G]
+[D]Y en la [A]tierra paz a los [Em]hombres [G]que ama él.
+(x2)
 `
   },*/
   {
     id: 45,
     titulo: "GLORIA",
-    autor: "Comunidad Católica Shalom - Na danca da Vida",
+    autor: "Comunidad Católica Shalom - Na dança da Vida",
     categoria: "gloria",
     tonoOriginal: "G",
     letra: `
-Intro: [Em] [D/F#] [G] [A9] [Bm] [A/C#] [D/F#] [G] [A9] [G] [A] [Bm]
+Intro: [Em] [D/F#] [G] [A9] [Bm]
+[Em] [D/F#] [G]
+[A9] [Bm] [A/C#] [D/F#]
 
-  [G]Gloria, [A9]gloria a [G]Dios [A]en el [Bm]cielo
-  [D/F#]o-[A9]o [G] [A9]gloría, [G]y en la [A]tierra [Bm]reine paz. (x2)
+[G]Gloria, [A9]gloria a [G]Dios [A]en el [Bm]cielo
+[D/F#]o-[A9]o [G]glo[A9]ría, [G]y en la tierra
+[A]reine [Bm]paz. (x2)
 
-[Em]Señor Dios, rey celes[A]tial, [Bm]Dios padre omnipo[F#m]tente
-[G]Te ala[A]bamos, bendi[Em7]cemos, ado[A4]ramos, te glori[F#7]ficamos
-[Bm]Señor [F#m]te damos [G]gracias, [Em]por tu.
+Se[Em]ñor Dios, rey [A]celestial,
+[Bm]Dios padre omni[F#m]potente
+Te ala[G]bamos, bendi[A]cimos
+[Em7]Adoramos
+[A4]Te [F#7]glorificamos
+[Bm]Señor te [F#m]damos [G]gracias, por [Em]tu.
 
-  [G]Gloria, [A9]gloria a [G]Dios [A]en el [Bm]cielo
-  [D/F#]o-[A9]o [G] [A9]gloría, [G]y en la [A]tierra [Bm]reine paz. (x2)
+[G]Gloria, [A9]gloria a [G]Dios [A]en el [Bm]cielo
+[D/F#]o-[A9]o [G]glo[A9]ría, [G]y en la tierra [A]reine [Bm]paz. (x2)
 
-[Em]Jesucristo, se[A]ñor Dios, [Bm]Hijo [F#m]único del padre
-[G]Cordero de Dios que [A]quitas [Bm]El pecado del mundo, Ten piedad
+Jesu[Em]cristo, señor [A]Dios
+Hijo [Bm]único del [F#m]padre
+Cor[G]dero de Dios que [A]quitas
+El pecado del [Bm]mundo, Ten piedad
 [G]Tu que [A]estas a la derecha del [Bm]padre, Ten piedad
-[G]Tu que [A]quitas el pecado del [Em]mundo, [D]Ten pie[A/C#]dad
-[Bm]Escucha [F#m]nuestras [G]súpli[Em]ca. [D/F#] [G]
+[G]Tu que [A]quitas el pecado del [Em]mundo
+[D]Ten pie[A/C#]dad
+Es[Bm]cucha [F#m]nuestras [G]súpli[Em]ca. [D/F#] [G]
 
-  [G]Gloria, [A9]gloria a [G]Dios [A]en el [Bm]cielo
-  [D/F#]o-[A9]o [G] [A9]gloría, [G]y en la [A]tierra [Bm]reine paz. (x2)
+[G]Gloria, [A9]gloria a [G]Dios [A]en el [Bm]cielo
+[D/F#]o-[A9]o [G]glo[A9]ría, [G]y en la tierra [A]reine [Bm]paz. (x2)
 
-[Em]Solo tu [D/F#]eres [G]santo, señor, [A]El al[Bm]tísimo Se[Em]ñor [D]Jesu[A/C#]cristo
-[Bm]Con el [F#m]espí[G]ritu [D/F#]y el [G]padre, en su.
+Solo tu [Em]eres [D/F#]santo, se[G]ñor
+El al[A]tísimo [Bm]Señor [Em]
+[D]Jesu[A/C#]cristo
+Con el espíritu [Bm]y el [F#m]padre, [G]en [D/F#]su. [G]
 
-  [G]Gloria, [A9]gloria a [G]Dios [A]en el [Bm]cielo
-  [D/F#]o-[A9]o [G] [A9]gloría, [G]y en la [A]tierra [Bm]reine paz. (x2)`
+[G]Gloria, [A9]gloria a [G]Dios [A]en el [Bm]cielo
+[D/F#]o-[A9]o [G]glo[A9]ría, [G]y en la tierra [A]reine [Bm]paz. (x2)`
   },
+  /*{
+    id: 452,
+    titulo: "GLORIA A DIOS",
+    autor: "Cristóbal Fones",
+    categoria: "gloria",
+    tonoOriginal: "G",
+    letra: `
+[G]Glo[D]ria a [Em]Dios [D]en el [C]cie[D]lo,
+Y [C]en la [G]tierra [D]paz,
+[G7]A los [C]hombres que [D7]ama el Se[G]ñor.
+
+[G]Por tu in[C]mensa [G]gloria te [C]a[Am]laba[D]mos,
+Te [C]bende[D]ci[G]mos, [C]te ado[D]ramos,
+[Em]Te glo[D]rifi[Em]camos, te [C]damos [Am7]gra[D]cias,
+Señor [Em]Dios Rey [D]celes[G]tial,
+Dios [C]Padre [Am]pode[D]roso.
+
+Hijo único, Jesucristo, Señor, nuestro Dios,
+Cordero de Dios, Hijo del Padre,
+Tú, que quitas el pecado del mundo,
+Ten piedad de nosotros,
+Tú, que quitas el pecado del mundo,
+Atiende nuestra súplica.
+
+Tú, que estás sentado a la diestra del Padre,
+Ten piedad de nosotros porque tú eres santo,
+Sólo tú, Señor, Altísimo Jesucristo,
+Con el Espíritu Santo,
+En la gloria de Dios Padre.
+`
+  },*/
   {
     id: 112,
     titulo: "Rey del Cielo (Gloria)",
@@ -12615,4 +12726,4 @@ Todo es [C/E]tuyo Señor[A]
 },
 //realocar a partir de aquí
 ]; 
-// último id:451
+// último id:452
