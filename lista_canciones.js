@@ -2399,119 +2399,156 @@ Alel[G]u[A]u[Bm]ya, Alel[G]u[A]u[Bm]ya.
     id: 66,
     titulo: "ALFARERO",
     autor: "Anónimo",
-    categoria: "Ofrendas",
+    categoria: "ofrendas",
     tonoOriginal: "D",
     letra: `
-[D]Señor, yo quiero aban[Em]donarme,
-[G]Como el barro en las [A]manos [D]del alfarero,
-[D7]Toma mi vida y [G]hazla de [Gm]nuevo,
-[D]Yo quiero ser, [A]yo quiero ser, [D]Un vaso nuevo.
+Señor, yo [D]quiero abando[Em]narme,
+Como el [G]barro en las manos [A] del alfa[D]rero,
+Toma mi [D7]vida y hazla de [G]nuevo, [Gm]
+Yo quiero [D]ser, yo quiero [A]ser,
+Un vaso [D]nuevo.
 
-[D]Te cono[G]cí y te a[A]mé, [G]Te pe[Gm]dí per[D]dón y me escuchaste,
-[D7]Si te ofen[G]dí, per[Gm]dóname Señor, [D]Pues te [A]amo y nunca te olvida[D]ré.
+[D]Te conocí y te a[G]mé, [A]
+[G]Te pedí per[Gm]dón y me escu[D]chaste,
+Si te ofen[D7]dí, per[G]dóname Se[Gm]ñor,
+Pues te [D]amo y [A]nunca te olvida[D]ré.
 `
   },
   {
     id: 67,
     titulo: "EL NIÑO DEL TAMBOR",
     autor: "Anónimo",
-    categoria: "Ofrendas",
+    categoria: "ofrendas",
     tonoOriginal: "G",
     letra: `
 [G]El camino que [C]lleva a Be[G]lén,
-[C]Baja hasta el [G]valle que la nieve cubrió,
-[D]Los pastorcillos [C]quieren ver a su [D]rey.
-[G]Le traen regalos en su [G7]humilde zu[C]rrón,
-[G]Ro-po-pon-pon. Ro-po-pon-pon.
-[G]Ha na[C]cido en un por[G]tal de Be[D]lén el Niño [G]Dios.
+Baja hasta el valle que la [C]nieve cu[G]brió,
+[D]Los pastorcillos quieren [C]ver a su [D]rey,
+Le traen re[G]galos en su hu[G7]milde zu[C]rrón,
+Ro-po-pon-[G]pon. Ro-po-pon-[D]pon.
+[G]Ha nacido en un por[C]tal de Be[G]lén [D]el Niño [G]Dios.
 
-Yo quisiera poner a tus pies, algún presente que te agrade, Señor,
-Más tú ya sabes que soy pobre también, y no poseo más que un viejo tambor.
-Ro-po-pon-pon. Ro-po-pon-pon. En tu honor frente al portal tocare con mi tambor.
+Yo quisiera poner a tus pies,
+Algún presente que te agrade, Señor,
+Mas tú ya sabes que soy pobre también,
+Y no poseo más que un viejo tambor.
+Ro-po-pon-pon. Ro-po-pon-pon.
+En tu honor frente al portal tocaré con mi tambor.
 
-El camino que lleva a Belén, yo voy marcando con mi viejo tambor,
-Nada hay mejor que te pueda ofrecer, su ronco acento es un canto de amor.
-Ro-po-pon-pon. Ro-po-pon-pon. Cuando Dios me vio tocando ante Él me sonrió.
+El camino que lleva a Belén,
+Yo voy marcando con mi viejo tambor,
+Nada hay mejor que te pueda ofrecer,
+Su ronco acento es un canto de amor.
+Ro-po-pon-pon. Ro-po-pon-pon.
+Cuando Dios me vio tocando ante Él me sonrió.
 `
   },
   {
     id: 68,
     titulo: "ENTRE TUS MANOS",
     autor: "Anónimo",
-    categoria: "Ofrendas",
+    categoria: "ofrendas",
     tonoOriginal: "D",
     letra: `
-[D]Entre tus [Em]manos, [A7]esta mi vida Se[D]ñor;
-[Em]Entre tus [A7]manos [D]pongo mi existir.
-[D7]Hay que mo[G]rir [A]para vi[D]vir. [Bm] [Em]Entre tus [A]manos Señor confío en mí [D]ser.
+[D]Entre tus [Em]manos, [A7] está mi [D]vida Señor;
+Entre tus [Em]manos [A7] pongo mi exis[D]tir.
+Hay [D7]que mo[G]rir [A] para viv[D]ir. [Bm]
+Entre tus [Em]manos Se[A]ñor confío en mi [D]ser.
 
-Si el grano de trigo no muere, si no muere, sólo quedará,
-Pero si muere en abundancia dará, un fruto eterno que no morirá.
+Si el grano de trigo no muere,
+Si no muere, sólo quedará,
+Pero si muere en abundancia dará,
+Un fruto eterno que no morirá.
 `
   },
   {
     id: 69,
     titulo: "LÁVAME CON TU SANGRE",
     autor: "Anónimo",
-    categoria: "Ofrendas",
+    categoria: "ofrendas",
     tonoOriginal: "D",
     letra: `
-[D]Lávame con tu [A]Sangre, [Bm]sana todas mis heridas,
-[G]Escucha mi [A]voz y háblame.
-[D]Quiero entre[A]garme Entero, [Bm]ofrecerte vida y alma,
-[G]Y decirte que te quiero de ver[A]dad. [E7]¡Es-cu-cha-me! [D] [A] [D]
+[D]Lávame con tu [A]Sangre, [Bm]sana todas mis he[F#m]ridas,
+Es[G]cucha mi [E]voz y hábla[A]me.
+[D]Quiero entregarme en[A]tero,
+Ofre[Bm]certe vida y [F#m]alma,
+Y de[G]cirte que te [E]quiero de ver[A]dad.
+[D]¡Es-[G]cu-[A]cha-[D]me!
 
-[Em]Sentir de [A]nuevo un viento [D]cálido, [G]Verme en tus [A]brazos sonreír,
-[D]Entregar[A]te todos mis [Bm]Problemas, [G]Volver a ser fe[A]liz. [E7] [D]¡Es-cú-cha-me! [A] [D]
+[Em]Sentir de [A]nuevo un viento [D]cálido,
+[Em]Verme en tus [A]brazos son[D]reír,
+[Em]Entregarte [A]todos mis prob[D]lemas,
+Vol[G]ver a [E]ser fe[A]liz. ¡[D]Es-[G]cú-[A]cha-[D]me!
 
-Muéstrame tu palabra, siembra en mi semilla Nueva, que quiero ser fruto de tu Amor.
-Líbrame de peligros, guíame por senda Nueva, que siento cansancio al caminar. ¡Escúchame!
+Muéstrame tu palabra,
+Siembra en mi semilla nueva,
+Que quiero ser fruto de tu amor.
+Líbrame de peligros,
+Guíame por senda nueva,
+Que siento cansancio al caminar. ¡Escúchame!
 
-Dame tu pan, tu vino, alimenta mi alma enferma, que vive en anhelos de verdad,
-Dame De esa agua que me da la vida eterna, y dime Que siempre me amaras. ¡Escúchame!
+Dame tu pan, tu vino,
+Alimenta mi alma enferma,
+Que vive en anhelos de verdad,
+Dame de esa agua que me da la vida eterna,
+Y dime que siempre me amarás. ¡Escúchame!
 `
   },
   {
     id: 70,
     titulo: "RECÍBEME",
     autor: "Anónimo",
-    categoria: "Ofrendas",
+    categoria: "ofrendas",
     tonoOriginal: "D",
     letra: `
-[D]Recíbeme con toda la mi[A]seria que hay en [Bm]mí,
-[F#m]Con todos los de[G]seos de se[Em]guir por tu ca[A]mino.
-[D]Iluminar es hoy el [A]reto en la oscuri[Bm]dad, [F#m]Servicio, [G]entrega en fideli[Em]dad, [A]Hasta la muerte.
-[D]Hoy es tiempo de dar [A]a manos [Bm]llenas lo que se me [A]dio,
-[D]Brillar hasta con[A]sumirse, [Bm]iluminar a un [Em]mundo en penumbras, [A]
-[G]Hasta que no [A]quede yo, sino [Bm]Tú.
+Recíbe[D]me con toda la mi[A]seria que hay en [Bm]mí,
+Con todos los des[F#m]eos de segu[G]ir [Em] por tu ca[A]mino.
+Ilumi[D]nar es hoy el reto [A]en la oscuri[Bm]dad,
+Servicio, entrega [F#m]en fideli[G]dad, [Em]
+Hasta la [A]muerte.
 
-(Modulación a G) [G] [C] [D7]
-[G]Recíbeme con toda la mi[D]seria que hay en [Em]mí,
-[Bm]Con todos los de[C]seos de se[Am]guir por tu ca[D]mino.
-[G]Iluminar es hoy el [D]reto en la oscuri[Em]dad, [Bm]Servicio, [C]entrega en fideli[Am]dad, [D]Hasta la muerte.
+[D]Hoy es tiempo de dar
+[A]A manos [Bm]llenas lo que se me [A]dio,
+Bri[D]llar has[A]ta consu[Bm]mirse,
+Ilumi[Em]nar a un mundo en pe[A]numbras,
+Hasta que [G]no quede [A]yo, sino [Bm]Tú.
 
-(Modulación a A)
-[A]Recíbeme con toda la mi[E]seria que hay en [F#m]mí,
-[C#m]Con todos los de[D]seos de se[Bm]guir por tu ca[E]mino.
-[A]Iluminar es hoy el [E]reto en la oscuri[F#m]dad, [C#m]Servicio, [D]entrega en fideli[Bm]dad,
-[E]Hasta la [F#m]muer[C#m]teeeeee[D]eeee[E]eeee. [A]Recíbeme.
+[G] [C] [D7]
+Recíbe[G]me con toda la mi[D]seria que hay en [Em]mí,
+Con todos los des[Bm]eos de segu[C]ir [Am] por tu ca[D]mino.
+Ilumi[G]nar es hoy el reto [D]en la oscuri[Em]dad,
+Servicio, entrega [Bm]en fideli[C]dad, [Am]
+Hasta la [D]muerte.
+
+Recíbe[A]me con toda la mi[E]seria que hay en [F#m]mí,
+Con todos los des[C#m]eos de segu[D]ir [Bm] por tu ca[E]mino.
+Ilumi[A]nar es hoy el reto [E]en la oscuri[F#m]dad,
+Servicio, entrega [C#m]en fideli[D]dad, [Bm]
+Hasta la [E]muerte[F#m]eeee[C#m]eeeee[D]ee[E]e.
+Recíbe[A]me.
 `
   },
   {
     id: 71,
     titulo: "YO NO SOY NADA",
     autor: "Anónimo",
-    categoria: "Ofrendas",
+    categoria: "ofrendas",
     tonoOriginal: "D",
     letra: `
-[D]Yo no soy [Bm]nada y del polvo nací,
-[G]Pero [E]tú me [A]amas y moriste por mí.
-[D]Ante la [Bm]cruz solo puedo exclamar: [G] [A]¡Tuyo Soy Tuyo Soy!
-[D]Toma mis [D7]manos, te pido, [G]Toma mis [Gm]labios, te amo,
-[D]Toma mi vida, Oh! Cristo, [A]¡Tuyo Soy!, Tuyo [D]Soy.
+[D]Yo no soy nada y del [Bm]polvo nací,
+[G]Pero tú me [E]amas y mo[A]riste por mí.
+[D]Ante la cruz solo [Bm]puedo exclamar:
+¡Tuyo [G]Soy Tuyo [A]Soy!
 
-Cuando de rodillas te miro Jesús, veo tu grandeza y mi pequeñez,
-¿Qué puedo darte yo? Sólo mi ser, ¡Tuyo Soy! ¡Tuyo Soy!
+Toma mis [D]manos, te [D7]pido
+Toma mis [G]labios, te [Gm]amo
+Toma mi [D]vida, Oh! Cristo,
+¡Tuyo [A]Soy!, Tuyo [D]Soy.
+
+Cuando de rodillas te miro Jesús,
+Veo tu grandeza y mi pequeñez,
+¿Qué puedo darte yo? Sólo mi ser,
+¡Tuyo Soy! ¡Tuyo Soy!
 `
   },
 
