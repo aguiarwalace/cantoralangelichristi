@@ -3447,13 +3447,13 @@ Libranos, de todo mal.`
      {
     id: 116,
     titulo: "CORDERO 1",
-    autor: "Vicente Bianchi",
-    categoria: "Cordero",
+    autor: "Vicente Bianchi, Misa a la chilena",
+    categoria: "cordero",
     tonoOriginal: "Em",
     letra: `
-[Em]Corde-[D]ro de [Em]Dios. (x2)
-[G]Que quitas el [D]pecado del [Em]mundo,
-[C]Ten piedad [B7] de [Em]nosotros. (x2)
+Cor[Em]de-[D]ro de [Em]Dios. (x2)
+Que [G]quitas el pe[D]cado del [Em]mundo,
+Ten pie[C]dad [B7] de no[Em]sotros. (x2)
 
 Cordero de Dios. (x2)
 Que quitas el pecado del mundo,
@@ -3464,91 +3464,91 @@ Danos la paz, danos la paz.
     id: 117,
     titulo: "CORDERO 2",
     autor: "Anónimo",
-    categoria: "Cordero",
+    categoria: "cordero",
     tonoOriginal: "Dm",
     letra: `
-[Dm]Cordero de [Gm]Dios,
-[Dm]Que quitas el [A7]pecado del [Dm]mundo.[D7]
-[Gm]Ten piedad, (ten piedad de mí)
-[F]Ten piedad, (ten piedad de mí)
-[Gm]Ten piedad, [A7]ten piedad. [Dm]
+Cor[Dm]dero de [Gm]Dios,
+Que [Dm]quitas [A7]el pecado del [Dm]mundo. [D7]
+Ten pie[Gm]dad, (ten piedad de [C7]mí)
+Ten pie[F]dad, (ten piedad de [Dm]mí)
+Ten pie[Gm]dad, [A7]ten pie[Dm]dad.
 
-[Dm]Cordero de [Gm]Dios,
-[Dm]Que quitas el [A7]pecado del [Dm]mundo.[D7]
-[Gm]Y la paz, (dánosla, dánosla)
-[F]Y la paz, (dánosla, dánosla)
-[Gm]Y la paz, [A7] dánosla. [Dm]
+Cor[Dm]dero de [Gm]Dios,
+Que [Dm]quitas [A7]el pecado del [Dm]mundo. [D7]
+Y la [Gm]paz, (dánosla, dá[C7]nosla)
+Y la [F]paz, (dánosla, dá[Dm]nosla)
+Y la [Gm]paz, [A7] dános[Dm]la.
 `
   },
   {
     id: 118,
     titulo: "CORDERO 3",
     autor: "Anónimo",
-    categoria: "Cordero",
+    categoria: "cordero",
     tonoOriginal: "B",
     letra: `
 [B]Cordero de Dios,
-[G#m]Que quitas el [C#m]pecado del mundo,
+Que [G#m]quitas el pecado del [C#m]mundo,
 [F#7]Ten piedad, (ten piedad)
-[B]De nosotros. (x2)
+De no[B]sotros. (x2)
 
 Cordero de Dios,
 Que quitas el pecado del mundo,
 Danos, (Danos)
-La Paz.
+La paz.
 `
   },
   {
     id: 119,
     titulo: "CORDERO 4",
     autor: "Alejandro Mejía",
-    categoria: "Cordero",
+    categoria: "cordero",
     tonoOriginal: "Em",
     letra: `
-[Em]Cordero de Dios que [A]quitas,
-[C]El pecado [Bm]Del [Em]mundo.
-[Am]Ten piedad de [D7]nosotros, [G] [C]
-[Am]Ten Piedad de [B7]nosotros. (x2)
+Cor[Em]dero de Dios que [A]quitas,
+[C]El pe[Bm]cado del [Em]mundo.
+[Am]Ten pie[D7]dad de no[G]so[C]tros,
+[Am]Ten pie[B7]dad de no[Em]sotros. (x2)
 
 [Em]Cordero de Dios que [A]quitas,
-[C]El pecado [Bm]Del [Em]mundo.
-[Em] [E7]Danos [Am]La paz, [D7]danos la [G]paz,
-[Am]Danos, [D7]danos, [G]danos [C]la paz, [Am] [B7] [Em] [E7]
-[Am]Danos, [D7]danos, [G]danos [C]la paz.
+[C]El pe[Bm]cado del [Em]mundo.
+[Em]Da[E7]nos la [Am]paz, [D7]danos la [G]paz,
+[Am]Da[D7]nos, [G]da[C]nos, [Am]da[B7]nos la [Em]paz, [E7]
+[Am]Da[D7]nos, [G]da[C]nos, [Am]da[B7]nos la [Em]paz.
 `
   },
   {
     id: 120,
     titulo: "CORDERO 5",
     autor: "Anónimo",
-    categoria: "Cordero",
+    categoria: "cordero",
     tonoOriginal: "D",
     letra: `
 [D]Cordero de [Bm]Dios,
-[G]Que quitas el [A]pecado del [D]mundo.
-[Bm]Ten piedad de [G]nosotros,
-[A]Ten piedad. [D]
+Que [G]quitas el pe[A]cado del [D]mundo.
+Ten pie[Bm]dad de no[G]sotros,
+[A]Ten pie[D]dad.
 
 [D]Cordero de [Bm]Dios,
-[G]Que quitas el [A]pecado del [D]mundo.
-[Bm]Danos la [G]paz, [A]dánosla [D]
+Que [G]quitas el pe[A]cado del [D]mundo.
+[Bm]Danos la [G]paz, [A]dános[D]la
 `
   },
   {
     id: 121,
     titulo: "CORDERO 6",
     autor: "Anónimo",
-    categoria: "Cordero",
+    categoria: "cordero",
     tonoOriginal: "D",
     letra: `
-[D]Cordero de [A]Dios,
-[Bm]Que quitas el [F#m]pecado del mundo,
-[G]Ten piedad de [D]nosotros,
-[E]Ten piedad de [A]nosotros. (x2)
+Cor[D]dero de [A]Dios,
+Que [Bm]quitas el pecado del [F#m]mundo,
+[G] Ten piedad de no[D]sotros,
+[E]Ten piedad de no[A]sotros. (x2)
 
-[D]Cordero de [A]Dios,
-[Bm]Que quitas el [F#m]pecado del mundo,
-[G] [D] [E]Danos la paz, [A]danos la [D]paz.
+Cor[D]dero de [A]Dios,
+Que [Bm]quitas el pecado del [F#m]mundo,
+[G] Danos la [D]paz, [E]danos la [A]paz. [D]
 [C] [G] [A]
 `
   },
@@ -3556,14 +3556,14 @@ La Paz.
     id: 122,
     titulo: "CORDERO 7",
     autor: "Anónimo",
-    categoria: "Cordero, boda",
+    categoria: "cordero, boda",
     tonoOriginal: "G",
     letra: `
-[G]Cordero de Dios, ([Bm]Cordero de Dios)
-[Em]Tú que quitas el [C]pecado, [D7] ([C]ten piedad)
-[D7]Ten piedad de [G]nosotros, [Em] ([C]Ten piedad)
-[D]De nosotros peca[G]dores, [Em] [A]
-[D]Ten piedad. (x2)
+Cor[G]dero de Dios, (Cordero de [Bm]Dios)
+Tú que quitas el pe[Em]cado, ([C]ten pie[D7]d[C]ad)
+Ten pie[D7]dad de no[G]sotr[Em]os, (Ten pie[C]dad)
+De no[D]sotros peca[G]dor[Em]es, [A]
+Ten pie[D]dad. (x2)
 
 [G] [Em] [C] [D7]
 Cordero de Dios, Tú que quitas el pecado,
@@ -3575,140 +3575,136 @@ Y danos la paz y danos la paz.
     id: 123,
     titulo: "CORDERO 8",
     autor: "Anónimo",
-    categoria: "Cordero",
+    categoria: "cordero",
     tonoOriginal: "E",
     letra: `
-[E]Oh cordero, [C#m]cordero,
-[A]Cordero de Dios que [B]quitas,
-[E]El pecado del [C#m]mundo,
-[A]Ten piedad de [B]nosotros. (x2)
-
-[E]Y danos la paz.
+Oh cor[E]dero, cor[C#m]dero,
+Cor[A]dero de Dios que [B]quitas,
+El pe[E]cado del [C#m]mundo,
+[A] Ten piedad de no[B]sotros. (x2)
+Y danos la [E]paz.
 `
   },
   {
     id: 124,
     titulo: "CORDERO 9",
-    autor: "P. Cristóbal Fones",
-    categoria: "Cordero",
+    autor: "P. Cristóbal Fones, La mesa de todos",
+    categoria: "cordero",
     tonoOriginal: "Am",
     letra: `
 [Am]Cordero de [Em]Dios,
-[D]Tú, que quitas el [C]pecado del [G]mundo,
-[Am]Ten piedad de [B7]nosotros.
+[D]Tú, que quitas el pe[C]cado del [G]mundo,
+[Am]Ten piedad de no[B7]sotros
 
 [G]Cordero de [D]Dios,
-[Am]Tú, que quitas el [Em]pecado del [D]mundo,
-[G]Ten piedad de [D7]nosotros.
+[Am]Tú, que quitas el pe[Em]cado del [D]mundo,
+[G]Ten piedad de no[D7]sotros
 
 [G]Cordero de [Bm]Dios,
-[Am7]Tú, que quitas el [Em]pecado del [D]mundo,
-[G] [D]Danos la [C]paz, [G]danos la paz.
+[Am7]Tú, que quitas el pe[Em]cado del [D]mundo,
+[G]Danos la [D]paz, [C]danos la [G]paz
 `
   },
   {
     id: 125,
     titulo: "CORDERO 10",
     autor: "Anónimo",
-    categoria: "Cordero",
+    categoria: "cordero",
     tonoOriginal: "Em",
     letra: `
-[Em]Cordero de Dios,
-[Am]Que quitas el pecado del [Em]mundo.
-[B7]Ten piedad de [Em]nosotros,
-[B7]Ten piedad de [Em]nosotros. (x2)
+Cor[Em]dero de Dios,
+Que [Am]quitas el pecado del [Em]mundo.
+Ten pie[B7]dad de no[Em]sotros,
+Ten pie[B7]dad de no[Em]sotros. (x2)
 
-[Em]Cordero de Dios,
-[Am]Que quitas el pecado del [Em]mundo.
-[B7]Danos la [Em]paz. [B7]Danos la [Em]paz. [B7]Danos la [Em]paz.
+Cor[Em]dero de Dios,
+Que [Am]quitas el pecado del [Em]mundo.
+Da[B7]nos la [Em]paz. Da[B7]nos la [Em]paz. Da[B7]nos la [Em]paz.
 `
   },
   {
     id: 126,
     titulo: "CORDERO 11",
-    autor: "Anónimo",
-    categoria: "Cordero",
+    autor: "Mario Ramos Palomino, Messe nr.2 G Dur",
+    categoria: "cordero",
     tonoOriginal: "G",
     letra: `
-[G]Cordero de Dios, tú que [D]qui-[Em]tas,
-[C]El pecado del [Am]mundo, ten piedad de [D]nosotros. (x2)
+Cor[G]dero de Dios, tú que [D]qui-[Em]tas,
+El pe[C]cado del [Am]mundo, ten pie[D]dad de nosotros. (x2)
 
-[Em] [Em7]Cordero de [Bm]Dios, tú que [Cmaj7]qui-tas,
-[Am]El pecado del [D]mundo, danos la [G]paz.
+Cor[Em]dero de [Em7]Dios, tú que [Bm]qui-[Cmaj7]tas,
+El pe[Am]cado del [D]mundo, danos la [G]paz.
 `
   },
   {
     id: 127,
     titulo: "PAZ EN LA TIERRA",
-    autor: "Anónimo",
-    categoria: "Cordero",
+    autor: "Haendel",
+    categoria: "cordero",
     tonoOriginal: "C5",
     letra: `
 [C5]Paz en la tierra,
-[F5] [G5] [C5]
-Paz y amor,
-[F5] [G5] [C5] Que ya ha nacido el Rey,
+[F5]Paz [G5]y [C5]amor,
+Que [F5]ya ha na[G5]cido el [C5]Rey,
 Cantemos con el coro en los cielos,
 Adoremos al nuevo Rey,
-[G5]Adoremos al nuevo Rey,
-[C5] [F5]Adoremos al nuevo Rey,
-[G5] [C5]Al Santo Rey.
+Ado[G5]remos al nuevo Rey,
+Ado[C5]remos al [F5]nuevo Rey,
+Al [G5]Santo [C5]Rey.
 `
   },
   {
     id: 128,
     titulo: "CORDERO 13",
     autor: "Anónimo",
-    categoria: "Cordero",
+    categoria: "cordero",
     tonoOriginal: "G",
     letra: `
-[G]Corde-[Em]ro, [C]cordero de [D]Dios, [G] [Em] [C]
-[D]Que quitas el [G]peca[Em]aaaado del [C]mundo,
-[D]Te piedad de [G]nos[Em]otros. [C] [D]
+Cor[G]de-[Em]ro, [C] [D]cordero de [G]Dios, [Em] [C]
+Que [D]quitas el pe[G]caa[Em]aaado del [C]mundo,
+Ten pie[D]dad de no[G]so[Em]tros. [C] [D]
 
-[G]Corde-[Em]ro, [C]cordero de [D]Dios, [G] [Em] [C]
-[D]Que quitas el [G]peca[Em]aaaado del [C]mundo,
-[D] [D7]Danos la [G]paz, [Em] [C]danos la paz,
-[D] [G] [Em] [C] [D] [G]Danos la paz.
+Cor[G]de-[Em]ro, [C] [D]cordero de [G]Dios, [Em] [C]
+Que [D]quitas el pe[G]caa[Em]aaado del [C]mundo,
+Danos la [D]paz, [D7] danos la [G]paz, [Em] [C]
+Da[D]nos la [G]paz, [Em] [C] Da[D]nos la [G]paz
 `
   },
   {
     id: 129,
     titulo: "CORDERO 14",
-    autor: "Anónimo",
-    categoria: "Cordero",
+    autor: "Betsaida",
+    categoria: "cordero",
     tonoOriginal: "D",
     letra: `
-[D] [F#m] [Bm]Cooordero de Dios
-[G] [Em] [A],
-Tú que quitas el pecado del mundo.
-[Em] [A] [Am] [Bm]Ten piedad, ten piedad, de nosotros. (x2)
+[D]Cooor[F#m]dero de [Bm]Dios
+Tú que [G]quitas el pe[Em]cado del [A]mundo.
+Ten pie[Em]dad, ten pie[A]dad, [Am] de no[Bm]sotros. (x2)
 
-[D] [F#m] [Bm]Cooordero de Dios
-[G] [Em] [A],
-Tú que quitas el pecado del mundo.
-[G] [A] [C] [D] [E]Danos la paz. Tu paz señor, danos la paz.
+[D]Cooor[F#m]dero de [Bm]Dios
+Tú que [G]quitas el pe[Em]cado del [A]mundo.
+[G] Danos la [A]paz. Tu paz Se[C]ñor, [D]danos la [E]paz.
 `
   },
   {
     id: 130,
-    titulo: "DA PAZ AL MUNDO",
-    autor: "Anónimo",
-    categoria: "Cordero",
+    titulo: "DA LA PAZ AL MUNDO",
+    autor: "Misa Joven Salesianos",
+    categoria: "cordero",
     tonoOriginal: "E",
     letra: `
-[E]Da la paz al mundo
-[F#m]Que Tú puedes dar,
-[G#m]Paz que rompe muros,
-[D] [B]Paz de libertad,
-[E]Paz que es de justicia,
-[F#m]Paz que es nuestra luz.
-[G#m]Da la paz al mundo,
-[D] [B] [E]Da la paz, Jesús.
+Da la [E]paz al mundo
+Que Tú [F#m]puedes dar,
+Paz que [G#m]rompe muros,
+Paz de [D]liber[B]tad,
+Paz que es [E]de justicia,
+Paz que es [F#m]nuestra luz.
+Da la [G#m]paz al mundo,
+Da la [D]paz, [B]Je[E]sús.
 
 Danos la paz, Señor,
 Danos la paz del corazón.
-Danos la paz, señor,
+Danos la paz, Señor,
 La paz que brota de tu amor.
 `
   },
@@ -3716,11 +3712,11 @@ La paz que brota de tu amor.
     id: 131,
     titulo: "CORDERO Amigos",
     autor: "Amigos",
-    categoria: "Cordero",
+    categoria: "cordero",
     tonoOriginal: "Am",
     letra: `
 [Am]Cordero de Dios que [G]quitas
-[F]El pecado, del [Em]mundo. (x2)
+El [F]pecado, del [Em]mundo. (x2)
 
 Cordero de Dios que quitas
 El pecado del mundo. (x2)
@@ -3739,6 +3735,25 @@ El pecado del mundo. (x2)
 
 Ten piedad de nosotros
 Y danos de tu paz. (x2)
+`
+  },
+  {
+    id: 454,
+    titulo: "AGNUS DEI",
+    autor: "Comunidade Católica Shalom",
+    categoria: "cordero",
+    tonoOriginal: "Gm",
+    letra: `
+Intro: [Gm] [Dm] [F] [C] [Eb] [Gm] [D]
+
+[Gm]A [Gm/F]a [Eb]agnus D[D]ei, qu[Gm]i toll[F]is pecc[Edim]ata mu[D]ndi
+M[G]iserere n[F]obis, m[Em]iserere n[D/F#]obis
+
+[Gm]A [Gm/F]a [Eb]agnus D[D]ei, qu[Gm]i toll[F]is pecc[Edim]ata mu[D]ndi
+M[G]iserere n[F]obis, m[Em]iserere n[D/F#]obis
+
+[Gm]A [Gm/F]a [Eb]agnus D[D]ei, qu[Gm]i toll[F]is pecc[Edim]ata mu[D]ndi [E]
+D[A]ona nobis p[Em]acem, d[F#m]ona nobis p[B/D#]acem. P[C#/F]ace [F#]em
 `
   },
   
@@ -13050,4 +13065,4 @@ Todo es [C/E]tuyo Señor[A]
 },
 //realocar a partir de aquí
 ]; 
-// último id:453
+// último id:454
