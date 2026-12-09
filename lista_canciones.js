@@ -3035,68 +3035,91 @@ El vino que es la fuerza en nuestro diario caminar.
   {
     id: 88,
     titulo: "SANTO 1",
-    autor: "Tradicional (Seminario)",
-    categoria: "Santo",
+    autor: "Seminario / Alfonso Luna, Jesús eres genial",
+    categoria: "santo",
     tonoOriginal: "Bm",
     letra: `
-[Bm]Santo, [Em]Santo, [A7]Santo [D]es el Se[Bm]ñor, [Em]Dios del uni[F#7]verso. [Bm]
-[Bm]Llenos es[Em]tán el [A7]cielo y la [D]tierra, [Bm]De tu [Em]Gloria, Ho[F#7]sanna. [Bm]
-[Bm]Ho-sa-[B7]nna, [Em]Hosanna, [A7]Hosanna, [D] [Bm] [Em]En el [F#7]cielo. [Bm] (x2)
+[Bm]San[Em]to, [A7]San[D]to, [Bm]Santo es el Se[Em]ñor,
+Dios del [F#7]uni[Bm]verso.
+[Bm]Llenos es[Em]tán el [A7]cielo y la [D]tierra,
+[Bm]De tu [Em]Gloria, [F#7]Ho[Bm]sanna.
 
-Bendito el que viene, en el nombre del Señor, Hosanna en el cielo, Hosanna.
+[Bm]Ho[B7]sa[Em]nna, [A7]Ho[D]sanna, [Bm]Ho[Em]sanna,
+[F#7]En el [Bm]cielo. (x2)
+
+Bendito el que viene,
+En el nombre del Señor,
+Hosanna en el cielo, Hosanna.
 `
   },
   {
     id: 89,
     titulo: "SANTO 2",
     autor: "Anónimo",
-    categoria: "Santo",
+    categoria: "santo",
     tonoOriginal: "D",
     letra: `
 [D]Santo, [Bm]Santo, [G]Santo [E]es el Se[A]ñor,
-[D]Dios, pode[Bm]roso, del uni[G]verso. [E] [A]
-[D]Los cielos [Bm]y la tierra, es[G]tán llenos, [E]De tu [A]gloria.
-[D]Hosanna, [Bm]Hosanna, [G]Hosanna [A]en el [D]cielo. (x2)
-[G]Bendito el que [A]viene [D]en el [Bm]nombre del Se[G]ñor. [A]
+[D]Dios, pode[Bm]roso, [G]del [E]uni[A]verso,
+El [D]cielo y la [Bm]tierra, están [G]llenos,
+[E]De su [A]gloria.
+
+Ho[D]sanna, Ho[Bm]sanna,
+Ho[G]sanna en el [A]cie[D]lo. (x2)
+
+Ben[G]dito el que [A]viene [D]en el [Bm]nombre [G]del Se[A]ñor.
 `
   },
   {
     id: 90,
     titulo: "SANTO 3 (ana)",
     autor: "Anónimo",
-    categoria: "Santo",
+    categoria: "santo",
     tonoOriginal: "A",
     letra: `
-[A]Santo, [C#m]Santo, [D]Santo es el Se[Dm]ñor, [A]Dios del uni[C#m]verso.
-[A]Llenos, es[C#m]tán el [D]cielo, [Dm]La tierra de tu [A]gloria.
-[D]Hosanna en el [G]cieelo, [C] [Am] [Dm]Hosanna en el [G7]cieelo, [C] [Am]
-[B7]Bendito el que viene, en el [Bm7]nombre del Se[E]ñor.
-[G]Hosanna [D]en el [A]cielo. (x3)
+[A] Santo, [C#m] Santo, [D] Santo es el Se[Dm]ñor,
+Dios del [A]universo.
+[A] Llenos, [C#m] están el [D] cielo,
+La [Dm]tierra de tu [A]gloria.
+[D] Ho[G]sanna en el [C]cie[Am]lo,
+[Dm] Ho[G7]sanna en el [C]cie[Am]lo,
+[B7] Bendito el que viene, en el [Bm7]nombre del Se[E]ñor.
+[G] Ho[D]sanna en el [A]cielo. (x3)
 `
   },
   {
     id: 91,
     titulo: "SANTO 4",
     autor: "Anónimo",
-    categoria: "Santo",
+    categoria: "santo",
     tonoOriginal: "E",
     letra: `
-[E]Santo, [A]Santo, en el cielo, [E]Santo [B7]es el Se[E]ñor. (x2)
-[G#]Gloria a Dios del uni[C#m]verso, [G#]Gloria Dios aquí en la [C#m]tierra,
-[F#]Y bendito es el que [C#m]viene, [F#] [B]
+[E]Santo, Santo, [A]en el cielo,
+[E]Santo es [B7]el Se[E]ñor. (x2)
+
+[G#]Gloria a Dios del [C#m]universo,
+[G#]Gloria Dios [C#m]aquí en la tierra,
+[F#]Y bendito es el que [C#m]viene,
+En el [F#]nombre del Se[B]ñor.
+
+Santo, Santo…
 `
   },
   {
     id: 92,
     titulo: "SANTO 5",
     autor: "Anónimo",
-    categoria: "Santo",
+    categoria: "santo",
     tonoOriginal: "E",
     letra: `
-[E]Santo, [G#m]Santo, [A]Santo [F#]es el Se[B]ñor,
-[E]Del uni[G#m]verso, del [A]cielo y de la [B]tierra.
-[E]Hosanna en el [G#m]cielo [A]y las al[B]turas.
-Bendito el que viene en el nombre del Señor, del universo, del cielo y de la tierra.
+[E]Santo, [G#m]Santo, [A]Santo es [F#]el Se[B]ñor,
+Del uni[E]verso, del [G#m]cielo [A]y de la [B]tierra.
+
+Ho[E]sanna en el [G#m]cielo [A]y las al[B]turas.
+
+Bendito el que viene en el nombre del Señor,
+Del universo, del cielo y de la tierra.
+
 Hosanna en el cielo y las alturas.
 `
   },
@@ -3104,105 +3127,190 @@ Hosanna en el cielo y las alturas.
     id: 93,
     titulo: "SANTO 6 - Ópera",
     autor: "Anónimo",
-    categoria: "Santo",
+    categoria: "santo",
     tonoOriginal: "Em",
     letra: `
-[Em]Sa-[D]a-[C]a-[B7]a-nto, [Em] Sa-[D]a-[C]a-[B7]a-nto, [Em]
-[Em]Los cielos y la [D]tierra, [C]Están llenos de tu [B7]gloria.
-[Em]Hosanna, [D]Hosanna, [C]Hosanna, [B7]Hosanna en el [Em]cielo.
-Bendito es el que viene, en el nombre del Señor. Hosanna…
+[Em]Sa-[D]a-[C]a-[B7]a-a-n[Em]to,
+[Em]Sa-[D]a-[C]a-[B7]a-a-n[Em]to,
+
+Los [Em]cielos y la [D]tierra,
+Están [C]llenos de tu [B7]gloria.
+
+Hos[Em]anna, Hos[D]anna,
+Hos[C]anna, Hos[B7]anna en el [Em]cielo.
+
+Bendito es el que viene,
+En el nombre del Señor.
+
+Hosanna…
 `
   },
   {
     id: 94,
     titulo: "SANTO 7",
     autor: "Anónimo",
-    categoria: "Santo",
+    categoria: "santo",
     tonoOriginal: "E",
     letra: `
-[E]San[C#m]to, [F#m]San[B]to [E]es el Se[C#m]ñor. [F#m]
+[E]San[C#m]to, [F#m]Santo es el Se[B]ñor,
+[E]San[C#m]to, [F#m]Santo es el Se[B]ñor.
+
+Hos[C#m]anna en el [F#m]cielo,
+Hos[C#m]anna en el [F#m]cielo,
+Ben[C#m]dito el que [F#m]viene
+En el [A]nombre del Se[B]ñor.
 `
   },
   {
     id: 95,
     titulo: "SANTO 8",
-    autor: "P. Cristóbal Fones, La mesa de todos",
-    categoria: "Santo",
+    autor: "Anónimo",
+    categoria: "santo",
     tonoOriginal: "G",
-   letra: 
-`[G]Santo, [C]Santo, [D]Santo es el Se[G]ñor. (x2)
+    letra: `
+[G]Santo, [C]Santo, [D]Santo es el Se[G]ñor. (x2)
 
-[C]Hosanna [D]en el cielo, [C]Hosanna [D]en el cielo,
-[C]Bendito es [D]el que viene, [C]en nombre [D]del Señor.
-
-[G]Santo, [C]Santo, [D]Santo es el Se[G]ñor. (x2)`
-},
+[C] Hosanna en el [D]cielo, [C] Hosanna en el [D]cielo,
+[C] Bendito es el que [D]viene, [C] en nombre del Se[D]ñor.
+[G]Santo, [C]Santo, [D]Santo es el Se[G]ñor. (x2)
+`
+  },
   {
     id: 96,
     titulo: "SANTO 9",
     autor: "P. Cristóbal Fones, La mesa de todos",
-    categoria: "Santo",
+    categoria: "santo",
     tonoOriginal: "B",
-    letra: 
-`[B]Santo, [D#m]Santo, [E]Santo es el Se[F#]ñor,
-[E]Dios del uni[F#]verso, [G#m]Santo es el [E]Se[F#]ñor. [B]
+    letra: `
+[B]Santo, [D#m]Santo, [E]Santo es el Se[F#]ñor,
+[E]Dios del [F#]uni[G#m]verso, [E]Santo es [F#]el Se[B]ñor.
 
-[G#m]El cielo y la [D#m]tierra, están [E]llenos de tu [F#]gloria,
-[E]Hosanna [F#]en el cielo.
+El [G#m]cielo y la [D#m]tierra, están [E]llenos de tu [F#]gloria,
+Hos[E]anna en el [F#]cielo.
 
-[G#m]Bendito es el que [D#m]viene, en el [E]nombre del Se[F#]ñor,
-[E]Hosanna [F#]en el cielo. [B]`
-},
+Bendito es el que viene, en el nombre del Señor,
+Hosanna en el cielo.
+`
+  },
   {
     id: 97,
     titulo: "SANTO 10",
     autor: "Gen Rosso",
-    categoria: "Santo",
-    tonoOriginal: "",
-    letra: ""
+    categoria: "santo",
+    tonoOriginal: "A",
+    letra: `
+[A] [D] [A]
+[A]Santo, [D]Santo, [E]Santo,
+El Se[D]ñor, Dios del uni[E]verso.
+El [D]cie[C#m]lo y la [Bm]tie[F#m]rra
+Están [D]llenos [Bm7]de su [E]gloria.
+
+Ho[A]sa[E]nna, ho[A]sa[E]nna,
+Ho[D]sanna en lo [E7]alto del [A4]cie[A]lo [E]
+Ho[A]sa[E]nna, ho[A]sa[E]nna,
+Ho[D]sanna en lo [E7]alto del [A4]cie[A]lo. [D] [A]
+
+Ben[A]di[E]to el que [D]viene
+En el [E]nombre del Se[A]ñor. [E]
+`
   },
   {
     id: 98,
     titulo: "SANTO 11",
     autor: "Anónimo",
-    categoria: "Santo",
-    tonoOriginal: "",
-    letra: ""
+    categoria: "santo",
+    tonoOriginal: "G",
+    letra: `
+[G] Santo, Santo, [C]Santo, [D]Santo es el Se[G]ñor. (x3)
+[C]Llenos están el [G]cielo y la [D]tierra de tu [G]gloria. (x2)
+Ho[C]sanna en el [G]cielo, ben[D]dito es el que [G]viene,
+Ho[C]sanna en el [G]cielo, en [D]nombre del Se[G]ñor.
+`
   },
   {
     id: 99,
     titulo: "SANTO 12",
     autor: "Anónimo",
-    categoria: "Santo",
-    tonoOriginal: "",
-    letra: ""
+    categoria: "santo",
+    tonoOriginal: "D",
+    letra: `
+[D]Santo, es el Se[Bm]ñor,
+[D]Santo, es nuestro [Bm]Dios.
+[G]Llenos están el [A]cielo y la [D]tierra de tu [Bm]gloria.
+Ho[G]sanna, Ho[A]sanna, al Hijo de [D]Dios.
+
+Santo, es el Señor,
+Santo, es nuestro Dios.
+Bendito es el que viene,
+En el nombre del Señor,
+Hosanna, Hosanna, al Hijo de Dios.
+`
   },
   {
     id: 100,
     titulo: "SANTO 13",
     autor: "Anónimo",
-    categoria: "Santo",
+    categoria: "santo",
     tonoOriginal: "C",
     letra: `
-[C]San[G]to, [Am]es el [Em]Señor, [F]Dios poderoso [C]del universo.
-Su[Dm] Gloria inmensa [F]llena los cielos y la [G]tierra.
+[C]San[G]to, [Am] es el [Em]Señor, [F]Dios poderoso [G] del universo.
+[Dm] Su Gloria inmensa llena [F] los cielos y la [G]tierra.
 
-[C]Hosan[G]na, [Am]Hosan[Em]na, [F]Hosanna,
+Ho[C]san[G]na, Ho[Am]san[Em]na, [F] Hosanna,
 En el [C]cie[G]lo. (x2)
 
-B[Dm]endito es el que viene, [C]en nombre del Señor,
-[F]Hosanna en las altu[G]ras.
+[Dm] Bendito es el que viene, [F] en nombre del Señor,
+[G] Hosanna en las al[G7]turas.
 
-[C]Hosan[G]na, [Am]Hosan[Em]na, [F]Hosanna,
-En el [C]ci[G]e[C]lo. (x2)`
+Ho[C]san[G]na, Ho[Am]san[Em]na, [F] Hosanna,
+En el [C]cie[G]lo ([C]). (x2)
+`
   },
-    {
+  {
     id: 392,
     titulo: "SANTO 14",
-    autor: "A Mejía",
-    categoria: "Santo",
-    tonoOriginal: "",
-    letra: ""
+    autor: "A. Mejía",
+    categoria: "santo",
+    tonoOriginal: "D",
+    letra: `
+[D]Santo, [A]santo, [Bm]santo,
+Es el Se[G]ñor Dios del [E]uni[A]verso,
+
+[D]Llenos es[A]tán el [Bm]cielo,
+Y la [G]tierra [A]de tu [D]gloria.
+
+Ho[D]sanna [Bm] ho[Em]sanna, [A7]
+Ho[D]sanna [Bm]en el [E]cie[A]lo.
+Ho[D]sanna [Bm] ho[Em]sanna, [A7]
+Ho[D]sanna [Bm]en el [A]cie[D]lo.
+
+Ben[F#]dito es el que [Bm]viene,
+En el [G]nombre [E]del Se[A]ñor.
+`
+  },
+  {
+    id: 453,
+    titulo: "SANTO 16",
+    autor: "Gen Rosso",
+    categoria: "santo",
+    tonoOriginal: "A",
+    letra: `
+[A]San[E]to, [C#m]san[B]to, [F#m7]santo es el Se[E/G#]ñor,
+[A]Dios del uni[B]verso.
+[A]San[E]to, [C#m]san[B]to, el [F#m7]cielo y la [E/G#]tierra,
+Están [A]llenos de san[F#m/B]ta glo[E]ria.
+
+Ho[A]sanna en lo [A/B]alto del [A]cielo, [A/B]
+Ho[F#m7]sanna en lo alto [A/B]del cie[A]lo.
+
+Santo, santo…
+
+[B] Bendito el que [A]viene en el [E]nombre del Se[B]ñor.
+
+Hosanna en lo alto del cielo…
+
+[A]San[E]to, [C#m]san[B]to, [A]saaa[A/B]aa[E]nto.
+`
   },
   {
     id: 108,
@@ -12942,4 +13050,4 @@ Todo es [C/E]tuyo Señor[A]
 },
 //realocar a partir de aquí
 ]; 
-// último id:452
+// último id:453
