@@ -10512,6 +10512,46 @@ Correré y ya no puedo contener
 La alegría que vive en mí {x3}
 `
   },
+  {
+    id: 457,
+    titulo: "SENDA DE JUAN DIEGO",
+    autor: "Anónimo",
+    categoria: "marianos",
+    tonoOriginal: "D",
+    letra: `
+{bold}
+[D]MARÍA DE GUADALUPE, [F#m7]POR LA
+SENDA DE JUAN [Bm]DIEGO, [G]SEÑORA DE
+NUESTRA AMÉRICA, VIENE [A]HOY
+CANTANDO TU [D]PUEBLO, VIENE [Bm]HOY
+REZANDO TU [E]PUEBLO, VIENE HOY
+CANTANDO TU [A]PUEBLO. [Gm]MARÍA DE
+GUA[Dm]DALUPE, POR LA [A]SENDA DE
+JUAN [Dm]DIEGO
+{/bold}
+
+Sobre la manta del [Gm]indio tu [C]imagen
+hecha del [F]cielo, [Dm]en el fondo de tus [E]ojos
+la [A7]figura de [Dm]Juan Diego; Madre doble
+fue el [Gm]retrato, dulce es [C]tu rostro [F]moreno,
+en que [Dm]Dios quiso [E]entregarnos vivo su
+santo [A]evangelio.
+
+Por el agua del [Gm]bautismo somos [C]hijos
+herederos, [F]si somos [Dm]pueblo de her[E]manos
+Todos [A7]juntos somos [Dm]templo, mientras
+duren los [Gm]caminos clamarás en [C]nuestro [F]templo
+esos [Dm]títulos de [E]gloria que Jesús
+pagó [A]alto precio.
+
+Míranos Madre y [Gm]escucha, América [C]tiene
+un sueño, [F]nació de [Dm]tu pro[E]mesa
+Para los [A7]pobres y en[Dm]fermos, sueña con
+una gran [Gm]fiesta en la mesa [C]ancha del [F]reino,
+míranos [Dm]Madre y es[E]cucha el
+clamor que [A]tanto anhelo.
+`
+  },
     // --- SECCIÓN: CANTOS DE Adviento, Navidad y Villancicos ---
 {
   id: 393,
@@ -13168,4 +13208,4 @@ Todo es [C/E]tuyo Señor[A]
 },
 //realocar a partir de aquí
 ]; 
-// último id:456
+// último id:457
