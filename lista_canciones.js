@@ -10068,9 +10068,10 @@ lo hizo todo con [G]fe y con amor.
   {
     id: 301,
     titulo: "MARÍA",
-    autor: "Anónimo",
+    autor: "Verónica Sanfilippo",
     categoria: "marianos",
     tonoOriginal: "C",
+    linkYoutube: "https://www.youtube.com/watch?v=FbzrfArbs9A",
     letra: `
 Intro: [C] [G] [C] [Dm] [F]
 
@@ -10083,15 +10084,22 @@ lo llena de su Gracia
 [Am]no me solta[Dm]ré jamás
 [F]con ella al cielo [G]quiero llegar..
 
+{bold}
 [C]de su mano [G]voy hasta la [Dm]puesta de sol Ma[F]ria...
 [C]ella es fiel es[G]trella que guía [Dm]hacia Dios Ma[F]ria...
 [C]su pro[G]mesa regala en [Dm]nombre del Amor Ma[F]ría...
-[Am]que ja[G]más perece[F]rá un hijo de Ma[C]ría...
+[Am]que ja[G]más perece[F]rá un hijo de Ma[C]ría... [G]mmm [C]tatata [Dm]… [F]ah
+{/bold}
+
+[C]María . . . . . [G] [Dm] [F]
 
 [C]ella es la [G]luz que [Dm]guía mi ca[F]mino
 [C]segura es[G]toy que [Dm]siempre está con[F]migo
 [C]siento su a[G]mor pues [Dm]Ella es madre de la Crea[F]ción
 [C]transforma mi [G]corazón cuida de sus [Dm]hijos los [G]vuelve hacia [C]Dios..
+
+{coro}
+[Am]que ja[G]más perece[F]rá un hijo de Ma[C]ría...
 `
   },
   {
