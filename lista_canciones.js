@@ -7924,7 +7924,7 @@ Porque [Bm] sé que [A] tus [D] brazos me le[Bm]vantan [A] si me [E] caigo
   {
     id: 389,
     titulo: "Sopla",
-    autor: "Veronica Sanfilippo",
+    autor: "Verónica Sanfilippo",
     categoria: "adoracion, espiritusanto",
     tonoOriginal: "F",
     letra: `
@@ -10088,10 +10088,8 @@ lo llena de su Gracia
 [C]de su mano [G]voy hasta la [Dm]puesta de sol Ma[F]ria...
 [C]ella es fiel es[G]trella que guía [Dm]hacia Dios Ma[F]ria...
 [C]su pro[G]mesa regala en [Dm]nombre del Amor Ma[F]ría...
-[Am]que ja[G]más perece[F]rá un hijo de Ma[C]ría... [G]mmm [C]tatata [Dm]… [F]ah
-{/bold}
-
-[C]María . . . . . [G] [Dm] [F]
+[Am]que ja[G]más perece[F]rá un hijo de Ma[C]ría... [G]mmm [Dm]tatata… [F]ah
+[C]María . . . . . [G] [Dm] [F]{/bold}
 
 [C]ella es la [G]luz que [Dm]guía mi ca[F]mino
 [C]segura es[G]toy que [Dm]siempre está con[F]migo
