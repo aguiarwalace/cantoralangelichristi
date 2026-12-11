@@ -1490,7 +1490,7 @@ E [C#m] paz na terra aos [B9] homens por Ele a [A9] mados [E]
 // --- SECCIÓN: Salmos ---
   {
     id: 437,
-    titulo: "SALMO 122",
+    titulo: "SALMO 122 (Modo 1)",
     autor: "Anónimo",
     categoria: "salmo",
     tonoOriginal: "D",
@@ -1520,7 +1520,7 @@ saturados estamos de desprecios, de insolencias y burlas
   },
   {
     id: 438,
-    titulo: "SALMO 22",
+    titulo: "SALMO 22 (Modo 2)",
     autor: "Mons. Marco Frisina",
     categoria: "salmo",
     tonoOriginal: "F",
@@ -1557,7 +1557,7 @@ y viviré en la casa del Señor por años sin término
   },
   {
     id: 439,
-    titulo: "SALMO 84",
+    titulo: "SALMO 84 (Modo 3)",
     autor: "Anónimo",
     categoria: "salmo",
     tonoOriginal: "Am",
@@ -1587,7 +1587,7 @@ La justicia le abrirá camino al Señor e irá siguiendo sus pisadas
   },
   {
     id: 440,
-    titulo: "SALMO 144",
+    titulo: "SALMO 144 (Modo 4)",
     autor: "Anónimo",
     categoria: "salmo",
     tonoOriginal: "E",
@@ -1623,7 +1623,7 @@ Muy cerca está el Señor, de quien lo invoca
   },
   {
     id: 441,
-    titulo: "SALMO 77",
+    titulo: "SALMO 77 (Modo 5)",
     autor: "Anónimo",
     categoria: "salmo",
     tonoOriginal: "G",
@@ -1653,7 +1653,7 @@ y luego los condujo hasta la tierra y el monte que su diestra conquistara
   },
   {
     id: 442,
-    titulo: "SALMO 14",
+    titulo: "SALMO 14 (Modo 6)",
     autor: "Anónimo",
     categoria: "salmo",
     tonoOriginal: "G",
@@ -1683,7 +1683,7 @@ Quien presta sin usura y quien no acepta soborno en perjuicio de inocentes,
   },
   {
     id: 443,
-    titulo: "SALMO 33",
+    titulo: "SALMO 33 (Modo 7)",
     autor: "Anónimo",
     categoria: "salmo",
     tonoOriginal: "G",
@@ -1727,7 +1727,7 @@ Dichoso el hombre que se refugia en él
   },
   {
     id: 444,
-    titulo: "SALMO 138",
+    titulo: "SALMO 138 (Modo 8)",
     autor: "Anónimo",
     categoria: "salmo",
     tonoOriginal: "D",
@@ -1764,7 +1764,7 @@ y entretejiendo en lo profundo de la tierra
   },
   {
     id: 445,
-    titulo: "SALMO 103",
+    titulo: "SALMO 103 (Modo 9)",
     autor: "Anónimo",
     categoria: "salmo",
     tonoOriginal: "A",
@@ -1800,7 +1800,7 @@ Pero envías tu espíritu, que da vida, y renuevas el aspecto de la tierra.
   },
   {
     id: 446,
-    titulo: "SALMO 115",
+    titulo: "SALMO 115 (Modo 10)",
     autor: "Anónimo",
     categoria: "salmo",
     tonoOriginal: "G",
@@ -1821,7 +1821,7 @@ En medio de su templo santo, que está en Jerusalén.
   },
   {
     id: 447,
-    titulo: "SALMO 66",
+    titulo: "SALMO 66 (Modo 11)",
     autor: "Anónimo",
     categoria: "salmo",
     tonoOriginal: "E",
@@ -1857,7 +1857,7 @@ Que [E]todos [C#m]los pueblos [A]conozcan tu [B]bondad.
   },
   {
     id: 448,
-    titulo: "SALMO 21",
+    titulo: "SALMO 21 (Modo 12)",
     autor: "Anónimo",
     categoria: "salmo",
     tonoOriginal: "D",
@@ -1893,9 +1893,9 @@ Dios [D]mío, Dios [C]mío, ¿por [G]qué me has [D]abandonado?
   },
   {
     id: 449,
-    titulo: "SALMO 95",
+    titulo: "SALMO 95 (Modo 13)",
     autor: "Anónimo",
-    categoria: "salmo",
+    categoria: "salmo, navidad",
     tonoOriginal: "D",
     letra: `
 {bold}
@@ -1933,7 +1933,7 @@ Serán las [Em]normas [A]con las que rija a [Em]todas las [A]naciones
   },
   {
     id: 450,
-    titulo: "SALMO 26",
+    titulo: "SALMO 26 (Modo 14)",
     autor: "Anónimo",
     categoria: "salmo",
     tonoOriginal: "E",
@@ -2029,7 +2029,7 @@ Que a [E]Paz [E/G#] [A]habite em tua [B/D#] [C#m]casa
   {
     id: 210,
     titulo: "SALMO (CANTEMOS AL SEÑOR)",
-    autor: "Anónimo",
+    autor: "Mons. Marco Frisina",
     categoria: "reflexion",
     tonoOriginal: "D",
     letra: `
@@ -2937,38 +2937,6 @@ en be[F]bida que [G]da la salva[C]ción. [C7] (x2)
 Pan y [F]vino que [G]da la salva[C]ción.
 `
   },
-  /*{
-    id: "85a",
-    titulo: "TÚ VENDRÁS",
-    autor: "Anónimo",
-    categoria: "ofertorio",
-    tonoOriginal: "C",
-    letra: `
-Como espe[C]ramos, que [G7]venga,
-El [C]tiempo, de la [F]siega en [G]el tri[C]gal;
-Para transformar, los [F]granos
-Que obte[C]nemos en [D]un trozo de [G]pan,
-Pan que es espe[C]ranza, de que [G7]tú esta[C]rás,
-[F]Pronto a nuestro [G]la-[C]do. [C7]
-
-Porque [F]tú, ven[G]drás Señor,
-[Em]Te converti[Am]rás,
-En el [F]pan que [G]da la salva[C]ción. [C7] (x2)
-
-Como esperamos, que venga,
-El tiempo de la uva en el lagar,
-Y ver transformar el jugo,
-Que obtenemos, en vino de bondad,
-Vino que es certeza, de que tú estarás,
-Siempre a nuestro lado.
-
-Porque tú, vendrás Señor,
-Te convertirás en bebida,
-Que da la salvación. (x2)
-
-Pan y [F]vino que [G]da la salva[C]ción.
-`
-  },*/
   {
     id: 86,
     titulo: "VINO Y PAN",
@@ -11295,7 +11263,20 @@ en un pobre [D]pesebre nace[E]rá el re[A]dentor{/bold}
 Cantemos con [D]júbi[E]lo y [F#m]honor
 en un pobre [D]pesebre nacerá el re[E]dentor
 Cantemos con [D]júbi[E]lo y [F#m]honor
-en un pobre [D]pesebre nace[E]rá el re[A]dentor{/bold}`
+en un pobre [D]pesebre nace[E]rá el re[A]dentor{/bold}
+
+{III vela}
+[A]En este gozo de Adviento
+[D]La tercera llama está ardi[E]endo
+A[D]légrense todos [E/G#]en el Se[F#m]ñor
+Ya [D]llega el Me[E]sías que [D]nos prometi[A]ó. [A7]
+{bold}
+Cantemos con [D]júbi[E]lo y [F#m]honor
+en un pobre [D]pesebre nacerá el re[E]dentor
+Cantemos con [D]júbi[E]lo y [F#m]honor
+en un pobre [D]pesebre nace[E]rá el re[A]dentor{/bold}
+
+`
   },
   {
     id: 436,
