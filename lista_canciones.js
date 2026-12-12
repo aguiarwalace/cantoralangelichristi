@@ -8904,23 +8904,23 @@ Profundos por las almas
   {
     id: 230,
     titulo: "ÁNGELES DE DIOS",
-    autor: "Anónimo",
+    autor: "Dei Verbum",
     categoria: "salida",
     tonoOriginal: "E",
     letra: `
-[E]Si sentí su murmullo muy cerca de ti,
-[B]Un ángel llegando para recibir,
-[A]Todas tus oraciones y llevarlas al cielo.
+[E]Si sentí su murmullo muy cerca de [B]ti,
+Un ángel llegando para reci[A]bir,
+Todas tus oraciones y llevarlas [E]al [B]cielo.
 [E]Así abre el corazón y comienza alabar
 [B]el gozo del cielo todo sobre el altar
 [A]hay un ángel llegando y bendiciones en sus [B]manos.
 
-[E]Hay ángeles volando en este lugar
-[B]En medio del pueblo y junto al altar
-[A]Subiendo y bajando en todas las direcciones
-[E]No sé si la iglesia subió o si el cielo bajo
-[B]Si sé que está lleno de ángeles de Dios
-[A]Porque el [B]mismo Dios está a[E]quí.
+[E]Hay ángeles volando en este [B]lugar
+En medio del pueblo y junto al [A]altar
+Subiendo y bajando en todas las [E]direccio[B]nes
+No [E]sé si la iglesia subió o si el cielo [B]bajó
+Si sé que está lleno de ángeles de [A]Dios
+Porque el mismo [B]Dios está a[E]quí.
 
 [E]Cuando los Ángeles pasan la iglesia se alegra,
 [B]Ella canta ella llora ella ríe y congrega,
@@ -8933,51 +8933,55 @@ Profundos por las almas
   {
     id: 231,
     titulo: "DEMOS GRACIAS AL SEÑOR",
-    autor: "Anónimo",
+    autor: "Cesáreo Gabaráin",
     categoria: "salida",
     tonoOriginal: "A",
     letra: `
-[A]Demos gracias al Señor, [D]demos gra[A]cias;
-[D]Demos [E]gracias al Se[A]ñor. (x2)
+Demos [A]gracias al Señor, [D]demos [A]gracias;
+Demos [D]gracias [E]al Se[A]ñor. (x2)
 
-[D]Por las mañanas las [A]aves cantan,
-[E]Las alabanzas a [A]Cristo Salvador;
-[D]Y tú, hermano, ¿por [A]qué no cantas
-[E]Las alabanzas a [A]Cristo Salvador?
+Por las ma[D]ñanas las aves can[A]tan,
+Las ala[E]banzas a Cristo Salva[A]dor;
+Y tú, her[D]mano, ¿por qué no [A]cantas
+Las ala[E]banzas a Cristo Salva[A]dor?
 
-[D]Y por las tardes las [A]flores cantan,
-[E]Las alabanzas a [A]Cristo Salvador:
-[D]Y tú, hermano, ¿por [A]qué no cantas
-[E]Las alabanzas a [A]Cristo Salvador?
+Por las tar[D]des las flores can[A]tan,
+Las ala[E]banzas a Cristo Salva[A]dor:
+Y tú, her[D]mano, ¿por qué no [A]cantas
+Las ala[E]banzas a Cristo Salva[A]dor?
 
-[D]Y por las noches los [A]cielos cantan,
-[E]Las alabanzas a [A]Cristo Salvador;
-[D]Y tú, hermano, ¿por [A]qué no cantas
-[E]Las alabanzas a [A]Cristo Salvador?
+Por las no[D]ches los cielos can[A]tan,
+Las ala[E]banzas a Cristo Salva[A]dor;
+Y tú, her[D]mano, ¿por qué no [A]cantas
+Las ala[E]banzas a Cristo Salva[A]dor?
 `
   },
   {
     id: 232,
     titulo: "ÉXODO Y LIBERACIÓN",
-    autor: "Anónimo",
+    autor: "Alejandro Mejía",
     categoria: "salida",
     tonoOriginal: "Dm",
     letra: `
-[Dm]Peregrino a [F]dónde vas, [Gm]Sino sabes a [A7]donde ir,
-[Dm]Peregrino por un ca[C]mino, Que va mo[Dm]rir.
-[Dm]Si el desierto [F]es un arenal, [Gm]El desierto de [A7]tu vivir
+Peregrino a dónde [Dm]vas, Si no [F]sabes a [Gm]dónde [A7]ir,
+Peregrino por un [Dm]camino, Que [C]va a mo[Dm]rir.
+[Dm]Si el desierto [F]es un arenal,
+[Gm]El desierto de [A7]tu vivir
 [Dm]Quien te guía y te a[C]compaña, En tu sole[Dm]dad.
 
-[Gm]Solo Él mi [Dm]Dios, que me [F]dio a liber[A7]tad
-[Gm]Solo Él mi [Dm]Dios, [C]me guia[Dm]ra.
+Solo [Gm]Él mi [Dm]Dios, que me [F]dio la liber[A7]tad
+Solo [Gm]Él mi [Dm]Dios, [C]me guia[Dm]rá.
 
-[Dm]Peregrino que a [F]veces vas, [Gm]Sin un rumbo en tu [A7]caminar,
+[Dm]Peregrino que a [F]veces vas,
+[Gm]Sin un rumbo en tu [A7]caminar,
 [Dm]Peregrino que vas, [C]Cansado de tanto an[Dm]dar.
-[B7]Busca [Em]fuentes para [G]tu sed [Am]Y un rincón donde [B7]descansar,
-[Em]Vuelve amigo que a[D]quí en mi casa [Em]Lo encontraras.
+[B7]Busca [Em]fuentes para tu [G]sed
+Y un [Am]rincón donde descan[B7]sar,
+Vuelve [Em]amigo que aquí en mi [D]casa
+Lo encontra[Em]rás.
 
-[Am]Solo Él mi [Em]Dios, que me [G]dio a liber[B7]tad
-[Am]Solo Él mi [Em]Dios, [D]me guia[Em]ra.
+Solo [Am]Él mi [Em]Dios, que me [G]dio la liber[B7]tad
+Solo [Am]Él mi [Em]Dios, [D]me guia[Em]rá. (x2)
 `},
   {
     id: 234,
@@ -8986,42 +8990,47 @@ Profundos por las almas
     categoria: "salida",
     tonoOriginal: "Em",
     letra: `
-[Em]Oh! pecador ¿dónde vas errante?,
-[D]Oh! pecador ¿dónde vas errante?,
-[Em]Oh! pecador ¿dónde vas errante?,
-[C]¿A [B7]dónde i[Em]rás?
+[Em]¡Oh! pecador ¿dónde vas errante?,
+[D]¡Oh! pecador ¿dónde vas errante?,
+[Em]¡Oh! pecador ¿dónde vas errante?,
+¿[C]A [B7]dónde [Em]irás?
 
 [Em]De tu ambición el amor se esconde,
 [D]De tu ambición el amor se esconde,
 [Em]De tu ambición el amor se esconde,
-[C]¿A [B7]dónde i[Em]rás?
+¿[C]A [B7]dónde [Em]irás?
 
-[Em]Busca la paz el mal te esta asechando,
-[D]Busca la paz el mal te esta asechando,
-[Em]Busca la paz el mal te esta asechando,
-[C]¿A [B7]dónde i[Em]rás?
+[Em]Busca la paz el mal te está asechando,
+[D]Busca la paz el mal te está asechando,
+[Em]Busca la paz el mal te está asechando,
+¿[C]A [B7]dónde [Em]irás?
 `
   },
   {
     id: 235,
     titulo: "QUIERO ALABARTE",
-    autor: "Anónimo",
+    autor: "Maranatha, Eduardo Ortiz Tirado",
     categoria: "salida",
     tonoOriginal: "E",
     letra: `
-[E]Quiero alabarte más y más aún,
-[C#m]Quiero alabarte más y más aún,
-[A]Buscar tu volun[F#m]tad, tu [F#]gracia conocer,
-[B]Quiero alabarte.
+Quiero ala[E]barte más y más aún,
+Quiero ala[C#m]barte más y más aún,
+[A]Buscar tu voluntad, tu [F#m]gracia cono[F#]cer,
+Quiero ala[B]barte.
 
-[E]Quiero servirte más y más aún,
-[C#m]Quiero servirte más y más aún,
-[A]Buscar tu volun[F#m]tad, tu [F#]gracia conocer,
-[B]Quiero servirte.
+Quiero ser[E]virte más y más aún,
+Quiero ser[C#m]virte más y más aún,
+[A]Buscar tu voluntad, tu [F#m]gracia cono[F#]cer,
+Quiero ser[B]virte.
 
-[E]Las aves del cielo cantan para ti,
-[C#m]Las bestias del campo reflejan su poder,
-[A]Quiero can[F#m]tar, quiero le[F#]vantar mis manos a [B]ti. (x2)
+Quiero a[E]marte más y más aún,
+Quiero a[C#m]marte más y más aún,
+[A]Buscar tu voluntad, tu [F#m]gracia cono[F#]cer,
+Quiero a[B]marte.
+
+Las [E]aves del cielo cantan para ti,
+Las [C#m]bestias del campo reflejan su poder,
+[A]Quiero cantar, [F#m]quiero le[F#]vantar mis manos a [B]ti. (x2)
 
 [E]Gloria a Dios Aleluya,
 [C#m]Gloria a Dios Aleluya,
@@ -9036,15 +9045,15 @@ Profundos por las almas
     categoria: "salida",
     tonoOriginal: "D",
     letra: `
-[D]Te doy gracias Jesús,
-[Bm]Por haberme encontrado,
-[G]Por haberme sal[A]vado,
-[D]Te doy gracias Jesús. (x2)
+Te doy gracias Je[D]sús,
+Por haberme encon[Bm]trado,
+Por haberme sal[G]va[A]do,
+Te doy gracias Je[D]sús. (x2)
 
-[D]Hoy ya se el camino,
-[Bm]Y hacia él me dirijo,
-[G]Por la senda bendita,
-[A]Que representa al hijo.
+Hoy ya sé el ca[D]mino,
+Y hacia él me di[Bm]rijo,
+Por la senda ben[G]dita,
+Que representa al [A]hijo.
 
 [D]Mi amor era pequeño,
 [Bm]Ya lo he encontrado,
@@ -9061,44 +9070,55 @@ Profundos por las almas
     letra: `
 Intro: [Am] [Em] [F] [C] [Dm] [Am] [F] [G] (x2) [Am]
 
-[F]Ahora puedes de[G]jarme
-[Em]Ir en paz, oh, Se[Am]ñor,
-[Dm]Porque he [C]visto tus [Bb]maravi[G]llas
-[F]Y tu pueblo en [G]fiesta
-[Em]Por las calles mar[Am]chará
-[Dm]Cantará [C]todas tus [Bb]maravi[G]llas.
+Ahora [F]puedes [G]dejarme
+Ir en paz, [Em]oh, Se[Am]ñor,
+Porque he visto [Dm]tus [C]maravi[Bb]llas [G]
+Y tu pueblo [F]en [G]fiesta
+Por las calles [Em]marcha[Am]rá
+Cantará todas [Dm]tus [C]maravi[Bb]llas. [G]
 
-[Am]En tu pre[Em]sencia que [F]llena de a[C]mor
+[Am]En [Em]tu presencia [F]que llena de [C]amor
 [Am]Toda la [Em]vida y [F]cada jor[C]nada
 [Bb]Contigo un alma [F/A]sola
 [Gm]Somos un solo [F]corazón
-[Bb]La luz que ti re[F/A]splandece
+[Bb]La luz que en ti re[F/A]splandece
 [Gm]Por siempre ilumi[C]nará.
+
+Ahora [F]puedes [G]dejarme
+Ir en paz, [Em]oh, Se[Am]ñor,
+Porque he visto [Dm]tus [C]maravi[Bb]llas [G]
+Y tu pueblo [F]en [G]fiesta
+Por las calles [Em]marcha[Am]rá
+Cantará todas [Dm]tus [C]maravi[Bb]llas. [G]
 `
   },
   {
     id: 238,
     titulo: "TOMADO DE LA MANO",
-    autor: "Anónimo",
+    autor: "Brotes de Olivo",
     categoria: "salida",
     tonoOriginal: "C",
     letra: `
 [C]Tomado de la [F]mano con Jesús yo [G]voy,
-[Em]Le sigo como oveja que encon[Am]tró al pastor.
-[F]Tomado de la [G]mano con Jesús yo [C]voy,
-A donde Él va. (x2)
+Le sigo como o[Em]veja que encontró al pas[Am]tor.
+Tomado de la [F]mano con Jesús yo [G]voy,
+A donde Él [C]va. (x2)
 
-[C]Si Jesús me [F]dice a[G]migo,
-[Em]Deja todo y [Am]ven conmigo,
-[F]Donde todo es [G]más hermoso y más fe[C]liz.
+[C]Si Je[F]sús me dice a[G]migo,
+Deja [Em]todo y ven con[Am]migo,
+Donde [F]todo es más her[G]moso y más fe[C]liz.
 
-[C]Si Jesús me [F]dice a[G]migo,
-[Em]Deja todo y [Am]ven conmigo,
-[F]Yo mi mano pon[G]dré en la suya e i[C]ré con Él.
+[C]Si Je[F]sús me dice a[G]migo,
+Deja [Em]todo y ven con[Am]migo,
+Yo mi [F]mano pondré en la [G]suya e iré con [C]Él.
 
 [C]Yo te lle[F]varé a[G]migo,
 [Em]A un lugar [Am]junto conmigo,
 [F]Donde el sol ya [G]las estrellas, aún bri[C]llan más.
+
+[C]Yo te lle[F]varé a[G]migo,
+[Em]A un lugar [Am]junto conmigo,
+[F]Donde todo es [G]más hermoso y más fe[C]liz.
 `
   },
   {
@@ -9108,7 +9128,7 @@ A donde Él va. (x2)
     categoria: "salida",
     tonoOriginal: "G(capo3)",
     letra: `
-[Intro] G C Em D
+Intro: [G] [C] [Em] [D]
 
 [G]En un [C]mundo que no [Em]gira en mi [D]dirección,
 [G]sobre ca[C]minos que no of[Em]recen una [D]solución.
@@ -9123,10 +9143,10 @@ A donde Él va. (x2)
 [Am]Ven a nuest[Em]ra presen[G]cia,
 danos [C]esa fuerza de gri[D]tar a una voz.
 
-[G]Danos[C] un [Em]solo cora[D]zón 
+[G]Danos[C] un [Em]solo cora[D]zón
 [G]y[C] una [Em]sola [D]alma Señor,
 [G]que [C]tu amo[Em]r sea [D]de nosotros,
-uno [D]solo y el mismo 
+uno [D]solo y el mismo
 [G]Dios. [C]EOoh [C]eooo [D]eooo
 
 [G]Y ahora u[C]nidos con el [Em]fuego de tu Es[D]píritu,
@@ -9137,7 +9157,7 @@ uno [D]solo y el mismo
 [Am]Ven a nuest[Em]ra presen[G]cia,
 danos [C]esa fuerza de gri[D]tar a una voz.
 
-[G]Danos[C] un [Em]solo cora[D]zón 
+[G]Danos[C] un [Em]solo cora[D]zón
 [G]y[C] una [Em]sola [D]alma Señor,
 [G]que [C]tu amo[Em]r sea [D]de nosotros,
 uno [D]solo el reino de
@@ -9155,29 +9175,42 @@ uno [D]solo el reino de
     categoria: "salida",
     tonoOriginal: "G",
     letra: `
-[G]Ven y [D]sígueme, no [C]mires atrás
-[D]Que de[G]lante está el [C]reino, mi [D]reino de paz. (x2)
+Ven y [G]sígueme, no [D]mires a[C]trás
+Que de[D]lante está el [G]reino, mi [C]reino de [D]paz. (x2)
+
+[G] [C] [G] [D]
 
 [G]Desde antes de for[C]marte, aún
 [G]En mi mente te te[D]nía ya
-[Em]Ya te[Bm]nía asig[D]nado para [C]ti, [G] [Am] 
+[Em]Ya te[Bm]nía asig[D]nado para [C]ti, [G] [Am]
 un lla[D]mado.
+
+Ven y [G]sígueme, no [D]mires a[C]trás
+Que de[D]lante está el [G]reino, mi [C]reino de [D]paz. (x2)
 
 [G]Y ahora, a ti te [C]toca actuar
 [G]Da el paso que [D]tienes que dar
 [Em]Deja [Bm]todo, [D]Toma [C]tu cruz [G] [Am]
 Y [D]sígueme.
 
+Ven y [G]sígueme, no [D]mires a[C]trás
+Que de[D]lante está el [G]reino, mi [C]reino de [D]paz. (x2)
+
 [G]Es tan grande mi a[C]mor por ti
 [G]Que para que pu[D]dieras tú vivir
 [Em]Mi [Bm]sangre, cla[D]vado en la [C]cruz [G] [Am]
 Yo ver[D]tí.
 
+Ven y [G]sígueme, no [D]mires a[C]trás
+Que de[D]lante está el [G]reino, mi [C]reino de [D]paz. (x2)
+
 [G]Ahora esta es tu [C]decisión
-[G]Sabes lo que para [D]ti es mejor
+[G]Tú sabes lo que para [D]ti es mejor
 [Em]Rec[Bm]uerda que por [D]siempre [C]estaré[G] [Am]
 junto a [D]ti.
 
+Ven y [G]sígueme, no [D]mires a[C]trás
+Que de[D]lante está el [G]reino, mi [C]reino de [D]paz. (x2)
 `},
   {
     id: 174,
@@ -12988,7 +13021,7 @@ Final:
 Cierre: [G] [D/F#] [Em] [Cdim7] [D] [D]
 `
 },
-{
+  {
     id: 233,
     titulo: "HAY PRISA EN EL AIRE (Himno JMJ 2023 - Lisboa)",
     autor: "Anónimo",
@@ -13001,7 +13034,6 @@ Intro: [E] [Eadd9/G#] [C#m7] [Bsus4] [Asus2]
 [Asus2]partimos, vo[Bsus4]lamos, lle[C#m7]gamos a[Bsus4/D#]quí.
 [F#m11]Con María aprende[Emaj9]mos un sí.
 [F#m11]Queremos ser[Esus9/G#]vir a la volun[Asus2]tad del Se[Bsus4]ñor, [C#m7]Padre [G#/C#]Dios.
-
 [F#m11]Llamados a [Eadd9/G#]ser con [Asus2]Cristo Je[Bsus4]sús.
 [C#m7]Para [G#/C#]dar, para es[F#m11]tar dispos[Eadd9/G#]tos al [Asus2]sí, como hizo Ma[Bsus4]ría.
 
@@ -13016,6 +13048,49 @@ Intro: [E] [Eadd9/G#] [C#m7] [Bsus4] [Asus2]
 [C#m7]de aquello que [Bsus4]haces, y no te deja son[Asus2]reír y amar.
 [F#m11]No mires a[Eadd9/G#]trás, no [Asus2]digas que [Bsus4]no.
 [C#m7]Oye tu cora[G#/C#]zón y sal sin [F#m11]miedo a [Eadd9/G#]esta mi[Asus2]sión. [Bsus4]
+
+[E]TODOS VAN A ESCUCHAR NUESTRA [Bsus4]VOZ
+[Asus2]LEVANTEMOS LOS [Bsus4]BRAZOS, HAY [C#m7]PRISA EN EL [Bsus4/D#]AIRE
+[E]JESÚS VIVE, NO TE ABANDO[Eadd9/G#]NARÁ
+[C#m7]NUNCA DEJA[Bsus4]REMOS DE A[Asus2]MAR.
+
+[F#m11]Fue María quien primero [Eadd9/G#]acogió
+[Asus2]esta gran sor[Bsus4]presa de [C#m7]vida sin [Bsus4/D#]fin.
+[F#m11]Confiada quiso reci[Emaj9]bir
+[F#m11]este gran mis[Esus9/G#]terio de un [Asus2]Dios que es por [Bsus4]siempre, [C#m7]por [G#/C#]ti
+[F#m11](Siempre por [Eadd9/G#]ti) y por [Asus2]mí…
+[C#m7]No puedo ca[G#/C#]llar, no puedo [F#m11]dejar de de[Eadd9/G#]cir: (de de[Asus2]cir) “Mi Se[Bsus4]ñor,
+cuenta conmigo, nunca callaré.”
+
+[E]TODOS VAN A ESCUCHAR NUESTRA [Bsus4]VOZ
+[Asus2]LEVANTEMOS LOS [Bsus4]BRAZOS, HAY [C#m7]PRISA EN EL [Bsus4/D#]AIRE
+[E]JESÚS VIVE, NO TE ABANDO[Eadd9/G#]NARÁ
+[C#m7]NUNCA DEJA[Bsus4]REMOS DE A[Asus2]MAR. (x4)
+
+Português:
+Todos vão ouvir a nossa voz,
+Levantemos os braços, há pressa no ar.
+Jesus vive e não nos deixa sós:
+Não mais deixaremos de amar.
+
+English:
+Every nation will hear our voice
+(As we) shout out His praise
+There's a thrill in the air
+(With the) Risen Christ now always by our side
+His merciful love we now share
+
+Français:
+Nous acclamons le Seigneur Vivant !
+Nous portons au monde le Fils du Très Haut,
+Oui, son Règne est au milieu de nous
+Et nous annonçons son amour.
+
+Italiano:
+E la nostra voce correrà!
+Alziamo le braccia, in fretta si va.
+Con Gesù non siamo soli mai.
+Mai più smetteremo di amar.
 `
   },
 {
