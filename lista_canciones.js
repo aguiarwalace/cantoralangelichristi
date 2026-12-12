@@ -11016,37 +11016,48 @@ lamentar la ausencia de tu hijo a[D]ma[A]do
 [G]Porque por tu santa [A]cruz redimiste al [D]mundo.
 `
   },
-    // --- SECCIÓN: CANTOS Marianos ---
+    // --- SECCIÓN: CANTOS Marianos. Revisado por Muse en 12/12/2026 ---
   {
     id: 280,
     titulo: "¿ACASO NO ESTOY YO AQUÍ?",
-    autor: "Athena",
+    autor: "Athenas",
     categoria: "marianos",
     tonoOriginal: "G",
     letra: `
 Intro: [G] [Em] [C] [G]
 
-[G]Hijo mío, lo que te aflige y asusta
-[Em]Se encuentra en las manos de Dios
-[C]Se encuentra en las manos de Dios [G]
+Hijo [G]mío, lo que te aflige [Em]y asusta
+Se encuentra en las manos [C]de Dios
+Se encuentra en las manos [G]de Dios
 Hijo mío, no temas ninguna angustia.
 No se turbe tu corazón,
 No se turbe tu corazón
 
-[C]Acaso no estoy yo aquí [G]que soy tu madre?
-[Am]Bajo mi manto y en mi regazo [Em]Te cuidaré [D]
-Acaso no estoy yo aquí que soy tu madre?
-Toma mi mano y hacia mi Hijo Te llevaré
+Acaso no es[C]toy yo aquí que soy tu [G]madre?
+Bajo mi [Am]manto y en mi re[Em]gazo Te cuida[D]ré
+Acaso no es[C]toy yo aquí que soy tu [G]madre?
+Toma mi [Am]mano y hacia mi Hijo Te lleva[Em]ré [D]
 
-[G]Hijo mío, lo que te aflige y asusta
-[Em]Se encuentra en las manos de Dios
-[C]Nada es imposible para nuestro Dios [G]
+Hijo [G]mío, lo que te aflige [Em]y asusta
+Se encuentra en las manos [C]de Dios
+Nada es imposible para nuestro [G]Dios
 Hijo mío, no temas ninguna angustia.
-No se turbe tu corazón [Em]
 No se turbe tu corazón
+No se turbe tu corazón
+
+Acaso no es[C]toy yo aquí que soy tu [G]madre?
+Bajo mi [Am]manto y en mi re[Em]gazo Te cuida[D]ré
+Acaso no es[C]toy yo aquí que soy tu [G]madre?
+Toma mi [Am]mano y hacia mi Hijo Te lleva[Em]ré [D]
 
 [C]Déjame consolarte [Em]Déjame a Jesús llevarte
 [C]Déjame ser tu [D]madre [Em] [G] (x2)
+
+Acaso no es[C]toy yo aquí que soy tu [G]madre?
+Bajo mi [Am]manto y en mi re[Em]gazo Te cuida[D]ré
+Acaso no es[C]toy yo aquí que soy tu [G]madre?
+Toma mi [Am]mano y hacia mi Hijo Te lleva[Em]ré [D]
+[G] [C] [G] [C] [G]
 `
   },
   {
@@ -11056,22 +11067,37 @@ No se turbe tu corazón
     categoria: "marianos",
     tonoOriginal: "C",
     letra: `
-[C]Hijo mío el más pe[G]queño de mis [D]hijos
-[C]No te angusties [G]nada tienes que te[D]mer
-[C]Ninguna pena te aflija yo te vengo a soco[G]rrer
+Intro: [C] [G] [D]
 
-[C]Tu estás bajo mi [G]mando yo te [D]cuido
-[C]En el hueco de mis [G]manos siempre es[D]tás
-[C]Te encuentras bajo mi sombra no te falta [G]mas
+Hijo [C]mío el más pe[G]queño de mis [D]hijos
+No te an[C]gusties [G]nada tienes que te[D]mer
+Ninguna [C]pena te aflija yo te vengo a soco[G]rrer
 
-[C]¿Acaso no estoy yo a[G]quí que soy tu [D]madre?
-[C]¿Acaso no soy tu ale[G]gría y tu protec[D]ción?
-[C]¿Acaso no estoy yo a[G]quí que soy tu [D]madre?
-[C]¿Acaso no soy la ale[G]gría de tu cora[D]zón?
+Tú es[C]tás bajo mi [G]manto yo te [D]cuido
+En el [C]hueco de mis [G]manos siempre es[D]tás
+Te encuentras [C]bajo mi sombra no te falta [G]más
 
-[C]Niña mía la más pe[G]queña de mis [D]hijas
-[C]Madre mía virgen[G]cita aquí es[D]toy yo
-[C]Son tantos tus emisarios y me escoges por tu [G]amor
+¿Acaso [C]no estoy yo a[G]quí que soy tu [D]madre?
+¿Acaso [C]no soy tu ale[G]gría y tu protec[D]ción?
+¿Acaso [C]no estoy yo a[G]quí que soy tu [D]madre?
+¿Acaso [C]no soy la ale[G]gría de tu cora[D]zón?
+
+Niña [C]mía la más pe[G]queña de mis [D]hijas
+Madre [C]mía virgen[G]cita aquí es[D]toy yo
+Son tantos [C]tus emisarios y me escoges por tu a[G]mor
+
+Ven y a[C]tiende mi ora[G]ción oh madre [D]mía
+Ven y [C]sana mi an[G]gustia y mi do[D]lor
+Yo seré [C]tu misionero pregonero de tu a[G]mor
+
+¿Acaso [C]no estoy yo a[G]quí que soy tu [D]madre?
+(Yo sé que voy bien guardado en tu corazón)
+¿Acaso [C]no soy tu ale[G]gría y tu protec[D]ción?
+(Confío en tu mano santa y tu intercesión)
+¿Acaso [C]no estoy yo a[G]quí que soy tu [D]madre?
+(Tú eres la madre santa de mi Señor)
+¿Acaso [C]no soy la ale[G]gría de tu cora[D]zón?
+(Solo tú eres la alegría en mi corazón) (x2)
 `
   },
   {
@@ -11081,20 +11107,23 @@ No se turbe tu corazón
     categoria: "marianos",
     tonoOriginal: "C",
     letra: `
-[C]Adiós, [C7]reina del [F]cielo Madre del salvador,
-[Dm]Adiós, ¡OH madre [G7]mía!, adiós, adiós, a[C]diós.
+A[C]diós, reina del cielo [C7]Madre del sal[F]vador,
+A[Dm]diós, ¡OH madre [G7]mía!, adiós, adiós, a[C]diós.
 
-[C]De tu di[C7]vino [F]rostro, la belleza al dejar,
-[Dm]Permíteme que [G7]vuelva Tus plantas a be[C]sar.
+De [C]tu divino rostro, la be[C7]lleza al de[F]jar,
+Per[Dm]míteme que vuelva tus [G7]plantas a be[C]sar.
 
-[C]A de[C7]jarte ¡OH Ma[F]ria! No acierta El corazón,
-[Dm]Te lo en[G7]trego, señora, dame tu bendi[C]ción.
+A [C]dejarte ¡OH María! No a[C7]cierta el cora[F]zón,
+Te [Dm]lo entrego, señora, [G7]dame tu bendi[C]ción.
 
-[C]Adiós [C7]hija del [F]Padre, madre del hijo Adiós,
-[Dm]Del Es[G7]píritu Santo, ¡OH casta esposa! A[C]diós.
+A[C]diós hija del Padre, [C7]madre del hijo A[F]diós,
+Del Es[Dm]píritu Santo, ¡OH [G7]casta esposa! A[C]diós
 
-[C]Adiós, ¡OH [C7]madre [F]virgen!, mas pura Que la luz,
-[Dm]Jamás, ja[G7]más me olvides delante De Je[C]sús.
+A[C]diós, ¡OH madre virgen!, [C7]más pura que la [F]luz,
+Ja[Dm]más, jamás me olvides de[G7]lante de Je[C]sús.
+
+A[C]diós, del cielo encanto, [C7]del universo ho[F]nor,
+A[Dm]braza el alma mía, en tu [G7]gloria y a[C]mor.
 `
   },
   {
@@ -11104,12 +11133,12 @@ No se turbe tu corazón
     categoria: "marianos",
     tonoOriginal: "D",
     letra: `
-[D]Alabemos a Ma[G]ría, la [A]Madre de [D]Dios,
-[D]Ensalcemos a Ma[G]ría, la [A]Madre de [D]Dios,
-[D]Glorifiquemos a Ma[G]ría, la [A]Madre de [D]Dios.[D7]
+Ala[D]bemos a María, [G]la [A]Madre de [D]Dios,
+Ensal[D]cemos a María, [G]la [A]Madre de [D]Dios,
+Glorifi[D]quemos a María, [G]la [A]Madre de [D]Dios. [D7]
 
-[G]Alabé[A]mosla, [D]Ensal[Bm]cémosla, [G]Glorifi[A]quémosla,
-[A]Eterna[D]mente Amén. (x2)
+Ala[G]bémosla, [A] Ensal[D]cémosla, [Bm]Glorifi[G]quémosla,
+[A]Eternamente [D]Amén. (x2)
 `
   },
   {
@@ -11119,25 +11148,32 @@ No se turbe tu corazón
     categoria: "marianos",
     tonoOriginal: "D",
     letra: `
-Intro: [D] [A] [Bm] [G] [D] [A] [Em] [G]
+[D] A [A] v e [Bm] M a [G] r í [D] a, [A] A [Em] v [G] e
+[D] A [A] v e [Bm] M a [G] r í [D] a, [A] A [D] v e
+
+[D]Madre de la espera y [Bm]mujer de esperanza
+[A]Ora por [G]nobis
+[D]Madre de sonrisa y [Bm]mujer de los silencios
+[A]Ora por [G]nobis
+Madre de [D]frontera y [A]mujer apasionada
+[A]Ora por [G]nobis
+Madre de [D]descanso y [A]mujer de los cambios
+[A]Ora por [G]nobis
 
 [D] A [A] v e [Bm] M a [G] r í [D] a, [A] A [Em] v [G] e
 [D] A [A] v e [Bm] M a [G] r í [D] a, [A] A [D] v e
 
-[D]Madre de las espera y [Bm]mujer de esperanza
+[D]Madre del respiro y [Bm]mujer de los desiertos
 [A]Ora por [G]nobis
-[D]Madre de sonrisa y [Bm]mujer de los silencios
+[D]Madre del ocaso y [Bm]mujer de los recuerdos
+[A]Ora por [G]nobis
+[D]Madre del presente y [Bm]mujer de los retornos
+[A]Ora por [G]nobis
+[D]Madre del amor y [Bm]mujer de la ternura
 [A]Ora por [G]nobis
 
-[D]Madre de fron[A]tera y mujer apasionada
-[A]Ora por [G]nobis
-[D]Madre de des[A]canso y mujer de los cambios
-[A]Ora por [G]nobis
-
-[D]Madre del re[Bm]spiro y mujer de los desiertos
-[A]Ora por [G]nobis
-[D]Madre del o[Bm]caso y mujer de los recuerdos
-[A]Ora por [G]nobis
+[D] A [A] v e [Bm] M a [G] r í [D] a, [A] A [Em] v [G] e
+[D] A [A] v e [Bm] M a [G] r í [D] a, [A] A [D] v e
 `
   },
   {
@@ -11147,18 +11183,22 @@ Intro: [D] [A] [Bm] [G] [D] [A] [Em] [G]
     categoria: "marianos",
     tonoOriginal: "C",
     letra: `
-[C]Oh madre [Em]mía, bendita seas [F]tú,
-Por habernos [G]dado a tu hijo Jesús,
-[C]Yo tu e[Em]jemplo quisiera se[F]guir,
-Siendo hu[G]milde como lo fuiste tú.
+[C]Oh madre mía, ben[Em]dita seas tú,
+[F]Por habernos dado a tu [G]hijo Jesús,
+[C]Yo tu ejemplo quisie[Em]ra seguir,
+[F]Siendo humilde como [G]lo fuiste tú.
 
-[C]Oh se[Em]ñora que [F]Linda eres [G]tú,
-[C]Madre [Em]mía que [F]buena eres [G]tú.
+Oh se[C]ñora que linda eres [Em]tú,
+Madre [C]mía que buena eres [Em]tú.
 
-[C]Ma[Em]ría, ma[F]ría, tú que nos [G]llenas de todo tu amor,
-[C]Ma[Em]ría, ma[F]ría, con tu dul[G]zura nos llevas a Dios.
+Ma[C]ría, ma[Em]ría, [F]tú que nos llenas de [G]todo tu amor,
+Ma[C]ría, ma[Em]ría, [F]con tu dulzura nos [G]llevas a Dios.
+(Oh ben[C]dita) [Em] [F] [G]
 
-[C] [Em] [F] [G] (Oh bendita)
+[C]Tanta alegría que ema[Em]na mi ser,
+[F]Solo es decir que eres mi [G]madre también,
+[C]Hoy me doy cuenta que no [Em]valgo aquí,
+[F]Si yo no tengo a Dios [G]y a ti.
 `
   },
   {
@@ -11168,41 +11208,42 @@ Siendo hu[G]milde como lo fuiste tú.
     categoria: "marianos",
     tonoOriginal: "D",
     letra: `
-[Intro:] [D] [G] [D] [G]
+Intro: [D] [G] [D] [G]
 
-[D]Quiero caminar con[G]tigo María
-[D]Pues tu eres mi Madre [G]eres mi guía
-[A]Tu eres para mí el mas [G]grande ejemplo
-de santi[D]dad, de humil[A]dad.
+Quiero ca[D]minar con[G]tigo María
+Pues tú e[D]res mi Madre e[G]res mi guía
+[A]Tú eres para mí el [G]más grande ejemplo
+de san[D]tidad, de hu[A]mildad.
+[D] [G] [D] [G]
 
-[D]Quiero caminar con[G]tigo María
-[D]No solo un momento, todos los [G]días
+Quiero ca[D]minar con[G]tigo María
+No solo un mo[D]mento, todos los [G]días
 [A]Necesito tu amor de [G]Madre
 Tu interce[D]sión ante el [A]Señor.
 
-Guía mis [D]pasos [G]Llévame al [D]cielo [(A)]
+Guía [D]mis pasos [G]Llévame [D]al [(A)]cielo
 Bajo tu [Bm]manto [G]No tengo [A]miedo
-Llena de [D]gracia [G]Ave Ma[D]ría [(A)]
+Llena [D]de gracia [G]Ave [D]María [(A)]
 Hoy yo te o[Bm]frezco [A]toda mi [D]vida
-[D] [G] [D] [G] 
+[D] [G] [D] [G]
 
-[D]Quiero caminar contigo [G]María
-[D]Madre en el dolor y en la [G]alegría
-[A]Tu que que fuiste fiel hasta el [G]extremo
-Fiel en la la [D]cruz, fiel a [A]Jesús.
+Quiero ca[D]minar con[G]tigo María
+Madre en el do[D]lor y en la ale[G]gría
+[A]Tú que fuiste fiel hasta el [G]extremo
+Fiel en la [D]cruz, fiel a Je[A]sús.
 
-Guía mis [D]pasos [G]Llévame al [D]cielo [(A)]
+Guía [D]mis pasos [G]Llévame [D]al [(A)]cielo
 Bajo tu [Bm]manto [G]No tengo [A]miedo
-Llena de [D]gracia [G]Ave Ma[D]ría [(A)]
+Llena [D]de gracia [G]Ave [D]María [(A)]
 Hoy yo te o[Bm]frezco [A]toda mi [D]vida
 
-[Em]Celestial prin[Bm]cesa, mírame con compa[A]sión
+[Em]Celestial princesa, mí[Bm]rame con compa[(A)]sión
 [G]Hoy te doy mi alma, vida y [A]corazón
 
-Guía mis [D]pasos [G]Llévame al [D]cielo [(A)]
+Guía [D]mis pasos [G]Llévame [D]al [(A)]cielo
 Bajo tu [Bm]manto [G]No tengo [A]miedo
-Llena de [D]gracia [G]Ave Ma[D]ría [(A)]
-Hoy yo te o[Bm]frezco [A]toda mi [D]vida [(x2)] 
+Llena [D]de gracia [G]Ave [D]María [(A)]
+Hoy yo te o[Bm]frezco [A]toda mi [D]vida (x2)
 `
   },
   {
@@ -11212,20 +11253,40 @@ Hoy yo te o[Bm]frezco [A]toda mi [D]vida [(x2)]
     categoria: "marianos",
     tonoOriginal: "Am",
     letra: `
-[Am]Camino a [G]Tlatelolco [Em]iba Juan [Am]Diego
-[Em]su fe inquebrantable su mo[Am]tor
-[F]el viento trajo [G]música del [C]cielo [Am]
-[F]visión maravillosa anun[G]cio del amor.
+[Am]Camino a [G]Tlatelolco [(Em)]iba Juan [Am]Diego
+Su [Em]fe inquebrantable su mo[Am]tor
+El [F]viento trajo [G]música del [C]cielo [Am]
+[F]Visión maravillosa a[G]nuncio del amor.
 
-[C]De piel mo[Am]rena apareció
-[Em]amor materno de rosas y de color
-[F]camino del Ce[G]rrito María se mos[C]tró [Am]
-[F]Tzenzontles de mi tierra en ora[G]ción
+[Am]Andante de [G]mi pueblo [(Em)]fiel tes[Am]tigo
+Men[Em]saje de un kerigma Salva[Am]dor
+Re[F]vuelo de cam[G]panas en el cora[C]zón [Am]
+[F]Presencia majestuosa:
+La [G]madre del Señor.
 
-[C]De piel mo[Am]rena; su corazón
-[Em]preñada del mesías, de mi Redentor
-[F]revuelo de Cam[G]panas en el cora[C]zón [Am]
-[F]presencia majestuosa: la madre del Se[G]ñor.
+De piel mo[C]rena apa[Am]reció
+Amor materno de rosas y de [Em]color
+[F]Camino del Ce[G]rrito María se mos[C]tró [Am]
+[F]Cenzontles de mi tierra en ora[G]ción
+
+De piel mo[C]rena; su cora[Am]zón
+Preñada del mesías, de mi Reden[Em]tor
+[F]Vestida de mi [G]tierra, cubierta por el [C]sol [Am]
+[F]Manos morenas en acto de ora[G]ción
+
+[Am]Cubierto de un a[G]yate [(Em)]por el [Am]frío
+Lle[Em]vando entre sus brazos el a[Am]mor
+[F]Corriendo con las [G]rosas del mi[C]lagro. [Am]
+[F]Un gran portento: ¡la i[G]magen se grabó!
+
+[Am]María de Guada[G]lupe [(Em)]virgen [Am]madre
+A[Em]mor que con nosotros se que[Am]dó
+[F]Imagen que a la [G]gente le re[C]cuerda [Am]
+[F]Que para Dios no im[G]porta el color.
+
+De piel mo[C]rena...
+[Am]Virgen [G]de Guada[Am]lupe,
+[F]Reina de [G]mi na[C]ción.
 `
   },
   {
@@ -11235,61 +11296,60 @@ Hoy yo te o[Bm]frezco [A]toda mi [D]vida [(x2)]
     categoria: "marianos",
     tonoOriginal: "G",
     letra: `
-[G]Dios te salve ma[C]ría, maría,
-[D]Llena eres de [G]gracia de gracia,
-[G]El señor es con[C]tigo es con[Am]tigo,
-[D]Y bendita, bendita tú eres.
+Dios te [G]salve María, María,
+Llena [C]eres de [D]gracia de [G]gracia,
+El [G]Señor es contigo es contigo,
+Y ben[C]dita, ben[Am]dita tú [D]eres.
 
-[C]Entre todas las mu[G]jeres,
-[C]Y bendito es el [G]fruto,
-[Am]De tu [D7]vientre Je[G]sús.
+Entre [C]todas las mu[G]jeres,
+Y ben[C]dito es el [G]fruto,
+De tu [Am]vientre [D7]Jesús. [G]
 
-[G]Santa ma[C]ría [D]madre de [G]Dios,
-[C]Ruega por no[D]sotros los peca[G]dores.
-[C]Ahora y en la [G]hora de nuestra [C]muerte, [G]
-[D7]Amen Je[G]sús, [D7]Amen Je[G]sús.
+[G]Santa María [C]madre [D]de [G]Dios,
+Ruega por nosotros [C]los [D]peca[G]dores.
+[C]Ahora y en la [G]hora [C]de nuestra [G]muerte,
+[D7]Amén [G]Jesús, [D7]Amén [G]Jesús.
 `
   },
   {
     id: 289,
     titulo: "DIOS TE SALVE MARÍA",
-    autor: "Anónimo",
+    autor: "Cristóbal Fones",
     categoria: "marianos",
     tonoOriginal: "D",
     letra: `
-[D]Dios te [A]salve, [A#/D] Ma[Bm]ría,
+[D]Dios te [A]sal[A#/D]ve, [Bm]María,
 [G]llena [E]eres de [A]gracia,
-[G]el Se[A]ñor es con[D]tigo, [Bm]
-[Em]el Se[A]ñor es con[D]tigo.
+[G]el [A]Señor es con[D]tigo, [Bm]
+[Em]el [A]Señor es con[D]tigo.
 
-[D]Bendita [A]eres, [A#/D] Ma[Bm]ría,
-[G]entre [E]todas las [A]mujeres,
+[D]Bendita [A]e[A#/D]res, [Bm]María,
+[G]entre [E]todas las mu[A]jeres,
 [G]y ben[A]dito es el [D]fruto, [Bm]
 [Em]de tu [A]vientre, Je[D]sús.
 
-[D]Santa [A]Madre [A#/D] de [Bm]Dios,
+[D]Santa [A]Ma[A#/D]dre de [Bm]Dios,
 [G]por no[E]sotros, peca[A]dores,
-[G]ruega a[A]hora y en la [D]hora, [Bm]
+[G]ruega [A]ahora y en la [D]hora, [Bm]
 [Em]de nues[A]tra muerte, a[D]mén.
 `
   },
   {
     id: 290,
     titulo: "DULCE MADRE",
-    autor: "Jeséd",
+    autor: "Jesed",
     categoria: "marianos",
     tonoOriginal: "C",
     letra: `
 {intro:}??
-Dulce [C]Madre,No te a[Em]lejes, 
-tu [F]vista de [G]mi no a[C]partes,
-[F]Ven con[Em]migo a todas [Am]partes, 
-y [F]solo nunca me [G]dejes.
+Dulce [C]Madre,
+No te a[Em]lejes, tu [F]vista de [G]mí no a[C]partes,
+[F]Ven con[Em]migo a todas [Am]partes y [F]solo nunca me [G]dejes.
 
 Y [F]ya que me [G]proteges [C]tanto,
 [F]Como ver[G]dadera [C]Madre,
 [F]Haz que me [Em]bendiga el [Am]Padre,
-[F]El Hijo y el Es[G]píritu [C]Santo.
+El [F]Hijo y el Es[G]píritu [C]Santo.
 {da capo}
 `
   },
@@ -11300,17 +11360,31 @@ Y [F]ya que me [G]proteges [C]tanto,
     categoria: "marianos",
     tonoOriginal: "A",
     letra: `
-[A]Ella es, [C#m]Ella es, [D]Ella es [E]María.
-[A]Ella es, [F#m]Ella es, [D]Ella es [E]Marí[A]iiia.
+[A]Era como la ma[F#m]ñana [D]y con [E]ella amanecía
+Ese [A]Sol que al mi[F#m]rarla en sus [D]brazos se dor[E]mía.
 
-[A]Aquella que en sus [C#m]brazos a [D]Dios lo acari[E]ciaba
-[A]Ese Sol que al mi[C#m]rarla en sus [D]brazos se dor[E]mía.
+Ella [A]es, Ella [C#m]es, Ella [D]es [E]María.
+Ella [A]es, Ella [F#m]es, Ella [D]es [E]Marí[A]iiia.
 
-[A]Luego de su[F#m]frir la [D]muerte de ese [E]Hijo que ella a[A]maba
-Llevó en si[F#m]lencio al [D]mundo la ver[E]dad de sus pa[A]labras.
+[A]Aquella que en sus [F#m]brazos a [D]Dios lo acari[E]ciaba
+[A]Ese Sol que al mi[F#m]rarla en sus [D]brazos se dor[E]mía.
 
-[A]Dame tus [C#m]fuerzas Ma[D]ría para que [E]pueda encon[A]trar,
-El ca[F#m]mino que en su [D]vida [E]Dios nos quiso seña[A]lar.
+Ella [A]es, Ella [C#m]es, Ella [D]es [E]María.
+Ella [A]es, Ella [F#m]es, Ella [D]es [E]Marí[A]iiia.
+
+[A]Luego de su[F#m]frir la muerte de ese [D]Hijo que ella a[E]maba
+[A]Llevó en si[F#m]lencio al mundo la ver[D]dad de sus pa[E]labras.
+
+Ella [A]es, Ella [C#m]es, Ella [D]es [E]María.
+Ella [A]es, Ella [F#m]es, Ella [D]es [E]Marí[A]iiia.
+
+[A]Dame tus [F#m]fuerzas María para que [D]pueda encon[E]trar,
+El ca[A]mino que en su [F#m]vida Dios nos [D]quiso seña[E]lar.
+
+Ella [A]es, Ella [C#m]es, Ella [D]es [E]María.
+Ella [A]es, Ella [F#m]es, Ella [D]es [E]Marí[A]iiia.
+Ella [A]es, Ella [C#m]es, Ella [D]es [E]María.
+Ella [A]es, Ella [F#m]es, Ella [D]es [E]Marí[A]iiia.
 `
   },
   {
@@ -11321,11 +11395,17 @@ El ca[F#m]mino que en su [D]vida [E]Dios nos quiso seña[A]lar.
     tonoOriginal: "G",
     letra: `
 [G]Desde el cielo una hermosa mañana. (x2)
-[C]La Guadalu[D]pana, la Guadalu[G]pana,
-[Em]La Guadalu[C]pana ba[D]jó al Tepe[G]yac.
+La Guadalu[C]pana, [D]la Guadalu[G]pana,
+[Em]La Guadalu[C]pana bajó al [D]Tepe[G]yac.
 
 [G]Suplicante juntaba sus manos, (x2)
 Y eran mexi[C]canos, (x3) [D]Su porte y su [G]faz.
+
+[G]Su llegada llena de alegría, (x2)
+De luz y armo[C]nía, (x3) [D]Todo el A[G]náhuac.
+
+[G]Junto al monte pasaba Juan Diego, (x2)
+Y se acercó [C]luego, (x3) [D]Al oír can[G]tar.
 
 [G]Juan Dieguito, la virgen le dijo, (x2)
 Este cerro e[C]lijo, (x3) [D]Para hacer mi al[G]tar.
@@ -11337,6 +11417,7 @@ Su imagen a[C]mada, (x3) [D]Se dignó de[G]jar.
 Ser guadalu[C]pano, (x3) [D]Es algo esen[G]cial.
 `
   },
+// Borrador parcial de correcciones de la sección Marianos, parte 2 (ids 293-304), pendiente de aprobación de Walace. Sin commit. Hecho por Muse.
   {
     id: 293,
     titulo: "HIMNO DE NUESTRA SEÑORA DEL SAGRADO CORAZÓN",
@@ -11345,19 +11426,49 @@ Ser guadalu[C]pano, (x3) [D]Es algo esen[G]cial.
     tonoOriginal: "D",
     letra: `
 [D]Que tu amable protección
-Nos asista a cada hora
+[D]Nos asista a cada hora
 [A]Soberana señora
 [G]Del sagrado cora[D]zón
 
 [D]La reina la dulce madre
-Desde su trono amorosa
-Se [A]muestra hoy bondadosa
+[D]Desde su trono amorosa
+[A]Se muestra hoy bondadosa
 [G]Cual celesta apari[D]ción
 
+[D]Miradla, vírgenes castas, alzad
+[D]Vuestros ojos, doncella, salve
+[A]Cantad virgen bella del
+[G]Sagrado cora[D]zón
+
+[D]Oh María en tus encantos
+[D]Cautivan los corazones en
+[A]Tan amables prisiones
+[G]Queremos siempre vi[D]vir
+
+[D]Contemplando hermosura
+[D]De tu rostro inmaculado
+[A]Bajo tu manto azulado
+[G]Lograremos todos mo[D]rir
+
 [D]Aurora pura y risueña
-Que al sol divino sustentas
-Y en tus [A]manos nos presentas
+[D]Que al sol divino sustentas
+[A]Y en tus manos nos presentas
 [G]Su sagrado cora[D]zón
+
+[D]Tú formarás nuestro cielo
+[D]Tú formarás nuestra alegría
+[A]De tus hijos oh María
+[G]Tú serás la salva[D]ción
+
+[D]Salve del mar dulce estrella
+[D]Salve refulgente aurora
+[A]Salve reina bienhechora
+[G]Salve madre de a[D]mor
+
+[D]Tú del corazón de Cristo
+[D]Eres madre tesorera
+[A]Sé también la medianera
+[G]Que nos lleve hasta el Se[D]ñor
 `
   },
   {
@@ -11367,20 +11478,22 @@ Y en tus [A]manos nos presentas
     categoria: "marianos",
     tonoOriginal: "G",
     letra: `
-[G]Junto a ti ma[D]ría,
-[Em]Como niño quiero es[Bm]tar,
+[G]Junto a ti [D]María,
+Como [Em]niño quiero es[Bm]tar,
 [C]Tómame en tus [G]brazos,
-[Am]Guíame en mí cami[D7]nar.
+[Am]Guíame en mi cami[D7]nar.
 
 [G]Quiero que me e[D]duques,
-[Em]Que me enseñes a re[Bm]zar,
+Que me [Em]enseñes a re[Bm]zar,
 [C]Hazme transpa[G]rente,
 [D]Lléname de [G]paz.
 
-[G]Ma[D]dre, [Em]ma[Bm]dre, [C]Ma[G]dre, [Am]ma[D7]dre. (x2)
+[G] [D]Madre, [Em] [Bm]madre, [C] [G]Madre, [Am] [D7]madre. (x2)
 
 [G]Gracias madre [D]mía, por lle[Em]varnos a Je[Bm]sús,
 [C]Haznos más hu[G]mildes, tan sen[Am]cillos como [D7]tú.
+[G]Gracias madre [D]mía, por a[Em]brir tu cora[Bm]zón,
+[C]Porque nos con[G]gregas y nos [Am]das tu a[D7]mor.
 `
   },
   {
@@ -11390,12 +11503,12 @@ Y en tus [A]manos nos presentas
     categoria: "marianos",
     tonoOriginal: "Am",
     letra: `
-[Am]Te miro a los ojos y [A7]entre tanto [Dm]llanto
-[G]Parece men[G7]tira que te [C]hallan cla[C7]vado
-[F]Que seas el pe[G]queño al que [Em]he acu[Am]nado.
-[Dm]Y que se dor[G]mía tan [C]pronto en mis [C7]brazos,
-[Em]El que se re[Am]ía al mi[F]rar el [G]cielo,
-[Dm]y cuando re[G]zaba se po[C]nía se[E7]rio.
+[E7]Te miro a los [Am]ojos [A7]y entre tanto [Dm]llanto
+Parece [G]mentira que te [G7]hayan cla[C]vado [C7]
+Que seas el pe[F]queño [G]al que he a[Em]cunado [Am]
+Y que se dor[Dm]mía [G]tan pronto en mis [C]brazos, [C7]
+El que se re[F]ía [G]al mirar el [Em]cielo, [Am]
+y cuando re[Dm]zaba [G]se po[C]nía se[E7]rio.
 
 [Am]Sobre ese ma[A7]dero, veo al pe[Dm]queño
 [G]Que entre los doc[G7]tores ha[C]blaba en el [C7]templo
@@ -11404,19 +11517,21 @@ Y en tus [A]manos nos presentas
 [Em]Ese mismo [Am]niño, el que [F]está en la [G]cruz
 [Dm]El Rey de los [G]hombres se [C]llama Je[E7]sús.
 
-[Am]Ese mismo [A7]hombre, ya no [Dm]era un niño,
+[Am]Ese mismo [A7]hombre,
+[Dm]Ya no era un niño,
 [G]Y en aquella [G7]boda le pe[C]dí más [C7]vino,
 [F]Que dio de co[G]mer a un mi[Em]llar de [Am]gente,
 [Dm]Y a pobres y en[G]fermos los mi[C]ró de [C7]frente,
 [Em]rió con a[Am]quellos a [F]quienes más [G]quiso,
-[Dm]Y lloro en si[G]lencio al mo[C]rir su a[E7]migo.
+[Dm]Y lloró en si[G]lencio al mo[C]rir su a[E7]migo.
 
 [Am]Ya cae la [A7]tarde, se [Dm]nublan los cielos
-[G]Pronto volve[G7]rás a tu [C]padre e[C7]terno.
-[F]Duérmete pe[G]queño, quérme[Em]te mi [Am]niño
+[G]Pronto volve[G7]rás a tu [C]Padre e[C7]terno.
+[F]Duérmete pe[G]queño, duérme[Em]te mi [Am]niño
 [Dm]Que yo te he en[G]tregado [C]todo mi ca[C7]riño
 [Em]Como en Naza[Am]ret a[F]quella ma[G]ñana
-[Dm]He aquí tu [G]sierva, he a[C]quí tu es[E7]clava.
+[Dm]He aquí tu [G]sierva,
+he a[C]quí tu es[E7]clava.
 `
   },
   {
@@ -11428,39 +11543,45 @@ Y en tus [A]manos nos presentas
     letra: `
 Intro: [Dm] [C] [Bb]
 
-[Dm]Que hubiese pa[Bb]sado si ella [C]hubiese dicho que [F]no, [C]o igno[Dm]rado
-[Bb]O dila[Gm]tado, el a[C]nuncio de tu ángel de [F]amor.
+Que hubiese pa[Dm]sado
+Si [Bb]ella hubiese di[C]cho que [F]no, [C]o igno[Dm]rado
+O di[Bb]latado, el a[Gm]nuncio de tu [C]ángel de a[F]mor.
 [C]En cambio cre[Dm]yó, en tu pa[Dmmaj7]labra [Dm7]
-[Dm6]Y se hizo tu es[Bb]clava, en un [Gm]acto per[Bb]fecto y de [C]fe. [A7]
+Y se [Dm6]hizo tu es[Bb]clava, en un [Gm]acto per[Bb]fecto y de [C]fe. [A7]
 
-[Dm]Y hoy, quiero [Dmmaj7]ser como [Dm7]ella
-[Dm6]Y amarte aunque [Bb]duelan, las es[Gm]pinas y el ca[C]mino de la [F]cruz.
+[A7] [Dm]Y hoy, quiero [Dmmaj7]ser como [Dm7]ella
+Y a[Dm6]marte aunque [Bb]duelan, las es[Gm]pinas y el ca[C]mino de la [F]cruz.
 
-[Bb]Dame la fe se[C]ñor, La fe de Ma[F]ría [C] [Dm]
-[Bb]Para de[C]cirte sí, oh [F]sí, un [C]sí sin me[Dm]didas.
-[Bb]Dame la fe se[C]ñor, la fe de Ma[F]ría [C] [Dm]
-[Bb]Para renun[Cadd2]ciar a [C]mí y entre[F]garte mi [Bb]vida. [C]
+Dame la [Bb]fe Se[C]ñor, la [F]fe de [C]Ma[Dm]ría
+[Bb]Para decirte [C]sí, oh sí, un sí [F]sin me[C]di[Dm]das.
+Dame la [Bb]fe Se[C]ñor, la [F]fe de [C]Ma[Dm]ría
+Para re[Bb]nunciar a [Cadd2]mí y [C]entregarte mi [F]vida. [Bb] [C]
 
-[Dm]Aunque traspa[Bb]saron con una es[C]pada su cora[F]zón
-[C]Y su [Dm]alma lloro, el do[Bb]lor de tus heridas
-[Gm]A los [C]pies del ma[F]dero se quedó.
+Aunque traspa[Dm]saron con una es[Bb]pada su cora[C]zón [F]
+Y su [C]alma llo[Dm]ró, el dolor de tus he[Bb]ridas
+A los [Gm]pies del ma[C]dero se que[F]dó.
 [C]Y hoy ella [Dm]es nuestra [Dmmaj7]reina y se[Dm7]ñora
-[Dm6]Y tú nos incor[Bb]poras a tu e[Gm]terna fami[Bb]lia de a[C]mor. [A7]
+Y [Dm6]tú nos incor[Bb]poras a tu e[Gm]terna fami[Bb]lia de a[C]mor. [A7]
 
-[Dm]Y yo en tu a[Dmmaj7]mor quiero perma[Dm7]necer [Dm6]Postrado a tus [Bb]pies
-[Gm]Es lo [C]único que un [F]día llevaré.
+[A7] [Dm]Y yo en tu a[Dmmaj7]mor quiero perma[Dm7]necer [Dm6]postrado a tus [Bb]pies
+Es lo [Gm]único que un [C]día lle[F]varé.
+
+Dame la [Bb]fe Se[C]ñor, la [F]fe de [C]Ma[Dm]ría
+[Bb]Para decirte [C]sí, oh sí, un sí [F]sin me[C]di[Dm]das.
+Dame la [Bb]fe Se[C]ñor, la [F]fe de [C]Ma[Dm]ría
+Para re[Bb]nunciar a [Cadd2]mí, a mí y entre[F]garte mi [C] [Bb] [F]vida.
 `
   },
   {
     id: 297,
-    titulo: "LETANIAS A LA VIRGEN",
+    titulo: "LETANÍAS A LA VIRGEN",
     autor: "Anónimo",
     categoria: "marianos",
     tonoOriginal: "Dm",
     letra: `
 [Dm]Hoy te digo, cosas bo[A7]nitas,
 Cosas bonitas te digo [Dm]hoy, [D7]
-[Gm]Y te digo con ale[Dm]gría santa maría,
+[Gm]Y te digo con ale[Dm]gría, Santa María,
 [A7]Te digo hoy. [Dm] [D7]
 
 [Gm]Eres María de do[Dm]lores,
@@ -11485,9 +11606,100 @@ Cosas bonitas te digo [Dm]hoy, [D7]
 [A7]Eres un tesoro
 [Dm]Torre de mar[D7]fil,
 [Gm]Eres la Reina del [Dm]Cielo,
-[A7]Y eres el Consuelo torre de Da[Dm]vid.
+[A7]Y eres el Consuelo, Torre de Da[Dm]vid.
+
+[Gm]Eres Reina de Pa[Dm]triarcas,
+[A7]Reina de Profetas,
+[Dm]Madre del Crea[D7]dor,
+[Gm]Vaso precioso de [Dm]Gracia,
+[A7]Madre del consejo, Vaso de Elec[Dm]ción.
+
+[Gm]Eres de Sabidu[Dm]ría,
+[A7]El Trono María, Reina de la Paz,
+[Dm]Eres de Apóstoles [D7]Reina,
+[Gm]Madre de la I[Dm]glesia,
+[A7]Eres Virgi[Dm]nal.
+
+[Gm]Eres causa de Ale[Dm]gría,
+[A7]Contigo María,
+[Dm]Queremos vi[D7]vir,
+[Gm]Eres el Trono de [Dm]Gracia,
+[A7]Y el Alma se sacia si está junto a [Dm]Ti.
+
+[Gm]Eres la Hija del [Dm]Padre,
+[A7]La Madre del Hijo,
+[Dm]Que vino a sal[D7]var,
+[Gm]Y del Espíritu Es[Dm]posa,
+[A7]Virgencita Hermosa, eres mi can[Dm]tar.
 `
   },
+  /*{
+    id: 297,
+    titulo: "LETANÍAS A LA VIRGEN",
+    autor: "Anónimo",
+    categoria: "marianos",
+    tonoOriginal: "D",
+    letra: `
+[D]Hoy te digo, cosas bonitas,
+Cosas bonitas te digo [A7]hoy,
+Y te digo con alegría, Santa María,
+Te digo [D]hoy. [D7]
+
+[G]Eres María de do[D]lores,
+María de las [A7]flores,
+Nos diste el a[D]mor, [D7]
+[G]Eres Arca de la A[D]lianza
+Y eres espe[A7]ranza para el peca[D]dor.
+
+[G]Eres la puerta del [D]cielo,
+Salud del [A7]enfermo,
+Estrella del [D]mar, [D7]
+[G]Eres María Inmacu[D]lada
+Por Dios preservada,
+[A7]Eres sole[D]dad.
+
+[G]Eres Virgen pode[D]rosa,
+Misericor[A7]diosa,
+Eres Virgen [D]Fiel, [D7]
+[G]Eres la Madre admi[D]rable,
+Solo comparable
+[A7]Con el mismo E[D]dén.
+
+[G]Eres la casa de [D]oro,
+Eres un te[A7]soro
+Torre de mar[D]fil, [D7]
+[G]Eres la Reina del [D]Cielo,
+Y eres el Consuelo
+[A7]Torre de Da[D]vid.
+
+[G]Eres Reina de Pa[D]triarcas,
+Reina de Pro[A7]fetas,
+Madre del Crea[D]dor, [D7]
+[G]Vaso precioso de [D]Gracia,
+Madre del consejo,
+[A7]Vaso de Elec[D]ción.
+
+[G]Eres de Sabidu[D]ría,
+El Trono María [A7]Reina de la Paz,
+Eres de Apóstoles [D]Reina, [D7]
+[G]Madre de la I[D]glesia,
+[A7]Eres Virgi[D]nal.
+
+[G]Eres causa de Ale[D]gría,
+Contigo Ma[A7]ría,
+Queremos vi[D]vir, [D7]
+[G]Eres el Trono de [D]Gracia,
+Y el Alma se sacia
+[A7]Si está junto a [D]Ti.
+
+[G]Eres la Hija del [D]Padre,
+La Madre del [A7]Hijo,
+Que vino a sal[D]var, [D7]
+[G]Y del Espíritu Es[D]posa,
+Virgencita Hermosa
+[A7]Eres mi can[D]tar.
+`
+  },*/
   {
     id: 298,
     titulo: "LLENA DE GRACIA",
@@ -11499,26 +11711,40 @@ Intro: [C] [Am] [F] [G]
 
 [C]No existe un cora[Am]zón que ame más
 [C]que aquel que dijo [Am]sí hasta el final,
-[F]no descan[G]só, nunca du[Dm]dó,
-lo hizo todo con [G]fe y con amor.
+no des[F]cansó, nunca du[G]dó,
+lo [Dm]hizo todo con [G]fe y con amor.
 
-[C]Desde el princi[Am]pio reci[F]bió [G]
-[C]la gracia que [Am]viene solo de [G]Dios.
-[C]Con su peque[Am]ñez y su humil[F]dad
-[G]nos muestra el camino a la santi[C]dad.
+[C]Desde el principio reci[Am]bió
+la gracia que [F]viene solo de [G]Dios.
+[C]Con su pequeñez y su humil[Am]dad
+nos [F]muestra el camino a la santi[G]dad.
 
-[F]Madre de [Am]Dios, llena de gracia,
-[Dm]Reina de [G]paz, Consuelo del alma,
-[F]María cuí[C]dame, con tu manto cúbreme,
-[Dm]sé mi puente al cielo, llévame a [G]Dios.
+[C]uhuhu [Am]oohoh [F]uhuhu [G]oohoh
 
-[F]y así como [C]Tú quiero llenarme de su gracia
-[Dm]que se refleje en mi alma
-[G]la alegría de su amor,
+[F]Madre de Dios, [Am]llena de gracia,
+[Dm]Reina de paz, [G]Consuelo del alma,
+[F]María cuídame, [C]con tu manto cúbreme,
+[Dm]sé mi puente al cielo, llé[G]vame a Dios.
+
+y [F]así como Tú [C]quiero llenarme de su gracia
+que se re[Dm]fleje en mi alma
+la a[G]legría de su amor,
 [F]De su a[Am]mor, de su a[Dm]mor. [G]
 
-[C]María cuí[Am]dame, con tu manto cúbreme
-[C]Trasforma mi [Am]corazón, sé mi compa[G]ñía.
+[C] [Am] [F] [G]
+[C]uhuhu [Am]oohoh [F]uhuhu [G]oohoh
+[F]María cuídame, [C]con tu manto cúbreme,
+[Dm]Transforma mi corazón, sé mi compa[G]ñía.
+
+[F]Madre de Dios, [Am]llena de gracia,
+[Dm]Reina de paz, [G]Consuelo del alma,
+[F]María cuídame, [C]con tu manto cúbreme,
+[Dm]sé mi puente al cielo, llé[G]vame a Dios.
+
+y [F]así como Tú [C]quiero llenarme de su gracia
+que se re[Dm]fleje en mi alma
+la a[G]legría de su amor,
+[F]De su a[Am]mor, de su a[Dm]mor. [G]
 `
   },
   {
@@ -11533,7 +11759,7 @@ lo hizo todo con [G]fe y con amor.
 [Em]Blanca y pre[Am]ciosa,
 [D7]Llena de a[G]mor. [C] [D7]
 
-[G]Si, señora [Am]ven a mí,
+[G]Sí, [Am]señora ven a mí,
 [D7]Ven, ven a [G]mí,
 [Em]Cúbreme con tu [Am]manto,
 [D7]Lleno de a[G]mor. [C] [D7] [G]
@@ -11552,23 +11778,31 @@ lo hizo todo con [G]fe y con amor.
     tonoOriginal: "E",
     letra: `
 [E]Proclama mi alma la grandeza de Dios
-[B]Se alegra mi espíritu en Dios mi Salva[C#m]dor
-[A]Porque ha mirado mi humillación.
+Se [B]alegra mi espíritu en Dios mi Salva[C#m]dor
+Porque ha mirado mi humi[A]llación.
 
-[E]Desde ahora me felicita[B]rán todas las generaciones
-[C#m]Porque el Poderoso ha hecho [A]obras grandes por mí
-[E]Su nombre es [B]santo y su misericordia llega
-[C#m]A sus fieles de gene[A]ración en generación.
+[E]Desde ahora me felicitarán todas las genera[B]ciones
+Porque el Señor ha [C#m]hecho obras grandes [A]por mí
+[A]Su nombre es Santo y Su Misericordia [E]llega a sus fieles
+[A]De generación [F#m]en genera[B]ción
+
+[E]PROCLAMA [B]MI [C#m]ALMA LA [A]GRANDEZA DE [E]MI [B] [C#m] [A]
+DIOOOOOOS
+[E]PROCLAMA [B]MI [C#m]ALMA LA [A]GRANDEZA DE [E]MI [B] [C#m] [A]
+DIOOOOOOS
 
 [E]Él hace proezas con su [B]brazo,
-[C#m]Dispersa a los soberbios de [A]corazón,
-[E]Derriba del trono a los pode[B]rosos,
-[C#m]Y enaltece a los hu[A]mildes.
-
-[E]A los hambrientos los colma de [B]bienes,
-[C#m]A los ricos des[A]pide vacíos
+[C#m]Dispersa a los soberbios de [A]corazón.
+[E]Derriba del trono a los pode[B]rosos y enaltece a los hu[C#m]mildes. [A]
+[E]A los hambrientos los colma de [B]bienes, a los ricos des[C#m]pide va[A]cíos.
 [E]Auxilia a Israel acordándose de [B]Su Misericordia
-[C#m]Según lo había prometido a [A]nuestros padres.
+[C#m]Según lo había prometido a [A]nuestros padres en favor de Abraham
+[E]Y su descendencia [B]por siempre. [C#m] [A]
+
+[E]PROCLAMA [B]MI [C#m]ALMA LA [A]GRANDEZA DE [E]MI [B] [C#m] [A]
+DIOOOOOOS
+[E]PROCLAMA [B]MI [C#m]ALMA LA [A]GRANDEZA DE [E]MI [B] [C#m] [A]
+DIOOOOOOS (x2)
 `
   },
   {
@@ -11585,17 +11819,18 @@ Intro: [C] [G] [C] [Dm] [F]
 [C]Estrella...que [G]guía en la tor[Dm]menta y apaga el te[F]mor
 lo llena de su Gracia
 
-[Am]sólo un [Dm]paso debo dar
+[Am]solo un [Dm]paso debo dar
 [Am]si con [Dm]ella quiero estar
 [Am]no me solta[Dm]ré jamás
 [F]con ella al cielo [G]quiero llegar..
 
 {bold}
-[C]de su mano [G]voy hasta la [Dm]puesta de sol Ma[F]ria...
-[C]ella es fiel es[G]trella que guía [Dm]hacia Dios Ma[F]ria...
+[C]de su mano [G]voy hasta la [Dm]puesta de sol Ma[F]ría...
+[C]ella es fiel es[G]trella que guía [Dm]hacia Dios Ma[F]ría...
 [C]su pro[G]mesa regala en [Dm]nombre del Amor Ma[F]ría...
 [Am]que ja[G]más perece[F]rá un hijo de Ma[C]ría... [G]mmm [Dm]tatata… [F]ah
-[C]María . . . . . [G] [Dm] [F]{/bold}
+[C]María . . . . . [G] [Dm] [F]
+{/bold}
 
 [C]ella es la [G]luz que [Dm]guía mi ca[F]mino
 [C]segura es[G]toy que [Dm]siempre está con[F]migo
@@ -11603,25 +11838,53 @@ lo llena de su Gracia
 [C]transforma mi [G]corazón cuida de sus [Dm]hijos los [G]vuelve hacia [C]Dios..
 
 {coro}
-[Am]que ja[G]más perece[F]rá un hijo de Ma[C]ría...
+{bold}
+[C]de su mano [G]voy hasta la [Dm]puesta de sol Ma[F]ría...
+[C]ella es fiel es[G]trella que guía [Dm]hacia Dios Ma[F]ría...
+[C]su pro[G]mesa regala en [Dm]nombre del Amor Ma[F]ría...
+[Am]que ja[G]más perece[F]rá un hijo de Ma[C]ría... [G]mmm [Dm]tatata… [F]ah
+[C]María . . . . . [G] [Dm] [F]
+{/bold}
 `
   },
   {
     id: 302,
-    titulo: "MARIA MIRAME",
-    autor: "Betsaida, boda",
-    categoria: "marianos",
+    titulo: "MARÍA MÍRAME",
+    autor: "Betsaida",
+    categoria: "marianos, boda",
     tonoOriginal: "C",
     letra: `
+{versión 1}
+[G#sus4]María [C]mírame, [G]
+María [Am]mírame, [Em]
+Si tú me [C]miras Él tam[F]bién me mi[Dm7]rará. [Gsus4]
+[G]Madre mía [Am]mírame, [F]
+De la mano [C]llévame, [F]
+Muy cerca de [C]Él que ahí me [Dm7]quiero [G]que[C]dar.
+
+[Gsus4]María [Em]cúbreme con [Dm]tu [Am]manto,
+Que tengo [F]miedo, [G]no sé re[C]zar. [G]
+Que por tus [F]ojos [Em]misericordiosos, [Dm] [Am] [F]
+Tendré la [C]fuerza [G]tendré la [C]paz.
+
+[Gsus4]Madre [Em]consuélame de [Dm]mis [Am]penas,
+Es que no [F]quiero [G]ofenderle [C]más, [G]
+Que por tus [F]ojos [Em]misericordiosos, [Dm] [Am] [F]
+Quiero ir al [C]cielo [G]y verlos [C]ya.
+
+[F]En tus brazos [C]quieroooo,
+[Dm7]Des [G]can [F]saaaaaaaaaar. [C] [G] [C]
+
+{versión 2}
 [C]María míra[G]me,
 [Am]María míra[G]me,
-[C]Si tú me miras [F]Él también me mira[G]ra.
+[C]Si tú me miras [F]Él también me mira[G]rá.
 [Am]Madre mía míra[F]me,
 [C]De la mano lléva[F]me,
-[C]Muy cerca de [G]Él que Ahí me quiero que[C]dar.
+[C]Muy cerca de [G]Él que ahí me quiero que[C]dar.
 
 [Am]María [Dm]cúbreme con tu [Am]manto,
-[F]Que tengo [G]miedo, no se re[C]zar. [C7]
+[F]Que tengo [G]miedo, no sé re[C]zar. [C7]
 [F]Que por tus [G]ojos miseri[C]cordi[Am]osos,
 [F]Tendré la [G]fuerza tendré la [C]paz.
 
@@ -11629,6 +11892,9 @@ lo llena de su Gracia
 [F]Es que no [G]quiero ofen[C]derle [C7]más,
 [F]Que por tus [G]ojos miseri[C]cordi[Am]osos,
 [F]Quiero ir al [G]cielo y verlos [C]ya.
+
+[F]En tus brazos [C]quieroooo,
+[Dm]Des [G]can [F]saaaaaaaaaar. [C] [G] [C]
 `
   },
   {
@@ -11638,18 +11904,29 @@ lo llena de su Gracia
     categoria: "marianos",
     tonoOriginal: "F",
     letra: `
-[F]Tu lo tuviste más [C]cerca que nadie
-[Am]Llevaste en tu vientre al [G]mismo Jesús
-[F]Con Él compar[C]tiste hasta tu sangre
-[Am]que años más tarde derra[G]mó en la Cruz.
+[F]Tú lo tuviste más [C]cerca que nadie
+Llevaste en tu [Am]vientre al mismo Je[G]sús
+Con Él com[F]partiste hasta tu [C]sangre
+que años más tarde de[Am]rramó en la [G]Cruz.
 
-[F]Un sólo cora[C]zón, [G]un solo la[F]tido
-[C]Entre Tú y el Se[G]ñor.
+[F]Un solo cora[C]zón, [G]un solo la[F]tido
+Entre [C]Tú y el Se[G]ñor.
 
-[F]Escuchar tus pa[C]labras [G]es hacer lo que [Am]Él nos diga
-[F]Caminar a tu [C]lado [G]es caminar junto al Señor
+[F]Escuchar tus pa[C]labras
+Es hacer lo que [G]Él nos [Am]diga
+[F]Caminar a tu [C]lado
+Es caminar junto al Se[G]ñor
 [F]Estar cerca [C]tuyo, [G]Madre [Am]mía [Em]
 [F]Es estar más [C]cerca... [G]más cerca de Je[F]sús.
+
+[D] [G]Más cerca [F]de [C]Jesús. [G]
+[F]Más [C]cerca, [G]cerca de Je[Am]sús [Em]
+[F]María, lléva[C]me más cerca de Je[G]sús (x3)
+
+[F]Escuchar tus pa[C]labras
+Es hacer lo que [G]Él nos [Am]diga
+[F]Caminar a tu [C]lado
+Es caminar junto al Se[G]ñor
 `
   },
   {
@@ -11659,15 +11936,15 @@ lo llena de su Gracia
     categoria: "marianos",
     tonoOriginal: "E",
     letra: `
-[E]Mi alma glori[C#m]fica al Se[B7]ñor, mi Dios,
-[C#m]Gozase mi es[G#m]píritu en mi Salva[A]dor.
-[B7]El es mi ale[E]gría, es mi [C#m]plenitud,
-[F#7]El es [B7]todo para [E]mí.
+Mi [E]alma glorifica al Se[C#m]ñor, mi [B7]Dios,
+[C#m]Gózase mi espíritu en mi Salva[G#m]dor.
+[A]Él es mi ale[B7]gría, [E]es mi plenitud, [C#m]
+[F#7]Él es todo [B7]para [E]mí.
 
-[G#7]Ha mi[C#m]rado la bajeza de su esclava,
-[B7]Muy dichosa me di[E]rán todos los pueblos
-[C#7]Porque en mí ha hecho [F#m]grandes maravillas
-[C#m]El que todo [B7]puede, [G#7]cuyo nombre es [C#m]Santo. [B7]
+Ha mi[G#7]rado la bajeza de su es[C#m]clava,
+Muy di[B7]chosa me dirán todos los [E]pueblos
+Porque en [C#7]mí ha hecho grandes mara[F#m]villas
+El que [C#m]todo puede, [B7]cuyo [G#7]nombre es [C#m]Santo. [B7]
 
 [G#7]Su cle[C#m]mencia se derrama por los siglos,
 [B7]Sobre aquellos que le [E]temen y le aman,
@@ -11678,8 +11955,17 @@ lo llena de su Gracia
 [B7]Elevó a los hu[E]mildes y a los pobres,
 [C#7]Los hambrientos se sa[F#m]ciaron con sus bienes,
 [C#m]Y ale[B7]jó de [G#7]sí, vacíos a los [C#m]ricos. [B7]
+
+[G#7]Aco[C#m]gió a Israel, su humilde siervo,
+[B7]Acordándose de su miseri[E]cordia,
+[C#7]Como había prometido a [F#m]nuestros padres,
+[C#m]A Abra[B7]ham y descen[G#7]dencia para [C#m]siempre. [B7]
 `
   },
+// Sección Marianos, parte 3 — draft corregido (sin commit)
+// 2014 nº 14-21 / 2024 nº 25-36 -> ids 305-316 (307, 310, 311 y 314 solo en 2024).
+// El id 1000 "Mi alma glorifica" no está en los PDFs y no entra en este draft.
+// Ver marianos-parte3.md para correcciones y dudas.
   {
     id: 305,
     titulo: "MI VIRGEN BELLA",
@@ -11687,23 +11973,31 @@ lo llena de su Gracia
     categoria: "marianos",
     tonoOriginal: "D",
     letra: `
-[D]Tú eres la Espe[D7]ranza que a nos[Em]otros,
-[A7]En forma de mujer, man[D]dó el Señor,
-[D7]Le pides con pa[Em]ciencia que su enojo,
-[A7]No caiga sobre el mundo peca[D]dor.
+[D]Tú eres la Es[D7]peranza que a nos[Em]otros,
+En [A7]forma de mujer, mandó el Se[D]ñor,
+Le pides con paciencia [D7]que su e[Em]nojo,
+No [A7]caiga sobre el mundo peca[D]dor.
 
 [D]Tan puro es tu a[D7]mor y tan her[Em]moso,
 [A7]que, humildes, nos pos[D]tramos a tus pies.
 [D7]No me atrevo a mi[Em]rarte a los ojos,
 [A7]indigna que me siento ante tu [D]ser.
 
-[D7]Como qui[Em]siera, ¡ayy!, mi Virgen [A7]Bella,
-[D7]Que mi ca[Em]riño se convir[G]tiera en una o[A7]frenda,
-[D]y así entre[A7]garte lo [D]mejor de [Bm]mí.
+Co[D7]mo qui[Em]siera, ¡ayy!, [A7]_mi Virgen [D]Bella,
+Que [D7]mi [Em]cariño se convir[G]tiera en una o[A7]frenda,
+Y así entre[D]gártelo.
+[D7]Reina del [Em]cielo, [A7]_ la más a[D]mable,
+[D7]Como un lu[Em]cero maravillo[G]so
+Que siempre es[A7]tá...Cui[D]dándonos.
+
+[D]Hoy ante tu al[D7]tar, y en tu pre[Em]sencia,
+[A7]Te quiero regalar mi cora[D]zón.
+Va lleno de [D7]oraciones y pro[Em]mesas,
+[A7]Para que se lo entregues al Se[D]ñor.
 
 [D7]Tú eres la espe[Em]ranza de mi [A7]pueblo,
 [D]pues México esco[D7]giste para [Em]ser,
-[A7]Lugar en que los pobre tú pu[D]dieras
+[A7]Lugar en que los pobres tú pu[D]dieras
 [A7]Tu amor y bendi[D]ciones conce[Bm]der.
 `
   },
@@ -11714,12 +12008,12 @@ lo llena de su Gracia
     categoria: "marianos",
     tonoOriginal: "D",
     letra: `
-[D]¡OH Ma[G]ría, Madre mía!
-[D]¡OH con[A]suelo del mor[D]tal!
-[A]Amparadme y guiadme,
-[G]A la [D]patria celestial,
-[A]Amparadme y guiadme,
-[G]A la [D]patria celestial.
+¡OH Ma[D]ría, Madre m[G]ía!
+¡OH con[D]suelo del mor[A]tal!
+Ampar[D]adme y gui[A]adme,
+A la [G]patria celesti[D]al,
+Amparadme y gui[A]adme,
+A la [G]patria celesti[D]al.
 
 [D]Con el [G]ángel de Ma[D]ría,
 [A]Las gran[D]dezas cele[A]brad,
@@ -11744,20 +12038,28 @@ Pues tu nombre luz de[G]rrama,
     categoria: "marianos",
     tonoOriginal: "G",
     letra: `
-[G]Quiero decirte Padre en Ai[E]mara
-[C]Quiero can[A]tarte Padre en Arau[C]cano [A]
-[G]Quiero mostrarte Padre mi Ota[E]valo
-[C]Quiero darte las gracias por mi amer[D]india
+Quiero [G]decirte Padre en [E]Aimara
+Quiero [C]cantarte [A]Padre en [C]Arau[A]cano
+Quiero [G]mostrarte Padre mi [E]Otavalo
+Quiero [C]darte las gracias por mi [D]amerindia
 
-[G]Quiero decirte fuerte que te amo en [E]Quechua
-[C]Quiero sem[A]brar tu reino con trigo [C]Maya [A]
-[G]Quiero darte mi vida como Az[E]teca
-[C]Quiero adornar tu frente con oro [D]Inca
+Quiero [G]decirte fuerte que te amo en [E]Quechua
+Quiero [C]sembrar tu [A]reino con trigo [C]Maya [A]
+Quiero [G]darte mi vida como [E]Azteca
+Quiero [C]adornar tu frente con oro [D]Inca
 
-[G]Mi Padre en tu cora[Em7]zón en[E]cuentro
-[C]mi sinto[A]nía, mi sinto[D]nía
-[G]Y puedo consa[Em7]grar ahora a mi [E]pueblo
-[C]Todo a Ma[A]ría, [G]todo [D]a Ma[G]ría
+Mi [G]Padre en tu [Em7]corazón [E]encuentro
+[C]mi sintonía, [A]mi sinto[D]nía
+Y [G]puedo consagrar [Em7]ahora a mi [E]pueblo
+[C]Todo a [A]María, [G]todo [D]a Ma[G]ría
+
+Quiero [G]decirte Padre en [E]Guaraní
+Quiero [C]nombrarte [A]Padre con mi alma [C]Shuara [A]
+Quiero [G]mostrarte Padre sierra y [E]mares
+Quiero [C]darte las gracias por mi [D]amerindia
+Quiero [G]decirte fuerte que te amo en [E]quechua…
+
+Mi [G]padre en tu [Em7]corazón [E]encuentro… (x2)
 `
   },
   {
@@ -11767,25 +12069,31 @@ Pues tu nombre luz de[G]rrama,
     categoria: "marianos",
     tonoOriginal: "G",
     letra: `
-[G]Quién se[G7]rá la mu[C]jer que a tantos inspi[G]ró,
+Quién se[G]rá la mu[G7]jer que a [C]tantos inspi[G]ró,
 [C]Poemas [A7]bellos de a[D7]mor.
-[C]Le rinden ho[B7]nor la [Em]música, la [G]luz,
-[C]El mármol, la pa[A7]labra y el co[D7]lor.
+Le [C]rinden ho[B7]nor la [Em]música, la [G]luz,
+El [C]mármol, la pa[A7]labra y el co[D7]lor.
 
-[G]Quién se[G7]rá la mu[C]jer que el rey y el labra[G]dor,
+Quién se[G]rá la mu[G7]jer que el [C]rey y el labra[G]dor,
 [C]Invocan [A7]en su do[D7]lor;
-[C]El sabio, el igno[B7]rante, el [Em]pobre y el se[G]ñor,
-[C]El santo al i[A7]gual que el peca[D7]dor.
+El [C]sabio, el igno[B7]rante, el [Em]pobre y el se[G]ñor,
+El [C]santo al i[A7]gual que el peca[D7]dor.
 
-[G]Ma[G7]ría es esa mu[C]jer,
-[D7]Que desde siempre el Señor se prepa[G]ró,
-[G]Para na[G7]cer como una [C]flor,
-[D7]En el jardín que a Dios enamo[G]ró. (x2)
+María [G]es [G7]esa mu[C]jer,
+Que desde [D7]siempre el Señor se prepa[G]ró,
 
-[G]Quién se[G7]rá la mu[C]jer radiante como el [G]sol,
+Para na[G]cer co[G7]mo una [C]flor,
+En el jar[D7]dín que a Dios enamo[G]ró. (x2)
+
+Quién se[G]rá la mu[G7]jer ra[C]diante como el [G]sol,
 [C]Vestida [A7]de resplan[D7]dor,
-[C]La luna a sus [B7]pies, el [Em]cielo en derre[G]dor,
-[C]Y angeles can[A7]tándole su a[D7]mor.
+La [C]luna a sus [B7]pies, el [Em]cielo en derre[G]dor,
+Y [C]ángeles can[A7]tándole su a[D7]mor.
+
+Quién se[G]rá la mu[G7]jer hu[C]milde que vi[G]vió,
+[C]En un pe[A7]queño ta[D7]ller,
+A[C]mando sin mi[B7]lagro, vi[Em]viendo de su [G]Fe,
+La es[C]posa siempre a[A7]legre de Jo[D7]sé.
 `
   },
   {
@@ -11796,12 +12104,12 @@ Pues tu nombre luz de[G]rrama,
     tonoOriginal: "D",
     letra: `
 [D]Buenas noches paloma blanca,
-[A]Hoy te vengo a salu[D]dar,
-[D]Contem[G]plando la belleza de tu
+Hoy te [A]vengo a salu[D]dar,
+Contem[G]plando la be[D]lleza de tu
 [A]Rostro celes[D]tial.
 
 [D]Dulce amor de mis a[A]mores,
-No des[D]precie mi cantar,
+No des[D]precies mi cantar,
 [D]Y mira [G]desde tu trono,
 [A]Mi aflicción me hace llo[D]rar.
 
@@ -11814,32 +12122,35 @@ Si me a[D]gobia algún pesar,
 Madre de [D]Dios inmortal,
 [D]No me [G]dejes padeciendo,
 [A]Un tormento sin i[D]gual.
+
+[D]Tu cuerpo bello y gracioso,
+Tu dul[A]císimo mi[D]rar,
+Me llevan [G]hacia tu [D]trono,
+[A]Para tus plantas be[D]sar.
 `
   },
-   {
+  {
     id: 310,
     titulo: "SALVE REGINA",
     autor: "Anónimo",
     categoria: "marianos",
     tonoOriginal: "G",
     letra: `
-[G]Saaaaal[D]ve Re[C]gina, [Bm]Madre de [Am]miseri[G]cordia
-[D]Vida y dul[C]zura, esperanza [G]nuestra, Salve. (x2)
+[G]Saaaaal[D]ve Re[C]gina, [Bm]Madre [Am]de [G]misericordia
+Vida y [D]dulzura, [C]esperanza nuestra, [G]Salve (x2)
 
-[D]Salve Regina.
+Salve [D]Regina
 [G]A ti lla[Am]mamos los deste[D]rrados hijos de [G]Eva
-[Bm]A ti suspi[C]ramos y lloramos
-[Am]En este valle de [D]lagrimas.
+A ti suspi[Bm]ramos y [C]lloramos
+[Am]En este valle de [D]lágrimas
+Abo[G]gada [Am]nuestra vuelve a [D]nosotros tus [G]ojos
+Muéstranos tras este [Bm]destierro el [C]fruto
+[Bm]De [Am]tu vientre [D]Jesús
+[G]Saaaaal[D]ve Re[C]gina, [Bm]Madre, [A7]de [G]misericordia
+Oh cle[D]mente, oh [C]pía, oh [G]dulce Virgen María
 
-[G]Abogada [Am]nuestra vuelve a no[D]sotros tus [G]ojos
-[Bm]Muéstranos tras [C]este destierro el [Bm]fruto
-[Am]De tu [D]vientre Jesús.
-
-[G]Saaaaal[D]ve Re[C]gina, [Bm]Madre, [A7]de miseri[G]cordia
-[D]Oh cle[C]mente, oh [G]pía, oh dulce Virgen María.
-
-[D]Salve Regina.
-[G]Salve Re[D]gina, [C]Saaa[Bm]aaaa[Am]aaaaaa[G]lve.
+Salve [D]Regina
+[G]Salve [D]Regina, [C]Saaa[Bm]aaaa[Am]aaaaaa[G]lve
 `
   },
   {
@@ -11847,20 +12158,52 @@ Madre de [D]Dios inmortal,
     titulo: "SANTA GEMMA",
     autor: "Anónimo",
     categoria: "marianos",
-    tonoOriginal: "Bm",
+    tonoOriginal: "Bm (capo 1)",
     letra: `
 Intro: [Bm] [A] [D] [G]
 
-[Bm]Parecía que cada ma[A]ñana
-[D]Su corazón se prepa[G]raba
-[Bm]A recibirte en la eucaris[A]tía
-[D]Con un amor que no se aca[G]baba.
+[Bm]Parecía que cada [A]mañana
+Su [D]corazón se [G]preparaba
+[Bm]No importaba la [A]condición
+Pues [D]sabía quien la [G]esperaba
 
-[G]Muéstra[A]me a Jesús
-[D]Oh prin[A]cesa, santa [G]Gemma
-[G]Como [A]puedo supor[D]tar
-[D]Cada sufri[A]miento, en cada [G]día
-[A]Para poderlo conso[Bm]lar.
+[A]A pesar de lo que [G]sufría
+[D]Entendía muy bien la [A]misión
+[A]En su mirada estaba la [G]herida
+[D]De aquel que murió en la [A]cruz
+
+[D]Oh princesa, [A]santa Gemma
+[G]Enséñame a [A]amar la cruz
+[D]Oh princesa, [A]santa Gemma
+[G]Muéstrame a [A]Jesús
+[D]Oh princesa, [A]santa Gemma
+[G]Como puedo [A]soportar
+[D]Cada sufrimiento, en [A]cada día
+[G]Para poderlo [A]consolar
+
+[D]Ahhh [A] [G] [A]
+
+Las espinas y clavos agradaban su corazón
+Aprender antes a sufrir
+El sufrir te enseñará a amar
+
+[A]A pesar de lo que [G]sufría
+[D]Entendía muy bien la [A]misión
+[A]En su mirada estaba la [G]herida
+[D]De aquel que murió en la [A]cruz
+
+[D]Oh princesa, [A]santa Gemma
+[G]Enséñame a [A]amar la cruz
+[D]Oh princesa, [A]santa Gemma
+[G]Muéstrame a [A]Jesús
+[D]Oh princesa, [A]santa Gemma
+[G]Que quisiste ser la hija del [A]dolor
+[D]Oh, princesa, [A]santa Gemma
+[G]Como puedo [A]soportar
+[D]Cada sufrimiento, en [A]cada día
+[G]Para poderlo [A]consolar
+
+[D]Ahhh [A] [G] [A]
 
 [Bm]Y mientras ella se humi[A]llaba
 [D]Tu amor en ella se desbor[G]daba
@@ -11875,20 +12218,20 @@ Intro: [Bm] [A] [D] [G]
     categoria: "marianos",
     tonoOriginal: "D",
     letra: `
-[D]Mientras re[G]corres la [D]vi-da,
+[D]Mientras recorres la [G]vi-[D]da,
 [G]Tú nunca [A]solo es[D]tás,
 [G]Contigo por el ca[D]mi-[Bm]no,
 [G]Santa Ma[A]ría [D]va.
 
-[G]Ven con no[D]sotros a [Bm]cami-nar,
-[A]Santa Ma[D]ría ven. (x2)
+[G]Ven con nosotros a ca[D]mi-[Bm]nar,
+[A]Santa María [D]ven. (x2)
 
-[D]Aunque te [G]digan al[D]gunos,
+[D]Aunque te digan al[G]gu-[D]nos,
 [G]Que nada [A]puedes cam[D]biar,
 [G]Lucha por un mundo [D]nue[Bm]vo,
 [G]Lucha [A]por la ver[D]dad.
 
-[D]Si por el [G]mundo los [D]hombres,
+[D]Si por el mundo los [G]hom-[D]bres,
 [G]Sin cono[A]cerse [D]van,
 [G]No niegues nunca tu [D]ma[Bm]no,
 [G]Al que con[A]tigo es[D]tá.
@@ -11901,14 +12244,14 @@ Intro: [Bm] [A] [D] [G]
     categoria: "marianos",
     tonoOriginal: "G",
     letra: `
-[G]Sea ben[C]dito y ala[G]bado por [D]toda la eter[Em]nidad, [D] [G]
-Del di[C]vino sacra[G]mento, sacrosan[D]to del al[Em]tar. [D] [G]
+Sea [G]bendito y [C]ala[G]bado [D]por [Em]toda la [D]eterni[G]dad,
+Del [G]divino [C]sacra[G]mento, [D]sacro[Em]santo [D]del al[G]tar.
 
-[G]Y ma[C]ría conce[G]bida sin pe[D]cado origi[Em]nal, [D] [G]
-Desde a[C]quel primer ins[G]tante de su [D]ser natu[Em]ral. [D] [G]
+Y Ma[G]ría [C]conce[G]bida [D]sin pe[Em]cado origi[D]nal[G],
+Desde a[G]quel [C]primer ins[G]tante [D]de su [Em]ser natu[D]ral[G].
 
-[G]Amén Je[C]sús y Ma[G]ría, Je[D]sús, María y Jo[Em]sé, [D] [G]
-Así [C]sea por los [G]siglos y de los [D]siglos A[Em]mén. [D] [G]
+Amén Je[G]sús [C]y Ma[G]ría, [D]Jesús, [Em]María [D]y Jo[G]sé,
+Así [G]sea [C]por los [G]siglos [D]y de [Em]los [D]siglos A[G]mén.
 `
   },
   {
@@ -11920,51 +12263,68 @@ Así [C]sea por los [G]siglos y de los [D]siglos A[Em]mén. [D] [G]
     letra: `
 Intro: [Db] [Gb] [Db] [Gb]
 
-[Db]Traigo una rosa [Db/F]blanca para Ma[Gb]ría,
-[Ab]para Ma[Db]ría, para Ma[Ab7]ría.
-[Db]Es una rosa [Db/F]suave y sin es[Gb]pinas,
-[Ab]y sin es[Db]pinas y sin es[Ab7]pinas
+[Db]Traigo una rosa [Db/F]blanca para [Gb]María,
+[Ab]para [Db]María, para [Ab7]María.
+[Db]Es una rosa [Db/F]suave y sin [Gb]espinas,
+[Ab]y sin [Db]espinas y sin [Ab7]espinas
 
-[Gb]porque el pe[Ab]cado no ha cono[Fm7]cido, [Bbm]
-[Gb]porque sin [Ab]mancha ella ha vi[Db]vido, [Db7]
-[Gb]por su pu[Ab]reza, su ser mater[Fm7]nal, [Bbm]
-[Gb]por su dul[Ab]zura y su santi[Db]dad. (x2)
+porque el pe[Gb]cado no ha co[Ab]nocido,
+porque sin [Fm7]mancha ella ha [Bbm]vivido,
+por su pu[Gb]reza, su ser mater[Ab]nal,
+por su [Db]dulzura y su [Db7]santidad; (x2)
 
-[Db]Traigo una rosa [Db/F]roja para Ma[Gb]ría,
-[Ab]para Ma[Db]ría, para Ma[Ab7]ría.
-Como ella [Db/F]quiero darle [Gb]toda mi vida,
+[Db]Traigo una rosa [Db/F]roja para [Gb]María,
+[Ab]para [Db]María, para [Ab7]María.
+[Db]Como ella [Db/F]quiero darle [Gb]toda mi vida,
+[Ab]toda mi [Db]vida, toda mi [Ab7]vida
+
+porque al mi[Gb]rar a su hijo en la [Ab]Cruz
+su cora[Fm7]zón traspasado que[Bbm]dó
+y aquella he[Gb]rida se transfor[Ab]mó
+en el ca[Db]mino más grande de a[Db7]mor; (x2)
+
+[Db]Traigo una rosa [Db/F]blanca para [Gb]María,
+[Ab]para [Db]María, para [Ab7]María.
+[Db]Como ella [Db/F]quiero darle [Gb]toda mi vida,
 [Ab]toda mi [Db]vida, toda mi [Ab7]vida.
-
-[Gb]porque al mi[Ab]rar a su hijo en la [Fm7]Cruz [Bbm]
-[Gb]su cora[Ab]zón traspa[Db]sado quedó [Db7]
-[Gb]y aquella he[Ab]rida se transfor[Fm7]mó [Bbm]
-[Gb]en el ca[Ab]mino más grande de [Db]amor. (x2)
 `
   },
   {
     id: 315,
-    titulo: "UNA VEZ MÁS",
+    titulo: "Y UNA VEZ MÁS",
     autor: "Anónimo",
     categoria: "marianos",
     tonoOriginal: "Em",
     letra: `
-[Em]Quizás no soy, [D]quien quise ser,
-[G]pero ahora soy, [Em]quien tú dejas de ser.
-[Am]Las gracias te doy, madre por tanto amor,
-[B7]por lo que soy, [Em]y por lo que seré.
+Quizá no [Em]soy, (Quizá no [D]soy)
+Quien quise [G]ser, (Quien quise [Em]ser)
+Pero ahora [Am]soy, (Pero ahora [B7]soy)
+Quien tú dejas de [Em]ser.
+Las gracias te [Em]doy, (Las gracias te [D]doy)
+Madre por tanto a[G]mor, (Madre por tanto a[Em]mor)
+Por lo que [Am]soy, (Por lo que [B7]soy)
+Y por lo que se[Em]ré.
 
-[Em]Madre te pido hoy, por toda la niñez,
-[D]por la juventud, [G]y por la vejez.
-[Em]Y una vez más [C]madre te voy a pedir,
-[D]que por favor tú [G]nunca nos desampares,
-[Em]y nos cubras de [C]amor con tu manto por favor,
-[D]y ruegues por no[G]sotros a nuestro padre.
-[B7]Oh gracias [Em]madre.
+Madre te pido [Em]hoy, (Madre te pido [D]hoy)
+Por toda la ni[G]ñez, (Por toda la ni[Em]ñez)
+Por la juven[Am]tud, (Por la juven[B7]tud)
+Y por la ve[Em]jez.
 
-[Em]Te dedico hoy, una dulce oración,
-[D]de mi cantar, [G]y mi corazón.
-[Em]Oh madre de bon[D]dad, sé que me escucharas,
-[G]y a la inmensi[B7]dad, te apia[Em]daras.
+Y [Em]una vez más madre te [C]voy a pedir,
+Que por [D]favor tú nunca nos de[G]sampares,
+Y nos [Em]cubras de amor con tu [C]manto por favor,
+Y [D]ruegues por nosotros a [G]nuestro padre,
+Oh [B7]gracias [Em]madre.
+
+Te dedico [Em]hoy, (Te dedico [D]hoy)
+Una dulce ora[G]ción, (Una dulce ora[Em]ción)
+De mi can[Am]tar, (De mi can[B7]tar)
+Y mi cora[Em]zón.
+
+Oh madre de bon[Em]dad, (Oh madre de bon[D]dad)
+Sé que me escucha[G]rás, (Sé que me escucha[Em]rás)
+Y a la inmensi[Am]dad, (Y a la inmensi[B7]dad)
+Te apiada[Em]rás.
 `
   },
   {
@@ -11975,13 +12335,13 @@ Como ella [Db/F]quiero darle [Gb]toda mi vida,
     tonoOriginal: "A",
     letra: `
 [A]Yo le quiero can[D]tar,
-[A]A la Virgen Ma[E]ría, una canción. (x2)
+A la Virgen [A]María, una can[E]ción. (x2)
 
 [D]Canta, canta, [A]canta, canta,
 [E]Cántale una can[A]ción, a Ma[A7]ría. (x2)
 
-[A]Tú le quieres can[D]tar...
-[A]Todos le quieren can[E]tar...
+[A]Tú le quieres can[D]tar…
+[A]Todos le quieren can[E]tar…
 `
   },
    {
