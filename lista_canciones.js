@@ -3013,6 +3013,58 @@ El vino del dolor y de nuestra alegría,
 El vino que es la fuerza en nuestro diario caminar.
 `
   },
+  {
+  id: 999,
+  titulo: "Pan y vino (Pão e vinho)",
+  autor: "Ministério Amor e Adoração",
+  categoria: "ofertorio",
+  tonoOriginal: "A",
+  linkYoutube: "https://www.youtube.com/watch?v=m_piMLNVbVE&t=3s",
+  letra: `
+  {Intro} [D9] [C#m7] [Bm7]
+{Tab - Intro}
+[D9] [C#m7] [E7(4/9)]
+{E|--5------7/9---4-----------7-------------| 
+B|--5---7---7/9---5-----------7-------------| 
+G|--7-7-----------4---6h7/9---7-------------| 
+D|--0-------------6---7--/9---7-------------| 
+A|----------------4-------------------------| 
+E|------------------------------------------|}
+
+{Primera Parte}
+Pan y[A9] vino te pres[E/G#]entamos en este altar
+una seña[C#m7]l que Tu acep[D9]tas nuestra of[C#m7]erta
+Todo lo que [Bm7]somos dej[Bm7/A]amos aqu[E]í {2x}
+
+{coro}{bold}
+[A/C#]Es un milagro que se [A/C#]hará
+El pan y el [D9]vino en [F°]cuerpo y [F#m7]sangre
+Se transf[Bm]ormarán[E]
+
+[A/C#]No hay [D9]límites para el [A/C#]amor
+Transfó[D9]rmame también mi [F#m7]vida
+Mi Seño[Bm7]r, 
+es T[E]uyo ese milagro de am[A4]or[A9]{/bold}
+
+{Segunda Parte - sube a Ré}
+Pan y v[D9]ino te presen[A]tamos en este a[B#m7]ltar
+una seña[F#m7]l que Tu acep[G9]tas nuestra of[F#m7]erta
+Todo lo que [Em7]somos dejamos aquí[A] {2x}
+
+{coro}{bold}
+[D/C#]Es un mil[G9]agro que se h[F#m7]ará
+El pan y el[G9] vino en cuerpo y[B#m7] sangre
+Se transf[Em7]ormarán    [A]
+
+[D/C#]No hay [G9]límites para el [F#m7]amor
+Transfór[G9]mame también mi v[B#m7]ida
+Mi Seño[Em7]r, 
+es T[A]uyo ese milagro de am[D9]or[Bm7] [Em7]{/bold}
+
+{Final}
+es [A]Tuyo ese milagro de a[D9]mor [Bm7]     [Em7]
+es [A]Tuyo ese milagro de a[D9]mor`
+},
   // --- SECCIÓN: CANTOS DE SANTO No terminado---
   {
     id: 88,
@@ -13067,26 +13119,26 @@ cuenta conmigo, nunca callaré.”
 [E]JESÚS VIVE, NO TE ABANDO[Eadd9/G#]NARÁ
 [C#m7]NUNCA DEJA[Bsus4]REMOS DE A[Asus2]MAR. (x4)
 
-Português:
+{Português-Jessica/Walace}
 Todos vão ouvir a nossa voz,
 Levantemos os braços, há pressa no ar.
 Jesus vive e não nos deixa sós:
 Não mais deixaremos de amar.
 
-English:
+{English-Andrea/Lissie}
 Every nation will hear our voice
 (As we) shout out His praise
 There's a thrill in the air
 (With the) Risen Christ now always by our side
 His merciful love we now share
 
-Français:
-Nous acclamons le Seigneur Vivant !
+{Français-Walace}
+Nous acclamons le Seigneur Vivant!
 Nous portons au monde le Fils du Très Haut,
 Oui, son Règne est au milieu de nous
 Et nous annonçons son amour.
 
-Italiano:
+{Italiano-Oliver}
 E la nostra voce correrà!
 Alziamo le braccia, in fretta si va.
 Con Gesù non siamo soli mai.
@@ -13100,85 +13152,85 @@ Mai più smetteremo di amar.
     categoria: "jmj, final",
     tonoOriginal: "C",
     letra:  `
-  [KR]
+  {KR}
 동쪽에 떠오른
 빛을 따라온 너와 나
 
 잠들던 마음을 깨워
 걸어가기 시작하네
 
-[EN]
+{EN}
 ‘Till the world’s farthest end
 The Lord remains by our side
 
 Whenever our weary footsteps fall
 The Word of Love brings grace to all
 
-[KR]
+{KR}
 '너희는 세상의 빛이다'
 서로의 길을 비추어라
 
-[EN]
+{EN}
 Through the fear, darkness, our trembling way
 We shall carry hope
 
-And now, [KR] '용기를 내어라
+And now, {KR} '용기를 내어라
 내가 세상을 이겼다'
 
-[LAT] Confidite ego vici mundum.
+{LAT} Confidite ego vici mundum.
 
-[IT] Si compia in me
-[FR] Ainsi soit-il
-[ES] Que así sea
-[PT] Assim seja
+{IT} Si compia in me
+{FR} Ainsi soit-il
+{ES} Que así sea
+{PT} Assim seja
 
-[IT]
+{IT}
 Lungo un nuovo cammin
 La mia preghiera sale a te
 
 Dalla mia delusione
 mi chiami a te, risponderò
 
-[ES]
+{ES}
 Aun si la noche acecha
 En nosotros presente estás
 
 Cuando la tristeza queda
 Tu palabra siembra esperanza
 
-[KR]
+{KR}
 '너희는 세상의 빛이다'
 서로의 길을 비추어라
 
-[EN]
+{EN}
 Through the fear, darkness, our trembling way
 We shall carry hope
 
-And now, [KR] '용기를 내어라
+And now, {KR} '용기를 내어라
 내가 세상을 이겼다'
 
-[LAT] Confidite ego vici mundum.
+{LAT} Confidite ego vici mundum.
 
-[KR]
+{KR}
 이뤄지소서.
 
 '너희는 세상의 빛이다'
 서로의 길을 비추어라
 
-[EN]
+{EN}
 Through the fear, darkness, our trembling way
 We shall carry hope
 
-And now, [KR] '용기를 내어라
+And now, {KR} '용기를 내어라
 내가 세상을 이겼다'
 
-[LAT] Confidite ego vici mundum.
+{LAT} Confidite ego vici mundum.
 
-[IT] Si compia in me
-[FR] Ainsi soit-il
-[ES] Que así sea
-[PT] Assim seja
-[KR]이뤄지소서.`
+{IT} Si compia in me
+{FR} Ainsi soit-il
+{ES} Que así sea
+{PT} Assim seja
+{KR}이뤄지소서.`
 },
 
     // --- SECCIÓN: CANTOS para boda ---
