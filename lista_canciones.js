@@ -3879,6 +3879,7 @@ Toma [Em]todo y [A]¡repártelo, [D]Señor! [A]
 [G]Toma mi [A]pasado, mi [F]presente y mi [Bm]futuro
 ¡Todo [G]cuanto tengo [A]tómalo! [D]
 ¡Todo [G]cuanto tengo [A]tómalo! [D]
+{solo Melisa}
 [D]Aquí hay un mu[A]chacho
 `
   },
@@ -8107,10 +8108,13 @@ ven y [C]quédate, Señor.
 te [D]rindo hoy mi ser y mi cora[G]zón.
 No hay [Bm]lugar me[A]jor que [G9]ha tus [D]pies, Señor,
 [D]en ti encuentro paz, encuentro a[A]mor.
+{coro}
 {bold}
 Recibe mi co[Bm]razón, Je[G]sús, mi [D]buen pas[A]tor,
 recibe mi o[Bm]ración, te [G]entrego [D]hoy mi cora[A]zón.
 {/bold}
+{da capo}
+{coro 3x}
 En la [D]intimidad de tu pre[G9]sencia.
 `
   },// --- revisado até aqui ---
