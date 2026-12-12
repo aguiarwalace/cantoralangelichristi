@@ -2,7 +2,7 @@ const canciones = [
 /*Categorías siempre en minúsculas y sin acentos, para facilitar la búsqueda. 
 Ejemplo: entrada, piedad, aspersion, gloria, aleluya, ofrendas, ofertorio, santo, doxologia, padrenuestro, cordero, comunion, reflexion, salida, adoracion, espiritusanto, mariano, navidad, alabanza, pasion, boda, angelichristi, jmj.*/
 
-// --- SECCIÓN: CANTOS DE ENTRADA status: terminado ---
+// --- SECCIÓN: CANTOS DE ENTRADA status: terminado. Revisado por Muse en 08/12/2026 ---
   {
     id: 0,
     titulo: "Esquema no asignado",
@@ -712,7 +712,7 @@ Ho[C]sanna
   letra: "(Música instrumental)"
 },
 
-  // --- SECCIÓN: CANTOS DE PIEDAD (status: verificar los no litúrgicos y comentarlos) ---
+  // --- SECCIÓN: CANTOS DE PIEDAD (status: verificar los no litúrgicos y comentarlos). Revisado por Muse en 08/12/2026 ---
   {
     id: 24,
     titulo: "PIEDAD 1",
@@ -984,7 +984,7 @@ Cristo, ten piedad de nosotros.
 [Dm]Kyrie eleison, [A7]Kyrie eleison, [Dm]Kyrie eleison.`
 },
 
-  // --- SECCIÓN: CANTOS DE GLORIA status: agregar gloria shalom ressuscitou---
+  // --- SECCIÓN: CANTOS DE GLORIA status: agregar gloria shalom ressuscitou. Revisado por Muse en 08/12/2026 ---
    /*{
     id: 37,
     titulo: "GLORIA 1",
@@ -2063,7 +2063,7 @@ Grandioso en prodigios, autor de maravillas?
 `
   },
   
-  // --- SECCIÓN: CANTOS DE ALELUYA ---
+  // --- SECCIÓN: CANTOS DE ALELUYA. Revisado por Muse en 08/12/2026 ---
   {
     id: 46,
     titulo: "1. ALELUYA (BUSCA PRIMERO)",
@@ -2408,7 +2408,7 @@ Alel[G]u[A]u[Bm]ya, Alel[G]u[A]u[Bm]ya.
 [C]Creo, [G]Señor, pero [D7]aumenta mi [G]fe.
 `
 },
-  // --- SECCIÓN: CANTOS DE OFRENDAS ---
+  // --- SECCIÓN: CANTOS DE OFRENDAS. Revisado por Muse en 09/12/2026 ---
   {
     id: 66,
     titulo: "ALFARERO",
@@ -2566,7 +2566,7 @@ Veo tu grandeza y mi pequeñez,
 `
   },
 
-  // --- SECCIÓN: CANTOS DE OFERTORIO ---
+  // --- SECCIÓN: CANTOS DE OFERTORIO. Revisado por Muse en 09/12/2026 ---
   {
     id: 72,
     titulo: "A TI SEÑOR",
@@ -3013,7 +3013,7 @@ El vino del dolor y de nuestra alegría,
 El vino que es la fuerza en nuestro diario caminar.
 `
   },
-  // --- SECCIÓN: CANTOS DE SANTO No terminado---
+  // --- SECCIÓN: CANTOS DE SANTO No terminado. Revisado por Muse en 09/12/2026 ---
   {
     id: 88,
     titulo: "SANTO 1",
@@ -3425,7 +3425,7 @@ Padre nuestro, padre nuestro,
 Libranos, de todo mal.`
   },
    
-    // --- SECCIÓN: CANTOS DE Cordero id 116 a 131 ---
+    // --- SECCIÓN: CANTOS DE Cordero id 116 a 131. Revisado por Muse en 09/12/2026 ---
      {
     id: 116,
     titulo: "CORDERO 1",
@@ -3750,7 +3750,7 @@ D[A]ona nobis p[Em]acem, d[F#m]ona nobis p[B/D#]acem. P[C#/F]ace [F#]em
 `
   },
 
-    // --- SECCIÓN: CANTOS DE Comunión ---
+    // --- SECCIÓN: CANTOS DE Comunión. Revisado por Muse en 09/12/2026 ---
   {
     id: 132,
     titulo: "ALMA DE CRISTO",
@@ -4775,7 +4775,7 @@ adoran su poder,
 [G]la dicha de gustar
 [D]el pan del cielo, hecho man[A7]jar. [D]`,
   },
-    // --- SECCIÓN: CANTOS DE Reflexión ---
+    // --- SECCIÓN: CANTOS DE Reflexión. Revisado por Muse en 12/12/2026 ---
   {
     id: 175,
     titulo: "ALIANZA DE AMOR",
@@ -6701,7 +6701,7 @@ y en Él perma[A]nece.{/bold}
 [D] [A]`
 },
 
-    // --- SECCIÓN: CANTOS DE Adoración ---
+    // --- SECCIÓN: CANTOS DE Adoración. Revisado por Muse en 12/12/2026 ---
 {
     id: 337,
     titulo: "AL CONTEMPLARTE EN LA CRUZ",
@@ -9411,7 +9411,7 @@ Profundos por las almas
 {3x}
 `
 },
-    // --- SECCIÓN: CANTOS DE Salida ---
+    // --- SECCIÓN: CANTOS DE Salida. Revisado por Muse en 12/12/2026 ---
   {
     id: 230,
     titulo: "ÁNGELES DE DIOS",
