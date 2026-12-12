@@ -12416,7 +12416,7 @@ míranos [Dm]Madre y es[E]cucha el
 clamor que [A]tanto anhelo.
 `
   },
-    // --- SECCIÓN: CANTOS DE Adviento, Navidad y Villancicos ---
+    // --- SECCIÓN: CANTOS DE Adviento, Navidad y Villancicos. Revisado por Muse en 12/12/2026 ---
 {
   id: 393,
   titulo: "Vamos a ver al Rey",
@@ -12514,7 +12514,7 @@ Nuestra eterni[C]dad[G]\n
 [C]Gracias por tu a[D]mor.[G]
     `
 },
-{
+  {
     id: 317,
     titulo: "AGUINALDO INDÍGENA",
     autor: "Anónimo",
@@ -12522,64 +12522,87 @@ Nuestra eterni[C]dad[G]\n
     tonoOriginal: "C",
     letra: `
 [C]DUM-DU-RU-DUM, [G]DUM-DU-RU-DUM
-[C]DUM-DU-RU-DUM, DUM-DU-RU-DUM
+DUM-DU-RU-DUM, [C]DUM-DU-RU-DUM
 
-[C]Corra[G]mos, corramos la [C]música suena,
-[C]Corra[G]mos, corramos la [C]música suena.
-[F]A Can[G]tar al [C]Niño en La Nochebuena,
-[F]A Can[G]tar al [C]Niño en La Nochebuena.
+[C]Co[G]rramos, corramos la música [C]suena,
+[C]Co[G]rramos, corramos la música [C]suena.
+A Cantar al [F]Niño [G]en La Noche[C]buena,
+A Cantar al [F]Niño [G]en La Noche[C]buena.
 
-[G]Venid, venid, pas[C]tores Venid a adorar,
-[G]Venid, venid, pas[C]tores Venid a adorar.
-[F]Que el [G]Rey de los [C]cielos ha nacido ya,
-[F]Que el [G]Rey de los [C]cielos ha nacido ya.
+Venid, venid, [G]pastores Venid a [C]adorar,
+Venid, venid, [G]pastores Venid a [C]adorar.
+Que el Rey de los [F]cielos [G]ha nacido [C]ya,
+Que el Rey de los [F]cielos [G]ha nacido [C]ya,
 
-[G7]Hace mucho [C]frío el Niño tirita,
-[G7]Hace mucho [C]frío el Niño tirita.
-[F]Y no [G]hay quién le [C]dé una cobijita,
-[F]Y no [G]hay quién le [C]dé una cobijita.
+Hace mucho [G7]frío el Niño ti[C]rita,
+Hace mucho [G7]frío el Niño ti[C]rita.
+Y no hay quién le [F]dé [G]una cobi[C]jita,
+Y no hay quién le [F]dé [G]una cobi[C]jita,
+
+Venid, Venid pastores…
 `
   },
   {
     id: 318,
-    titulo: "ALÉGRENSE DE CORAZÓN",
+    titulo: "ALEGRES DE CORAZÓN",
     autor: "Anónimo",
     categoria: "navidad",
     tonoOriginal: "G",
     letra: `
-[G]Alegres de cora[D]zón,
+A[G]legres de [D]corazón,
 [G]Llenos de espe[D]ranza,
-[Em]Venimos hasta Be[D]lén [A7]para ver a Je[D]sús.
+Ve[Em]nimos has[D]ta Belén para [A7]ver a Je[D]sús.
 
-[G]Sue[D7]nen cam[G]pa[D7]nas, [G]
-[D]Que ya es[G]tá a[Em]quí el [A]niño [D]Dios,
-[G]Los [D]án[G]ge[D7]les [G]del [D]cie-lo,
+[G]Sue[D7]nen [G]cam[D7]pa[G]nas,
+[D]Que [G]ya es[Em]tá aquí el [A]niño [D]Dios,
+Los [G]án[D]ge[G]les [D7]del [G]cie[D]lo,
 [G]Can[D]tan [G]de [D7]con[G]ten[D]tos,
-[C]Que sepa el mundo en[D]tero,
-[C]Que [D]Dios, [G]Llegó.
+Que [C]sepa el mundo en[D]tero,
+Que [C]Dios, [D]Lle[G]gó.
 `
   },
   {
     id: 319,
-    titulo: "ARRE BORREQUITO",
+    titulo: "ARRE BORRIQUITO",
     autor: "Anónimo",
     categoria: "navidad",
     tonoOriginal: "G",
     letra: `
-[G]Tengo puesto un nacimiento, [D]en un rincón de mi [G]casa,
-con pastores y pastoras [C]y un palacio en la mon[G]taña.
-[C]Allí vive el rey He[G]rodes, [D]allí viven sus sol[G]dados,
-[C]todos están espe[G]rando [D]que lleguen los Reyes [G]Magos.
+Tengo [G]puesto un nacimiento,
+En un [D]rincón de mi [G]casa,
+Con pastores y pastoras,
+Y un pa[C]lacio en [D]la mon[G]taña,
+Allí [C]vive el rey He[G]rodes,
+Allí [D]viven sus sol[G]dados,
+Todos es[C]tán espe[G]rando
+Que [D]lleguen Los Reyes [G]Magos.
 
-[C]Arre borriquito, arre burro arre,
-[F]anda más de [G]prisa, [F]que [G]llega[C]mos tarde.
-[C]Arre borriquito, vamos a Belén,
-[F]que mañana es [G]fiesta [C]y al otro también.
+[C]Arre borriquito,
+Arre burro arre,
+[F]Anda más de [G]prisa,
+Que lle[F]ga-[G]mos [C]tarde.
+[C]Arre borriquito,
+Vamos a Belén,
+[F]Que mañana es [G]fiesta,
+Y al otro tam[C]bién.
 
-[G]En el cielo hay una estrella [D]que a los Reyes Magos [G]guía,
-hacia Belén para ver [C]a Dios hijo de Ma[G]ría.
-[C]Cuando pasan los mo[G]narcas [D]sale la gente al ca[G]mino,
-[C]y alegres se van con [G]ellos [D]para ver al tierno [G]niño.
+[G]En el cielo hay una estrella,
+[D]Que a los Reyes Magos [G]guía,
+Hacia Belén para ver,
+[C]A Dios hijo de Ma[G]ría,
+[C]Cuando pasan los mo[G]narcas,
+[D]Sale la gente al ca[G]mino,
+[C]Y alegres se van con [G]ellos,
+[D]Para ver al tierno [G]niño.
+
+[G]Hacia el portal de Belén,
+[D]Se dirige un pastor[G]cito,
+Cantando de esta manera,
+[C]Para alegrar el ca[G]mino,
+[C]Ha nacido el niño [G]Dios,
+[D]En un portal mise[G]rable,
+[C]Para enseñar a los [G]hombres,
+[D]La humildad de su li[G]naje.
 `
   },
   {
@@ -12589,20 +12612,25 @@ hacia Belén para ver [C]a Dios hijo de Ma[G]ría.
     categoria: "navidad",
     tonoOriginal: "D",
     letra: `
-[D]Bienve[A7]nido a casa [D]Niño,
-[A7]Te queremos desde hoy,
-[D]Ya están abiertas las puertas,
-[A7]Ven, ven a mi cora[D]zón.
+[D]Bienvenido [A7]a casa [D]Niño,
+Te queremos desde [A7]hoy,
+Ya están abiertas las [D]puertas,
+Ven, ven a [A7]mi cora[D]zón.
 
 [G]Al coro de los [D]ángeles,
 [A7]Quiero unir mi [D]voz,
-[E]Y can[A7]tarle a Dios muy fuerte,
-[D]Gra[A7]cias por tu gran a[D]mor.
+[E]Y cantarle a [A7]Dios muy fuerte,
+[D]Gracias por [A7]tu gran a[D]mor.
 
 [D]Llevo [A7]junto a Ma[D]ría,
 [A7]Mi gran ilusión,
 [D]Es decirte despacito,
 [A7]Mamá tu hijo [D]soy.
+
+[D]Yo traigo [A7]para [D]darte,
+[A7]Todo el corazón,
+[D]Y al calor de mis canciones,
+[A7]Duerme mi Niño [D]Dios.
 `
   },
   {
@@ -12612,17 +12640,24 @@ hacia Belén para ver [C]a Dios hijo de Ma[G]ría.
     categoria: "navidad",
     tonoOriginal: "D",
     letra: `
-[D]Campana sobre cam[A]pana, [D]y sobre campana [A]una,
-asómate a la ven[D]tana, veras al niño en la [A]cuna. [D]
+[D]Campana sobre cam[A]pana,
+Y sobre campana [D]una,
+Asómate a la ven[A]tana,
+Verás al niño en la [D]cuna.
 
-[D]Be[G]lén, cam[D]panas de Belén,
-[G]que los [D]ángeles tocan, [A]que nuevas nos [D]traes.
+Be[D]lén cam[G]panas de Be[D]lén,
+Que [G]los ángeles [D]tocan,
+Que [A]nuevas nos [D]traes.
 
-[D]Recogido tu re[A]baño, [D]¿a dónde vas pastor[A]cillo?
-[D]Voy a llevar al por[A]tal [D]requesón, manteca y [A]vino. [D]
+[D]Recogido tu rebaño,
+[A]A [E]dónde vas [A]pastorcillo,
+[D]Voy a llevar al portal,
+[A]Requesón, man[E]teca y [A]vino.
 
-[D]Campana sobre cam[A]pana, [D]y sobre campana [A]dos,
-asómate a la ven[D]tana, veras al Niño [A]Dios. [D]
+[D]Campana sobre cam[A]pana,
+Y sobre campana [D]dos,
+Asómate a la ven[A]tana,
+Verás al Niño [D]Dios.
 `
   },
   {
@@ -12632,19 +12667,36 @@ asómate a la ven[D]tana, veras al Niño [A]Dios. [D]
     categoria: "navidad",
     tonoOriginal: "D",
     letra: `
-[D]Chocolate con pan [A]bueno le vengo a tra[Bm]er [F#m]
-[G]Al por[Em]tal donde ha na[A]cido.
-[D]Vengo de un pueblo le[A]jano y le quiero ofre[Bm]cer [F#m]
-[G]Mi ca[A]riño y mi can[D]ción.
+[D]Chocolate con [A]pan bueno le [Bm]vengo a [F#m]traer
+Al [G]portal [Em]donde ha na[A]cido
+[D]Vengo de un [A]pueblo lejano y le [Bm]quiero o[F#m]frecer
+Mi ca[G]riño y mi [A]canción [D]
 
-[D]Una es[Bm]trella guio [G]a ese gran Mo[A]loch de gente
-[D]Que al [Bm]niño llevo [G]regalos del [A]mundo que no ima[F#m]ginó. [Bm]
-[G]Unos dieron cosas [Em]raras, [A]otros solo amor.
+[D]Ciricote para [A]dulces y arepas [Bm]con [F#m]miel
+Arepas a mi [G]niño que ha na[A]cido [D]
+[D]Él es muy [A]chiquito y tal vez no [Bm]pueda co[F#m]mer,
+A su [G]madre le i[A]rá [D]bien
 
-[D]Ciricote para [A]dulces y arepas con [Bm]miel [F#m]
-[G]Arepas a mi [A]niño que ha na[D]cido.
-[D]Él es muy chiqui[A]to y tal vez no pueda co[Bm]mer, [F#m]
-[G]A su [A]madre le ira [D]bien.
+[D]Una es[Bm]trella guió
+[G]A ese gran [A]Moloch de gente
+Que al [D]niño [Bm]llevó
+Rega[G]los del [A]mundo que [F#m]no ima[Bm]ginó
+[G]Unos dieron cosas [Em]raras
+Otros solo a[A]mor (x2)
+
+[D]Chocolate con [A]pan bueno le [Bm]vengo a [F#m]traer
+Al [G]portal [Em]donde ha na[A]cido
+[D]Vengo de un [A]pueblo lejano y le [Bm]quiero o[F#m]frecer
+Mi ca[G]riño y mi [A]canción [D]
+[D]Ciricote para [A]dulces y arepas [Bm]con [F#m]miel
+Arepas a mi [G]niño que ha na[A]cido [D]
+[D]Él es muy [A]chiquito y tal vez no [Bm]pueda co[F#m]mer,
+A su [G]madre le i[A]rá [D]bien
+
+[D]Mi chiquillo,
+[G]Oro, incienso y [Em]mirra te han ofre[A]cido,
+[D]Y tu corazón [A]lleno de amor es[Bm]tá, [F#m]
+[G]Pero tu linda ba[A]rriga como chilla[D]rá (x2)
 `
   },
   {
@@ -12655,18 +12707,28 @@ asómate a la ven[D]tana, veras al Niño [A]Dios. [D]
     tonoOriginal: "E",
     letra: `
 [E]Con mi burrito saba[A]nero voy ca[B7]mino de Be[E]lén,
-[E]Con mi burrito saba[A]nero voy ca[B7]mino de Be[E]lén.
-[A]Si me ven, [E]si me ven, [B7]voy camino de Be[E]lén,
-[A]Si me ven, [E]si me ven, [B7]voy camino de Be[E]lén.
+[E]Con mi burrito saba[A]nero voy ca[B7]mino de Be[E]lén,
+Si me [A]ven, si me [E]ven, voy ca[B7]mino de Be[E]lén,
+Si me [A]ven, si me [E]ven, voy ca[B7]mino de Be[E]lén,
 
 [E]El lucerito maña[A]nero ilu[B7]mina mi sen[E]dero,
-[E]El lucerito maña[A]nero ilu[B7]mina mi sen[E]dero.
-[A]Si me ven, [E]si me ven, [B7]voy camino de Be[E]lén.
+[E]El lucerito maña[A]nero ilu[B7]mina mi sen[E]dero,
+Si me [A]ven, si me [E]ven, voy ca[B7]mino de Be[E]lén,
+Si me [A]ven, si me [E]ven, voy ca[B7]mino de Be[E]lén.
 
-[G#]Tuqui tuqui tuqui [C#]tuqui, [G#]tuqui tuqui tuqui [C#]ta,
-[F#]Apúrate mi bu[F#]rrito que ya [B7]vamos a llegar.
-[G#]Tuqui tuqui tuqui [C#]tuqui, [G#]tuqui tuqui tuqui [C#]ta,
-[A]Apúrate mi bu[E]rrito vamos a [B7]ver a Je[E]sús.
+[G#]Tuqui tuqui tuqui [C#]tuqui,
+[G#]Tuqui tuqui tuqui [C#]ta,
+Apú[F#]rate mi burrito que ya [F#]vamos a [B7]llegar.
+[G#]Tuqui tuqui tuqui [C#]tuqui,
+[G#]Tuqui tuqui tuqui [C#]ta,
+Apú[A]rate mi bu[E]rrito vamos a [B7]ver a Je[E]sús.
+
+[E]Con mi burrito voy can[A]tando,
+[B7]Mi cuatrico va so[E]nando,
+[E]Con mi burrito voy can[A]tando,
+[B7]Mi cuatrico va so[E]nando,
+Si me [A]ven, si me [E]ven, voy ca[B7]mino de Be[E]lén,
+Si me [A]ven, si me [E]ven, voy ca[B7]mino de Be[E]lén.
 `
   },
   {
@@ -12702,6 +12764,19 @@ yo [F]soy el principio y [Bb]fin [D7]
 di[F]ce el Se[Bb]ñor
 Di[Cm]chosos todos aque[Gm]llos
 que gu[Eb]ardan mis pala[D7]bras
+
+{bold}[Gm]//Ven Señor, [Eb]ven Señor
+[Cm]ven [D7]Señor [Gm]Jesús.//
+[Gm]//Ven pronto, ven Señor
+[Eb]ven Señor, ven Se[F]ñor [Bb]Jesús//
+[D]//Ven [Eb]pronto//
+//Ven [D]pronto[Gm]//
+
+El [Eb]Espíritu y la [F]Novia dicen [Bb]ven
+[Eb]Y que [F]todo el que escuche [Gm]diga ven
+y si [Cm]alguno tiene sed que [Gm]beba
+[F]del agua de [Bb]la vida
+Que el Se[Cm]ñor [Dm]gratuita[Gm]mente le dará{/bold} (x2)
 `
   },
   {
@@ -12711,77 +12786,139 @@ que gu[Eb]ardan mis pala[D7]bras
     categoria: "navidad",
     tonoOriginal: "D",
     letra: `
-{bold}[D]El Rey ven[A]drá al ama[G]necer [A]y [Bm]luz triun[F#m]fante bri[G]lla[A]rá,
-[Bm]Su glo[F#m]ria cu[G]bri[A]rá el pa[D]ís [G]y el [A]gozo abunda[D]rá.{/bold}
+{bold}[D]El Rey [A]vendrá al ama[G]ne[A]cer
+y [Bm]luz tri[F#m]unfante bri[G]lla[A]rá,
+Su [Bm]glo[F#m]ria cubrirá [G]el [A]país [D]
+y el [G]gozo abun[A]dará [D].{/bold}
 
-[D]Ven, oh [A]ven, oh [G]Rey Je[A]sús. [Bm]Ven Em[F#m]manu[G]el. [A]
-[Bm]La Igle[F#m]sia te es[G]pera, [A]pronto [D]ven.
-[Bm]Oh ven Emma[A]nuel, {("ven" ad fine)}
+[D]Ven, oh [A]ven, oh [G]Rey Je[A]sús.
+[Bm]Ven Em[F#m]manu[G]el [A].
+La [Bm]Iglesia te es[F#m]pera, [G]pronto [A]ven [D].
+Oh [Bm]ven Emma[A]nuel, {("ven" ad fine)}
 [G]ven Emma[A]nu[D]el.
 
-[D]No como un [A]niño como a[G]yer, [A]ya [Bm]no ven[F#m]drá a lu[G]char; [A]
-[Bm]Vendrá coro[F#m]nado de [G]esplen[A]dor: [D]Su [G]luz re[A]fulgi[D]rá.
+[D]No como un [A]niño como a[G]yer, [A]
+ya [Bm]no ven[F#m]drá a lu[G]char; [A]
+[Bm]Vendrá coro[F#m]nado de [G]esplen[A]dor: [D]
+Su [G]luz re[A]fulgi[D]rá.
+
+[D]El Rey [A]vendrá al ama[G]ne[A]cer,
+[Bm]Y su be[F#m]lleza trae[G]rá [A]
+[Bm]¡Aclama a [F#m]Cristo el [G]Señor! [A] [D]
+[G]Oh Rey de [A]reyes [D]ven!
+
+[D]Ven, oh [A]ven, oh [G]Rey Je[A]sús.
+[Bm]Ven Em[F#m]manu[G]el [A].
+La [Bm]Iglesia te es[F#m]pera, [G]pronto [A]ven [D].
+Oh [Bm]ven Emma[A]nuel, [G]ven Emma[A]nu[D]el.
+Oh [Bm]ven Emma[A]nuel, [G]ven Emma[A]nu[D]el.
 `
   },
   {
     id: 326,
-    titulo: "EL SILENCIO DE MEDIANOCHE",
+    titulo: "EN EL SILENCIO DE LA MEDIANOCHE",
     autor: "Anónimo",
     categoria: "navidad",
     tonoOriginal: "F",
     letra: `
-[F]En el silencio de la oscuridad el nacimiento del Rey proclamad.
-[C]Id pastores, que ha nacido, [F]salvación nos ha tra[C]ído,
-[Dm]Cristo [C]nuestro [F]Rey. [A#]Cristo [C]nuestro [F]Rey. (x2)
+[F]En el silencio de la oscuridad
+El nacimiento del Rey proclamad.
+Id pastores, que [C]ha nacido,
+[F]Salvación nos [C]ha traído,
+[Dm]Cristo [C]nuestro [F]Rey.
+[A#]Cristo [C]nuestro [F]Rey. (x2)
 
-[G]En el silencio de la oscuridad el nacimiento del Rey proclamad.
-[D]Id pastores, que ha nacido, [G]salvación nos ha tra[D]ído,
-[Em]Cristo [D]nuestro [G]Rey. [C]Cristo [D]nuestro [G]Rey.
+[G]En el silencio de la oscuridad
+El nacimiento del Rey proclamad.
+Id pastores, que [D]ha nacido,
+[G]Salvación nos [D]ha traído,
+[Em]Cristo [D]nuestro [G]Rey.
+[C]Cristo [D]nuestro [G]Rey.
 
-[A]Regocijados fueron a Belén donde encontraron al niñito Rey.
-[E]Los pastores le ado[A]raron con a[E]mor, [D] [E]
-[F#m]Con amor, con fer[A]viente a[E]mor, [F#m]
-[D]A [E]Cristo el sal[F#m]vador, [D]Cristo [E]salva[A]dor.
+[A]Regocijados fueron a Belén
+Donde encontraron al niñito Rey.
+Los pastores [E]le adoraron [A]con a[E]mor, [D] [E]
+[F#m]Con amor, [A]con fer[E]viente a[F#m]mor,
+A [D]Cristo el [E]salva[F#m]dor, [D]Cristo [E]salva[A]dor.
 `
   },
   {
     id: 327,
-    titulo: "ENTRE SANTOS PREREGRINOS",
+    titulo: "ENTRE SANTOS PEREGRINOS",
     autor: "Anónimo",
     categoria: "navidad",
     tonoOriginal: "D",
     letra: `
-[D]En nombre del [A7]cielo, os pido po[D]sada,
+{Los de afuera}
+[D]En nombre del [A7]cielo, os pido [D]posada,
 [D7]Pues no puede [G]andar, [D]mi es[A7]posa a-ma[D]-da.
-(Aquí no es mesón, sigan adelante, yo no puedo abrir, no sea algún tunante)
+{Los de adentro}
+Aquí no es mesón, sigan adelante,
+Yo no puedo abrir, no sea algún tunante.
 
+{Los de afuera}
 [D]No seas inhu[A7]mano, tennos cari[D]dad,
 [D7]Que el Dios de los [G]cielos, [D]te [A7]lo premia[D]rá.
-(Ya se pueden ir, y no molestar, porque si me enfado, los voy a apalear)
+{Los de adentro}
+Ya se pueden ir, y no molestar,
+Porque si me enfado, los voy a apalear.
 
+{Los de afuera}
 [D]Venimos ren[A7]didos, desde Naza[D]ret,
 [D7]Yo soy carpin[G]tero, [D]de [A7]nombre Jo[D]sé.
-(No me importa el nombre, déjenme dormir, pues que ya les digo, que no hemos de abrir)
+{Los de adentro}
+No me importa el nombre, déjenme dormir,
+Pues que ya les digo, que no hemos de abrir.
 
-[D]Entren Santos Pere[A7]grinos, [D]reciban este rincón,
-[D]Que aunque es pobre la mo[A7]rada, se las doy de cora[D]zón.
+{Los de afuera}
+[D]Posada te [A7]pide, amado ca[D]sero,
+[D7]Por sólo una [G]noche, [D]la [A7]reina del [D]cielo.
+{Los de adentro}
+Pues si es una reina, quien lo solicita,
+¿Cómo es que de noche, anda tan solita?
+
+{Los de afuera}
+[D]Mi esposa es Ma[A7]ría, es reina del [D]cielo,
+[D7]Y madre va a [G]ser, [D]del [A7]divino [D]verbo.
+{Los de adentro}
+¿Eres tú José?, ¿Tu esposa es María?,
+Entren peregrinos, no los conocía.
+
+{Los de afuera}
+[D]Dios pague se[A7]ñores, vuestra cari[D]dad,
+[D7]Y así os [G]colme, [D]el [A7]cielo de felici[D]dad.
+{Los de adentro}
+Dichosa la casa, que abriga este día,
+A la Virgen pura, la hermosa María.
+
+{TODOS:}
+Entren [D]Santos Peregrinos, peregrinos,
+[A7]Reciban este [D]rincón,
+Que aunque es pobre [D]la morada, la morada,
+Se las [A7]doy de [D]corazón.
 `
   },
   {
     id: 328,
-    titulo: "GLORIA CANTA LOS QUERUBINES",
+    titulo: "GLORIA CANTA LOS QUERUBES",
     autor: "Anónimo",
     categoria: "navidad",
     tonoOriginal: "E",
     letra: `
-[E]Gloria canta [A]los queru[E]bes, [A]en los campos [E]en Belén.
-[A]Vieron que[E]rubes que entonaban, [A]cantares [E]a nuestro rey.
+[E]Gloria canta [A]los queru[E]bes,
+En los campos [A]en [E]Belén.
+Vieron querubes [A]que ento[E]naban,
+Cantares a [A]nuestro [E]rey.
 
-[E]Glo-oo-oo-oo-oo-[C#m]ria, [F#m]in e-[B7]xelce-[E]sis [C#m]De-[F#m]o, [B7]
-[E]Glo-oo-oo-oo-oo-[C#m]ria, [F#m]in e-[B7]xelce-[E]sis [C#m]De-[F#m]e [B7]o. [E]
+[E] [C#m]Glo-[F#m]oo-[B7]oo-[E] [C#m]oo-[F#m]oo-[B7]ria,
+[E]In [F#m]e-[G#m]xelce- [A]sis [G#m]De-[F#m]o,
+[E] [C#m]Glo-[F#m]oo-[B7]oo-[E] [C#m]oo-[F#m]oo-[B7]ria,
+[E]In [F#m]e-[G#m]xelce- [A]sis [G#m]De- [F#m]e [E]o,
 
-[E]Unos pas[A]tores que ve[E]laban, [A]en los campos [E]de belén.
-[A]Y el e[E]co de valle en valle, [A]repite [E]una y otra vez.
+[E]Unos pastores [A]que ve[E]laban,
+En los campos [A]de [E]Belén.
+Y el eco de [A]valle en [E]valle,
+Repite una y [A]otra [E]vez.
 `
   },
   {
@@ -12791,18 +12928,43 @@ que gu[Eb]ardan mis pala[D7]bras
     categoria: "navidad",
     tonoOriginal: "Dm",
     letra: `
-[Dm]Desde el cielo a ba[C]jado la pro[Gm]mesa celestial
-[Bb]es el hijo de ma[C]ría que la ben[Dm]dición traerá.
-[Dm]A un rey han espe[C]rado coro[Gm]nado de esplendor
-[Bb]pero Dios se ha presen[C]tado pobre hu[Dm]milde y redentor. [C]
+[Dm]Desde el cielo [C]ha bajado
+la promesa [Gm]celestial
+es el hijo de [Bb]María
+que [C]la ben[Dm]dición traerá.
 
-[F]Hoy la humani[C]dad celebra y los [Gm]ángeles aclaman
-[Bb]que el señor se hizo pre[C]sente ha tra[F]ído la esperanza.
-[C]Este niño inde[Gm]fenso acostado en el pesebre
-[Bb]es el salvador del [C]mundo y nos [Dm]da vida perenne.
+[Dm]A un rey han [C]esperado
+coronado [Gm]de esplendor
+pero Dios [Bb]se ha presentado
+pobre [C]humilde y [Dm]redentor [C]
 
-[Dm]Él nos da la euca[C]ristía ali[Gm]mento celestial
-[Bb]se ha quedado con no[C]sotros en un [Dm]pedazo de pan.
+[F]Hoy la humani[C]dad celebra
+y los [Gm]ángeles aclaman
+que el [Bb]Señor se hizo presente
+ha [C]traído la [F]esperanza.
+Este niño [C]indefenso
+acostado [Gm]en el pesebre
+es el [Bb]salvador del mundo
+y nos [C]da vida [Dm]perenne.
+
+[Dm]Él nos da la [C]eucaristía
+alimento [Gm]celestial
+se ha quedado [Bb]con nosotros
+en [C]un pe[Dm]dazo de pan.
+
+[Dm]No olvidemos que [C]ese niño
+siendo Dios e [Gm]inmortal
+nos enseña a [Bb]ser humildes
+y [C]proclamar la [Dm]verdad.
+
+[F]Hoy la humani[C]dad celebra
+y los [Gm]ángeles aclaman
+que el [Bb]Señor se hizo presente
+ha [C]traído la [F]esperanza.
+Este niño [C]indefenso
+acostado [Gm]en el pesebre
+es el [Bb]salvador del mundo
+y nos [C]da vida [Dm]perenne.
 `
   },
   {
@@ -12812,17 +12974,28 @@ que gu[Eb]ardan mis pala[D7]bras
     categoria: "navidad",
     tonoOriginal: "A",
     letra: `
-[A]Ande, ande, ande, la Mari[E7]morena
-[D]Ande, ande, [E7]ande que es la Noche[A]buena. (x2)
+Ande, ande, [A]ande, la [E7]Marimorena
+Ande, ande, [D]ande que es la [E7]Noche[A]buena. (x2)
 
-[A]En el Portal de Be[D]lén, hay es[A]trellas, Sol y Luna,
-la [E7]Virgen y San José, y el [A]Niño que está en la cuna.
+[A]En el Portal de [D]Belén,
+Hay estrellas, Sol y [A]Luna,
+La Virgen y San [E7]José,
+Y el Niño que está en la [A]cuna.
 
-[A]En el Portal de Be[D]lén, hacen [A]fuego los pastores,
-para [E7]calentar al niño, que ha na[A]cido entre las flores.
+[A]En el Portal de [D]Belén,
+Hacen fuego los [A]pastores,
+Para calentar al [E7]niño,
+Que ha nacido entre las [A]flores.
 
-[A]Una estrella se ha per[D]dido, y en el [A]cielo no aparece,
-se ha me[E7]tido en el Portal, y en Su [A]rostro resplandece.
+[A]Una estrella se ha [D]perdido,
+Y en el cielo no [A]aparece,
+Se ha metido en el [E7]Portal,
+Y en Su rostro [A]resplandece.
+
+[A]En el Portal de [D]Belén,
+Hay un hombre haciendo [A]guacha,
+Con la cuchara en la [E7]mano,
+Convidando a las [A]muchachas.
 `
   },
   {
@@ -12832,19 +13005,28 @@ se ha me[E7]tido en el Portal, y en Su [A]rostro resplandece.
     categoria: "navidad",
     tonoOriginal: "Am",
     letra: `
-[Am]La virgen se está pei[E7]nando, [Am]entre cortina y cortina.
-[E7]Los cabellos son de oro, [Am]y el peine de plata fina.
+[Am]La Virgen se está [E7]peinando,
+Entre cortina y [Am]cortina.
+Los cabellos son de [E7]oro,
+Y el peine de plata [Am]fina.
 
-[E7]Pero mira como beben los peces en el río,
-[Am]pero mira como beben por ver al Dios nacido.
-[E7]Beben y beben y vuelven a beber,
-[Am]los peces en el río por ver a Dios nacer.
+Pero mira como beben los [E7]peces en el río,
+Pero mira como beben por ver al Dios [Am]nacido.
+Beben y beben y vuelven a [E7]beber,
+Los peces en el río por ver a Dios [Am]nacer.
 
-[Am]La virgen está la[E7]vando, [Am]y tendiendo en el romero,
-[E7]los pajarillos cantando, [Am]y el romero ofreciendo.
+[Am]La Virgen está [E7]lavando,
+Y tendiendo en el [Am]romero,
+Los pajarillos [E7]cantando,
+Y el romero [Am]ofreciendo.
+
+[Am]La Virgen está [E7]lavando,
+Con un poco de [Am]jabón,
+Se le han secado las [E7]manos,
+Manos de mi [Am]corazón.
 `
   },
-   {
+  {
     id: 332,
     titulo: "NO ME DIRÉIS MARÍA",
     autor: "Anónimo",
@@ -12853,24 +13035,24 @@ se ha me[E7]tido en el Portal, y en Su [A]rostro resplandece.
     letra: `
 Intro: [Dm] [Gm] [A7] [Dm]
 
-[Dm]¿No me di[Gm]réis María
-[A#]Quien fue el primer mor[A7]tal
-[Dm]Quien ala[Gm]bó a tu hijito
+[Dm]¿No me diréis Ma[Gm]ría
+[A#]Quién fue el primer mor[A7]tal
+[Dm]Quién alabó a tu hi[Gm]jito
 [A7]En el pobre por[Dm]tal?
 
-[D7]Un pobre pas[A#]torcito
+[D7]Un pobre pastor[A#]cito
 [C]Que acaso ya lle[F]gó
-[Dm]Con cuanto a[Gm]mor mi niño
+[Dm]Con cuánto amor mi [Gm]niño
 [A7]Le dio su bendi[Dm]ción.
 
-[Dm]No me di[Gm]réis María
+[Dm]No me diréis Ma[Gm]ría
 Si a[A#]caso ya lle[A7]gó
-[Dm]También lle[Gm]vo al establo
+[Dm]También llevo al [Gm]establo
 [A7]Sus dones ofre[Dm]cer.
 
-[Dm]Tres reyes [Gm]del desierto
+[Dm]Tres reyes del [Gm]desierto
 [A#]Llegaron a Be[A7]lén
-[Dm]Ellos tra[Gm]jeron dones
+[Dm]Ellos trajeron [Gm]dones
 [A7]Jesús les dio su [Dm]fe.
 `
   },
@@ -12882,25 +13064,39 @@ Si a[A#]caso ya lle[A7]gó
     tonoOriginal: "A",
     letra: `
 [A]Noche de paz, noche de amor,
-[E7]Todo duerme en derre[A]dor,
-[D]Entre los astros que es[A]parcen su luz,
-[D]Bella anun[A]ciando al niñito Jesús,
-[E7]Brilla la estrella de pa[A]az,
-[A]Brilla la es[E7]trella de [A]paz.
+[E7]Todo duerme en [A]derredor,
+[D]Entre los astros que [A]esparcen su luz,
+[D]Bella anunciando al [A]niñito Jesús,
+[E7]Brilla la estrella de [A]pa-az,
+[A]Brilla la [E7]estrella de [A]paz.
 
 [A]Noche de paz, noche de amor,
-Todo duerme en derre[A]dor,
-Sólo velan mi[D]rando la [A]faz,
-De su [D]niño angélica [A]paz,
-[E7]José y Ma[A]ría en Belén,
-[A]José y Ma[E7]ría en Be[A]lén.
+[E7]Todo duerme en [A]derredor,
+[D]Sólo velan mirando la [A]faz,
+[D]De su niño angélica [A]paz,
+[E7]José y María en [A]Belén,
+[A]José y [E7]María en [A]Belén.
 
 [A]Noche de paz, noche de amor,
-Ven, Je[E7]sús, ven Se[A]ñor.
-[D]Danos a [A]todos tu divinidad,
-[D]En esta [A]noche de felicidad.
-[E7]Danos a todos tu a[A]mor,
-[A]Danos a [E7]todos tu a[A]mor.
+[E7]Todo es gloria y [A]resplandor:
+[D]Hoy ha nacido el [A]niñito Jesús,
+[D]En el pesebre del [A]mundo la luz;
+[E7]Cristo nuestro [A]Redentor,
+[A]Cristo [E7]nuestro [A]Redentor.
+
+[A]Noche de paz, noche de amor,
+[E7]En los campos al [A]pastor,
+[D]Coros celestes proclaman [A]salud,
+[D]Gracias y dones en su [A]plenitud,
+[E7]Por nuestro buen [A]Redentor,
+[A]Por [E7]nuestro buen [A]Redentor.
+
+[A]Noche de paz, noche de amor,
+[E7]Ven, Jesús, ven [A]Señor.
+[D]Danos a todos tu [A]divinidad,
+[D]En esta noche de [A]felicidad.
+[E7]Danos a todos tu [A]amor,
+[A]Danos a [E7]todos tu [A]amor.
 `
   },
   {
@@ -12913,9 +13109,9 @@ Ven, Je[E7]sús, ven Se[A]ñor.
 {bold}[F]Ven Se[C]ñor, tu [Bb]pueblo te es[F]pera!
 [F]Ven Se[C]ñor, de [Bb]vida y ver[C]dad!
 [Dm]Llegará tu [Am]paz [Bb]a la tie[F/A]rra
-[Bb]por siempre tu [C]reinarás! [F] {(x2)} {/bold} 
+[Bb]por siempre tú [C]reinarás! [F] {(x2)} {/bold}
 {I estrofa}
-[Dm]Una voz clama: en el de[G]sierto [Bb]preparen la [A]senda al Se[Dm]ñor!
+[Dm]Una voz clama en el de[G]sierto: [Bb]¡preparen la [A]senda al Se[Dm]ñor!
 [Dm]Tracen caminos claros y [G]rectos [Bb]que va a pa[A]sar nuestro [Dm]Dios!
 [Bb]Que se allanen colinas y [F]montes, [Bb]se rellenen valles y ba[C]rrancas
 [Bb]que se anuncie al [F]Señor y su [Gm]nombre que los hombres su [Bb]gloria ve[C]rán!
@@ -12923,27 +13119,27 @@ Ven, Je[E7]sús, ven Se[A]ñor.
 {bold}[F]Ven Se[C]ñor, tu [Bb]pueblo te es[F]pera!
 [F]Ven Se[C]ñor, de [Bb]vida y ver[C]dad!
 [Dm]Llegará tu [Am]paz [Bb]a la tie[F/A]rra
-[Bb]por siempre tu [C]reinarás! [F] {(x2)} {/bold} 
+[Bb]por siempre tú [C]reinarás! [F] {(x2)} {/bold}
 {II estrofa}
-[Dm]Con brazo firme y [G]poderoso, a su [Bb]pueblo a[A]compaña el Se[Dm]ñor
-[Dm]den la noticia con [G]fuerza y [Bb]gozo, a las [A]tribus del monte de [Dm]Sión
+[Dm]Con brazo firme y [G]poderoso, a su [Bb]pueblo a[A]compaña el Se[Dm]ñor.
+[Dm]Den la noticia con [G]fuerza y [Bb]gozo, a las [A]tribus del monte de [Dm]Sión.
 [Bb]El Señor su rebaño a[F]pacienta, en su [Bb]mano lo cuida y pro[C]tege
-[Bb]de su pueblo pastor se re[F]vela, Que se [Bb]anuncie que pronto ven[C]drá!
+[Bb]de su pueblo, pastor se re[F]vela, que se [Bb]anuncie que pronto ven[C]drá!
 
 {bold}[F]Ven Se[C]ñor, tu [Bb]pueblo te es[F]pera!
 [F]Ven Se[C]ñor, de [Bb]vida y ver[C]dad!
 [Dm]Llegará tu [Am]paz [Bb]a la tie[F/A]rra
-[Bb]por siempre tu [C]reinarás! [F] {(x2)} {/bold} 
+[Bb]por siempre tú [C]reinarás! [F] {(x2)} {/bold}
 {III estrofa}
-[Dm]Se había anunciado por los [G]profetas:, "[Bb]Vendrán de [A]Belén de Ju[Dm]dá,
-[Dm]y de la casa de [G]David [Bb]reina, el [A]niño que pronto ven[Dm]drá"
+[Dm]Se había anunciado por los [G]profetas: "[Bb]Vendrá de [A]Belén de Ju[Dm]dá,
+[Dm]y de la casa de [G]David [Bb]reina, el [A]Niño que pronto ven[Dm]drá"
 [Bb]Arrepiéntanse y cambien su [F]vida, porque el [Bb]tiempo de Dios está [C]cerca
 [Bb]el Señor reinará con [F]justicia, y con [Bb]fuego los bauti[C]zará.
 
 {bold}[F]Ven Se[C]ñor, tu [Bb]pueblo te es[F]pera!
 [F]Ven Se[C]ñor, de [Bb]vida y ver[C]dad!
 [Dm]Llegará tu [Am]paz [Bb]a la tie[F/A]rra
-[Bb]por siempre tu [C]reinarás! [F] {(x2)} {/bold} 
+[Bb]por siempre tú [C]reinarás! [F] {(x2)} {/bold}
 `
   },
   {
@@ -12953,30 +13149,39 @@ Ven, Je[E7]sús, ven Se[A]ñor.
     categoria: "navidad",
     tonoOriginal: "E",
     letra: `
-[E]Otro año que queda a[A]trás, [E]
-[B7]Mil momentos que recor[E]dar.
-[A]Otro año mil sueños más,
-[E]Hechos reali[B7]dad. [E]
+[E]Otro año que [A]queda atrás, [E]
+Mil momentos que [B7]recordar. [E]
+Otro año mil [A]sueños más,
+[E]Hechos [B7]reali[E]dad.
 
 [E]Los problemas vienen y [A]van, [E]
-Y al fi[B7]nal todo sigue i[E]gual.
-[A]No hay montaña que pueda más,
-[E]Que la volun[B7]tad. [E]
+Y al final todo sigue [B7]igual. [E]
+No hay montaña que [A]pueda más,
+[E]Que la [B7]volun[E]tad.
 
 [E]Navidad feliz navi[A]dad,
 [E]Vuelva a casa vuelve al ho[B7]gar.
 Navidad dulce navi[E]dad,
 [A]El ca[E]lor de ho[B7]gar.
 
-[E]Ven a cantar, ven a can[A]tar,
-[E]Que ya lle[C]gó la navi[B]dad.
-[A]Ven a cantar, ven a cantar,
-[B]Que ya es[F]tá aquí la navidad.
+[E]Ven a cantar, ven a [A]cantar,
+Que ya [B]llegó la [E]navidad.
+Ven a cantar, ven a [A]cantar,
+Que ya está [B]aquí la [E]navidad.
 
-[A#]Ven a cantar, ven a can[C]tar,
-[F]Que ya llegó la navidad.
-[A#]Ven a cantar, ven a can[C]tar,
-[F]Que ya está aquí la navidad.
+[E]Gira el mundo gira el re[A]loj, [E]
+Gira el viento la mar y el [B7]sol. [E]
+Dale vuelta a tu cora[A]zón,
+[E]Y llé[B7]nalo de a[E]mor.
+
+[E]Ven a cantar, ven a [A]cantar,
+Que ya [B]llegó la [E]navidad. [C]
+Ven a cantar, ven a [A]cantar,
+Que ya está [B]aquí la [F]navidad.
+Ven a cantar, ven a [A#]cantar,
+Que ya [C]llegó la [F]navidad.
+Ven a cantar, ven a [A#]cantar,
+Que ya está [C]aquí la [F]navidad.
 `
   },
   {
@@ -12988,42 +13193,58 @@ Navidad dulce navi[E]dad,
     letra: `
 Intro: [A] [D] [A] [D]
 
-[A]Si esta noche te encon[D]traras
-Con la estrella de [F#m]paz
-Dejarías que su [E]luz
-Guíe tu cami[A]nar
-Sin saber a dónde [D]lleva
-Su perfecto resplan[F#m]dor
-El camino que re[E]gala
-A Jesús, el salva[A]dor.
+[A]Si esta noche te encontraras
+[D]Con la estrella de paz
+[F#m]Dejarías que su luz
+[E]Guíe tu caminar
+[A]Sin saber a dónde lleva
+[D]Su perfecto resplandor
+[F#m]El camino que regala
+[E]A Jesús, el salvador.
 
-[A]Si supieras que los [D]pasos
-De este gran peregri[F#m]nar
-Dan respuesta a lo que [E]buscas
-Y es un niño que ado[A]rar
-Dejarías que se en[D]cienda
-En lo más hondo de tu [F#m]ser
-El anhelo fervo[E]roso
-De encontrarte con el rey.
+[A]Si supieras que los pasos
+[D]De este gran peregrinar
+[F#m]Dan respuesta a lo que buscas
+[E]Y es un niño que adorar
+[A]Dejarías que se encienda
+[D]En lo más hondo de tu ser
+[F#m]El anhelo fervoroso
+[E]De encontrarte con el rey.
 
-[D]Ven y adoremos, el nos trae la [A]paz
-[D]Dios con nosotros, para siempre esta[A]rá
-[F#m]Que resuene la tierra, este canto de a[E]mor
-[D]Ha nacido el mesías, la promesa cum[E]plió.
-[A] (La promesa cum[D]plió)
+[D]Ven y adoremos, él nos trae [A]la paz
+[D]Dios con nosotros, para siem[A]pre estará
+[F#m]Que resuene la tierra, este canto de [E]amor
+[D]Ha nacido el mesías, [E]la promesa cumplió.
+[A](La prome[D]sa cumplió)
 
-[A]Si esta noche pregun[D]taras
-¿Qué regalo puedes [F#m]dar?
-Una ofrenda que sea [E]digna
-De aquel que es la ver[A]dad
-No hace falta grandes [D]cosas
-Solo entrega el cora[F#m]zón
-El prefiere lo pe[E]queño
-Para derramar su a[A]mor.
+[A]Si esta noche preguntaras
+[D]¿Qué regalo puedes dar?
+[F#m]Una ofrenda que sea digna
+[E]De aquel que es la verdad
+[A]No hace falta grandes cosas
+[D]Solo entrega el corazón
+[F#m]El prefiere lo pequeño
+[E]Para derramar su amor.
 
-[F#m] (Gloria) Los [E]ángeles cantan
-[D] (Gloria) Y la [E]tierra proclama
-[F#m] (Gloria) Ha na[E]cido el salva[D]dor [E]
+[D]Ven y adoremos, él nos trae [A]la paz
+[D]Dios con nosotros, para siem[A]pre estará
+[F#m]Que resuene la tierra, este canto de [E]amor
+[D]Ha nacido el mesías, [E]la promesa cumplió.
+[A](La prome[D]sa cumplió)
+
+[F#m](Glo[E]ria) Los ángeles cantan
+[D](Glo[E]ria) Y la tierra proclama
+[F#m](Glo[E]ria) Ha nacido el rey
+[D](Glo[E]ria) Dios con nosotros Emmanuel (x2)
+
+[D]Ven y adoremos, él nos trae [A]la paz
+[D]Dios con nosotros, para siem[A]pre estará
+[F#m]Que resuene la tierra, este canto de [E]amor
+[D]Ha nacido el mesías, [E]la promesa cumplió. (x2)
+
+[A]La prome[D]sa cumplió (la promesa cumplió)
+Ha nacido el salvador (Ha nacido el mesías)
+La promesa cumplió
 `
   },
 {
