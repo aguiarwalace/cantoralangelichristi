@@ -5157,26 +5157,6 @@ Será el precio de nuestra libertad.
 [E7]Donde por fin te mi[Am]ré.
 `
   },
-  {
-    id: 188,
-    titulo: "EL ESPÍRITU DE DIOS",
-    autor: "Anónimo",
-    categoria: "reflexion",
-    tonoOriginal: "D",
-    letra: `
-El Es[D]píritu de Dios es[G]tá en este lu[D]gar, [G]
-El Es[D]píritu de Dios se [G]mueve en este lu[A]gar,
-Está a[D]quí para con[G]solar, está a[D]quí para libe[G]rar,
-Está a[D]quí para guiar,
-El Es[G]píritu de Dios es[A]tá a[D]quí. (x2)
-
-[D7] Muévete en [G]mi-[A]ií, Muévete en [D]mí, [Bm]
-Toca mi [G]mente, mi cora[A]zón,
-Llena mi [F#m]vida de tu A[Bm]mor,
-Muévete en [G]mi Dios Es[A]píritu muévete en [D]mi. [Bm]
-Muévete en [G]mi Dios Es[A]píritu muévete en [G]mi. [Gm] [D]
-`
-  },
   
   {
     id: 189,
@@ -5297,29 +5277,6 @@ Del fango [D7]cena[G]go[G7]so,
 [D7]Todos los [G]que te [G7]buscan,
 [C]Repitan [D7]sin ce[G]sar: [Em]
 [C]¡Qué [D7]grande es nues[G]tro Dios! [C] [D] [G]
-`
-  },
-  {
-    id: 193,
-    titulo: "ESPÍRITU DE DIOS",
-    autor: "Anónimo",
-    categoria: "reflexion",
-    tonoOriginal: "Em",
-    letra: `
-Es[Em]píritu de Dios,
-Llena mi [D]vida,
-Llena mi [C]alma,
-Llena mi [B7]ser.
-
-[Em]Lléname, lléname,
-Con tu pre[D]sencia, lléname,
-Lléname con tu [C]poder, lléname,
-Lléname con tu bon[B7]dad.
-
-[Em]Si Dios no vive en mí,
-[D]Vivo sin rumbo,
-[C]Vivo sin calma,
-[B7]Vivo sin luz.
 `
   },
   {
@@ -9044,101 +9001,111 @@ Gl[F#m]oori[B]aa
 {se repite}
 A Jesú[E]s`
 },
-    // --- SECCIÓN: CANTOS DEL Espíritu Santo status:terminado ---
-     {
+    // --- SECCIÓN: CANTOS DEL Espíritu Santo status:terminado. Revisado por Muse en 12/12/2026 ---
+    {
     id: 255,
-    titulo: "EL ROCK DEL ESPÍRITU",
+    titulo: "EL ROCK DEL ESPÍRITU SANTO",
     autor: "Anónimo",
     categoria: "alabanza, espiritusanto",
     tonoOriginal: "D",
     letra: `
-[D]Es como un río, es la [G]lluvia,
-[A]Es un soplo, es el [D]fuego... ¿Qué es?,
-[A]Es el Espíritu de Dios que quiere ac[D]tuar. (x2)
+Es como un [D]río, es la [G]lluvia,
+Es un [A]soplo, es el [D]fuego… ¿Qué es?,
+Es el [A]Espíritu de Dios que quiere [D]actuar.
 
-[D]Ay va bajando, va cayendo,
-[G]Va soplando, va ardiendo,
-[A]Es el Espíritu de Dios que quiere ac[D]tuar.
+Ay va [D]bajando, va cayendo,
+Va [G]soplando, va ardiendo,
+Es el [A]Espíritu de Dios que quiere [D]actuar.
 
-[D]Bajando en ti, [G]Cayendo en ti,
-[A]Soplando en ti, [D]Ardiendo en mí. (x2)
+[D]Bajando en ti, (Bajando en ti)
+[G]Cayendo en ti, (Cayendo en ti)
+[A]Soplando en ti, (Soplando en ti)
+[D]Ardiendo en mí. (Ardiendo en mí) (x2)
 `
   },
-   {
+    {
     id: 266,
-    titulo: "YA LLEGÓ, YA LLEGÓ",
+    titulo: "YA LLEGÓ YA LLEGÓ EL ESPÍRITU SANTO",
     autor: "Anónimo",
     categoria: "alabanza, espiritusanto",
     tonoOriginal: "G",
     letra: `
-[G]Ya llegó, ya llegó, El [D7]Espíritu Santo ya lle[G]gó. (x2)
-[D7]Lo siento en las manos, lo siento en los pies,
-[G]Lo siento en el alma y en todo mi ser. (x2)
+Ya [G]llegó, ya [D7]llegó, El Espíritu Santo ya [G]llegó (x2)
+Lo siento en las manos, lo siento en los [D7]pies
+Lo siento en el alma y en todo mi [G]ser (x2)
 
-[D7]Aquél que caminó sobre las [G]aguas. (x2)
-[D7]Está aquí, está a mi [G]lado. (x2)
-[D7]Como un rayo, cayendo sobre [G]mí. (x2)
-[D7]Me quema, me quema, me quema, [G]me quema, me quema, me quema. (x2)
+Aquel que [D7]caminó sobre las [G]aguas (x2)
+Está [D7]aquí, está a mi [G]lado (x2)
+Como un [D7]rayo cayendo sobre [G]mí (x2)
+Me quema, me quema, [D7]me quema
+Me quema, me quema, [G]me quema (x2)
 `
   },
-   {
+    {
     id: 263,
     titulo: "PENTECOSTÉS DÍA DE FIESTA",
     autor: "Anónimo",
     categoria: "alabanza, espiritusanto",
     tonoOriginal: "G",
     letra: `
-[G]Pentecostés día de fiesta, Pentecostés día de [G7]gozo.
-[C]Pentecostés día de la [G]Iglesia, [D7]De la Iglesia del Se[G]ñor. {x2}
+[G]Pentecostés día de fiesta,
+[G]Pentecostés día de gozo. [G7]
+[C]Pentecostés día de la [G]Iglesia,
+De la [D7]Iglesia del [G]Señor. [G7] {x2}
 
-[D7]Ya se derrama, ya se derrama,
-[G]Ya se derrama el Espíritu de Dios. {x2}
+Ya [D7]se derrama, ya se [G]derrama,
+Ya se [D7]derrama el Espíritu de [G]Dios. {x2}
 
 [D7]Ya se siente, ya se siente...
 [G]Aleluya, aleluya, Aleluya al Espíritu de Dios.
 `
   },
-   {
+    {
     id: 270,
     titulo: "ENCIÉNDEME",
     autor: "Hakuna",
     categoria: "adoracion, espiritusanto",
     tonoOriginal: "E",
     letra: `
-[E]Hoy quiero, Señor, ponerlo todo en tu pre[A]sencia
-[C#m]Darme hasta gastarme conti[B]go y por Ti.
-[E]Hoy quiero, Señor, ponerlo todo ante tu [A]puerta
-[C#m]Para en todo a[B]marte y ser[E]vir.
+[E]Hoy quiero, [A]Señor, ponerlo todo en tu presencia
+[C#m]Darme hasta [B]gastarme contigo y por Ti.
+[E]Hoy quiero, [A]Señor, ponerlo todo ante tu puerta
+[C#m]Para en todo [B]amarte y ser[E]vir.
 
-[E]Enciéndeme y déjame arder donde haga [A]falta,
-[E]Enciéndeme y déjame ser tu [A]luz,
-[E]Y así poder llevarte hasta todas las [A]almas,
-[E]Saciar la sed que [B]tienes Tú desde la [E]cruz.
+[B]Enciéndeme y déjame [A]arder donde haga falta,
+[E]Enciéndeme y [A]déjame ser tu luz,
+Y así [B]poder llevarte [A]hasta todas las almas,
+Saciar [E]la sed [B]que tienes [E]Tú desde la cruz.
 
-[E]Hoy quisiera madre, poner todo en tu pre[A]sencia,
-[C#m]Darme hasta gastarme, de[B]cirle que sí,
-[E]Hoy te pido madre, que dejes mi puerta a[A]bierta,
-[C#m]Para en todo a[B]marle y ser[E]vir.
+[E]Hoy quisiera [A]Madre, poner todo en tu presencia,
+[C#m]Darme hasta [B]gastarme, decirle que sí,
+[E]Hoy te pido [A]Madre, que dejes mi puerta abierta,
+[C#m]Para en todo [B]amarle y ser[E]vir
+
+[B]Enciéndeme y déjame [A]arder donde haga falta,
+[E]Enciéndeme y [A]déjame ser tu luz,
+Y así [B]poder llevarte [A]hasta todas las almas,
+Saciar [E]la sed [B]que tienes [E]Tú desde la cruz.
 `
   },
-  {
+    {
     id: 271,
     titulo: "EL ESPÍRITU DE DIOS",
     autor: "Anónimo",
-    categoria: "espiritusanto",
+    categoria: "espiritusanto, reflexion",
     tonoOriginal: "D",
     letra: `
-[D]El Espíritu de [G]Dios está en este lu[D]gar, [G]
-[D]El Espíritu de [G]Dios se mueve en este lu[A]gar,
-[D]Está aquí para con[G]solar, [D]está aquí para libe[G]rar,
-[D]Está aquí para guiar,
-[G]El Espíritu de [A]Dios está a[D]quí. (x2)
+El Es[D]píritu de Dios es[G]tá en este lu[D]gar, [G]
+El Es[D]píritu de Dios se [G]mueve en este lu[A]gar,
+Está a[D]quí para con[G]solar, está a[D]quí para libe[G]rar,
+Está a[D]quí para guiar,
+El Es[G]píritu de Dios es[A]tá a[D]quí. (x2)
 
-[D7]Muévete en [G]mi[A]í, Muévete en [D]mí, [Bm]
-[G]Toca mi mente, mi [A]corazón,
-[F#m]Llena mi vida de [Bm]tu Amor,
-[G]Muévete en mi [A]Dios Espí[D]ritu muévete en [Bm]mi.
-[G]Muévete en mi [A]Dios Espí[G]ritu [Gm]muévete en [D]mi.
+[D7] Muévete en [G]mi-[A]ií, Muévete en [D]mí, [Bm]
+Toca mi [G]mente, mi cora[A]zón,
+Llena mi [F#m]vida de tu A[Bm]mor,
+Muévete en [G]mi Dios Es[A]píritu muévete en [D]mi. [Bm]
+Muévete en [G]mi Dios Es[Am]píritu muévete en [G]mi. [Gm] [D]
 `
   },
   {
@@ -9172,22 +9139,22 @@ El [A]rostro de [Gm7]Cristo el Se[F]ñor.
 Ven, Conso[Gm7]lador de los [A]pobres.
 `
   },
-  {
+    {
     id: 273,
     titulo: "ESPÍRITU DE DIOS",
     autor: "Anónimo",
-    categoria: "espiritusanto",
+    categoria: "espiritusanto, reflexion",
     tonoOriginal: "Em",
     letra: `
-[Em]Espíritu de Dios,
-[D]Llena mi vida,
-[C]Llena mi alma,
-[B7]Llena mi ser.
+Es[Em]píritu de Dios,
+Llena mi [D]vida,
+Llena mi [C]alma,
+Llena mi [B7]ser.
 
 [Em]Lléname, lléname,
-[D]Con tu presencia, lléname,
-[C]Lléname con tu poder, lléname,
-[B7]Lléname con tu bondad.
+Con tu pre[D]sencia, lléname,
+Lléname con tu [C]poder, lléname,
+Lléname con tu bon[B7]dad.
 
 [Em]Si Dios no vive en mí,
 [D]Vivo sin rumbo,
@@ -9195,7 +9162,7 @@ Ven, Conso[Gm7]lador de los [A]pobres.
 [B7]Vivo sin luz.
 `
   },
-  {
+    {
     id: 274,
     titulo: "ESPÍRITU SANTO (Athenas)",
     autor: "Athenas",
@@ -9204,19 +9171,30 @@ Ven, Conso[Gm7]lador de los [A]pobres.
     letra: `
 Intro: [Em] [G] [D]
 
-[D] Espí[Em]ritu de [G]Dios, espí[D]ritu santo
-[Em] Mi alma tiene [G]sed de ti, [A]mi alma tiene sed
-[Em] Espí[G]ritu de [D]Dios, espí[D]ritu santo
-[Em] Mi alma tiene [G]sed de ti, [A]mi alma tiene sed
+[D]Espí[Em]ritu de [G]Dios, espí[D]ritu santo
+[Em]Mi alma tiene [G]sed de ti, [A]mi alma tiene sed
+[Em]Espíritu de [G]Dios, espí[D]ritu santo
+[Em]Mi alma tiene [G]sed de ti, [A]mi alma tiene sed
 
-[D/F#] Espí[G]ritu santo ven a ar[A]der
-[Bm] Derrama tu [G]fuego y tu po[A]der
-[G] Actúa en [Bm]mí, actúa en [A]mí, actúa en mí
+[D/F#]Espí[G]ritu santo ven a ar[A]der
+[Bm]Derrama tu [G]fuego y tu po[A]der
+[G]Actúa en [Bm]mí, actúa en [A]mí, actúa en mí
 
-[Em] Estás derra[Bm]mando la un[A]ción aquí (x4)
+[D]Espí[Em]ritu de [G]Dios, espí[D]ritu santo
+[Em]Mi alma tiene [G]sed de ti, [A]mi alma tiene sed
+[D/F#]Espí[G]ritu santo ven a ar[A]der
+[Bm]Derrama tu [G]fuego y tu po[A]der
+[G]Actúa en [Bm]mí, actúa en [A]mí, actúa en mí
+
+[Em]Estás derra[Bm]mando la un[A]ción aquí (x4)
+
+[D/F#]Espí[G]ritu santo ven a ar[A]der
+[Bm]Derrama tu [G]fuego y tu po[A]der
+[G]Actúa en [Bm]mí, actúa en [A]mí, actúa en mí
+[Em]Espíritu de [G]Dios, espí[D]ritu santo
 `
   },
-  {
+    {
     id: 275,
     titulo: "INUNDA ESTE LUGAR",
     autor: "Anónimo",
@@ -9225,22 +9203,38 @@ Intro: [Em] [G] [D]
     letra: `
 Intro: [Am] [C] [G] [D]
 
-[G] Tú eres la fuente de [D]vida que brota sin cesar
-[Am] Inunda este lu[C]gar, Espíritu Santo
-[G] Tú eres el río que [D]corre llevando vida donde no hay
-[Am] Inunda este lu[C]gar, Espíritu Santo
+[G]Tú eres la fuente de [D]vida que brota sin cesar
+[Am]Inunda este lu[C]gar, Espíritu Santo
+[G]Tú eres el río que [D]corre llevando vida donde no hay
+[Am]Inunda este lu[C]gar, Espíritu Santo
+[Em]Ven sobre nos[D]otros, llenar este lugar
+[C]Con lluvia de gracia
+[Am]Oh, oh ven
 
-[Em] Ven sobre nos[D]otros, llenar este lu[C]gar
-Con lluvia de [Am]gracia, Oh, oh [G]ven
+[G]Espí[D]ritu Santo, yo quiero cantar
+[Am]Libre de todo y lleno de tu un[C]ción (x2)
 
-[G] Espí[D]ritu Santo, yo quiero can[Am]tar
-[C] Libre de todo y lleno de tu un[G]ción (x2)
+( [Am] [C] [G] [D] )
 
-[Am] Derrama tu glo[C]ria, Derrama tu fuer[G]za
-Derrama tu po[D]der, Señor. (x3)
+[G]Tú eres la fuente de [D]vida que brota sin cesar
+[Am]Inunda este lu[C]gar, Espíritu Santo
+[G]Tú eres el río que [D]corre llevando vida donde no hay
+[Am]Inunda este lu[C]gar, Espíritu Santo
+[Em]Ven sobre nos[D]otros, llenar este lugar
+[C]Con la lluvia de gracia
+[Am]Oh, oh ven
+
+[G]Espí[D]ritu Santo, yo quiero cantar
+[Am]Libre de todo y lleno de tu un[C]ción (x2)
+
+[Am]Derrama tu gloria
+[C]Derrama tu fuerza
+[G]Derrama tu po[D]der, Señor (x3)
+[G]Espí[D]ritu Santo, yo quiero cantar
+[Am]Libre de todo y lleno de tu un[C]ción (x2)
 `
   },
-  {
+    {
     id: 276,
     titulo: "LENGUAS DE FUEGO",
     autor: "Anónimo",
@@ -9249,106 +9243,176 @@ Derrama tu po[D]der, Señor. (x3)
     letra: `
 Intro: [C9] [G/B] [D]
 
-[C9] Como en Pentecos[G]tés estamos aquí
-[C9] Todos ren[G/B]didos a tu a[D]mor
-[C9] Ven sobre nos[G/B]otros, Espíritu Santo
-[Am] Derrama tu [D]gloria aquí
+[C9]Como en Pentecos[G]tés estamos aquí
+[C9]Todos ren[G/B]didos a tu amor
+[C9]Ven sobre nos[G/B]otros, Espíritu Santo
+[Am]Derrama tu [D]gloria aquí
+[C9]Como en Pentecos[G]tés estamos aquí
+[C9]Todos ren[G/B]didos a tu amor
+[C9]Ven sobre nos[G/B]otros, Espíritu Santo
+[Am]Derrama tu [C9]gloria aquí
 
 [C9] [G] [Em] [D]
 Ven, Santo Espíritu
 [C9] [G] [Em] [D]
 Derrama tus dones aquí
-[C9] Con lenguas de [D/F#]fuego
-[G] Reposa tu [C] glo[G/B]ria [Am]
-[D] ¡Oh ven!
+[C9]Con lenguas de [D/F#]fuego
+[G]Reposa tu [C]glo[G/B]ria [Am]
+[D]¡Oh ven! (x2)
 
-[Am] Llénanos con tu po[G/B]der, [D] Llénanos con tu unción
-[Am] Llénanos con tu a[G/B]mor, [D] Hasta desbor[C]dar [G/B] [D]
+[Am]Llénanos con tu po[G/B]der [D]
+[Am]Llénanos con tu un[G/B]ción [D]
+[Am]Llénanos con tu a[G/B]mor [D]
+[C]Hasta desbor[G/B]dar [D]
+
+[Am]Llénanos con tu po[G/B]der [D]
+[Am]Llénanos con tu un[G/B]ción [D]
+[Am]Llénanos con tu a[G/B]mor [D]
+[C]Hasta desbor[G/B]dar [D]
+
+[C9] [G] [Em] [D]
+Ven, Santo Espíritu
+[C9] [G] [Em] [D]
+Derrama tus dones aquí
+[C9]Con lenguas de [D/F#]fuego
+[G]Reposa tu [C]glo[G/B]ria [Am]
+[D]¡Oh ven! (x2)
+
+Ven, Santo Espíritu…
 `
   },
-  {
+    {
     id: 277,
     titulo: "MIX DEL ESPÍRITU SANTO",
     autor: "Anónimo",
     categoria: "espiritusanto",
     tonoOriginal: "E",
     letra: `
-[E]Manda el fuego, Señor, [A] Manda el [Am]fuego, Señor
-[E]Y bautí[B7]zanos con tu po[E]der. (x2)
+[E]Manda el fuego, Señor
+[A]Manda el [Am]fuego, Señor
+[E]Y bautí[B7]zanos con tu poder (x2)
 
-[E]Señor libéranos, [A] Señor libéranos
-[B7]Señor libéranos con tu po[E]der. (x2)
+[E]Señor libéranos,
+[A]Señor libéranos
+[B7]Señor libéranos con tu po[E]der (x2)
 
-Yo tengo un gozo en el alma (donde?)
-gozo en el alma (donde?)
-gozo en el alma y en mi ser (aleluya gloria a Dios)
-son como rios de agua viva 
-rios de agua viva, rios de agua viva en mi ser 
+El Señor nos da su amor como nadie nos lo dio
+Él nos guía como estrella en la inmensa oscuridad
+Al partir juntos el pan él nos llena de su amor
+Pan de Dios, el pan comamos de amistad
 
-[E]El amor de Dios es maravi[B7]lloso. (x3)
-¡Grande es el amor de [E]Dios!
+Es mi cuerpo tomad y comed
+Es mi sangre tomad y bebed
+Porque yo soy vida, yo soy amor
+Oh Señor, nos reuniremos en tu amor
 
-[E]Tan alto que no puedo estar más [B7]alto que el
-[E]Tan bajo que no puedo estar más [B7]bajo que el
-[E7]Tan ancho que no puedo estar a[A]fuera de el
-[B7]¡Grande es el amor de [E]Dios!
+Yo tengo un gozo en el alma ¿dónde?
+gozo en el alma ¿dónde?
+gozo en el alma y en mi ser
+¡aleluya! ¡gloria a Dios!
+es como ríos de agua viva
+ríos de agua viva, ríos de agua viva en mi ser
+
+[E]El amor de Dios es maravi[B7]lloso x3
+Grande es el amor de [E]Dios
+[E]Tan alto que no puedes ser más [B7]alto que él
+[E]Tan bajo que no puedes ser más [B7]bajo que él
+[E7]Tan ancho que no puedes estar a[A]fuera de él
+[B7]Grande es el amor de [E]Dios
+
+MANDA EL FUEGO SEÑOR…
 `
   },
-  {
+    {
     id: 278,
     titulo: "SECUENCIA DEL ESPÍRITU SANTO",
     autor: "Anónimo",
     categoria: "espiritusanto",
-    tonoOriginal: "Am",
+    tonoOriginal: "Am (capo 1)",
     letra: `
 [Am]Ven, dulce [C]huésped del [Am]alma,
-[C]Descanso de [Am]nuestro esfuerzo.
-[C]Tregua en el [Am]duro trabajo,
-[C]Brisa en las [Am]horas de fuego,
-[C]Gozo que en[Am]juga las lágrimas,
-[C]Y recon[E]forta en los duelos.
+descanso de [C]nuestro [Am]esfuerzo.
+tregua en el [C]duro [Am]trabajo,
+brisa en las [C]horas de [Am]fuego,
+gozo que [C]enjuga las [Am]lágrimas,
+y [C]reconforta en los [E]duelos.
 
-[Am]Ven, Espíritu [C]Santo de Dios,
-[Am]Mándanos tu luz.
-[F]Padre amoroso del [C]pobre,
-[Dm]Don, en tus dones es[E]pléndidos.
+[A] - [A] - [A] - [F+] [F+] [G+] [G]
+
+[Am]Ven, Espíritu Santo de [C]Dios,
+mándanos [Am]tu luz.
+Padre amoroso [Am] [F]del pobre,
+[C]don, en tus [Dm]dones [E]espléndidos.
 [Am]Luz que penetra en las [C]almas:
-[Am]Te necesitamos.
-[F]Fuente del mayor con[C]suelo. Ven
-[Dm]Espíritu Di[E]vino.
+te [Am]necesitamos.
+Fuente del mayor [Am] [F]consuelo. [C]Ven
+[Dm]Espíritu [E]Divino.
+[Am]Ven Espíritu [F]Santo de Dios
+[Am]Ven Espíritu [F]Santo de Dios
+[Am]Ven Espíritu [F]Santo de Dios
 
 [Am]Entra hasta el [C]fondo del [Am]alma,
-[C]Divina [Am]luz y enriquécenos.
+[C]divina [Am]luz y enriquécenos.
 [C]Mira el va[Am]cío del hombre
 [C]Si tú le [Am]faltas por dentro;
-[C]Mira el po[Am]der del pecado
-[C]Cuando no en[E]vías tu aliento.
+[C]mira el po[Am]der del pecado
+[C]cuando no en[E]vías tu aliento.
+[Am]Ven, Espíritu Santo de [C]Dios,
+mándanos [Am]tu luz ...
+
+[Am]Riega la [C]tierra en se[Am]quía,
+[C]sana el co[Am]razón enfermo,
+[C]lava las [Am]manchas, infunde
+[C]calor de [Am]vida en el hielo,
+[C]doma al Es[Am]píritu indómito,
+[C]guía el que [E]tuerce el sendero.
+
+[Am]Reparte tus [C]siete [Am]dones
+[C]según la [Am]fe de tus siervos.
+[C]Por tu bon[Am]dad y tu gracia
+[C]dale al es[Am]fuerzo su mérito;
+[C]salva al que [Am]busca salvarse
+[C]y danos tu [E]gozo eterno.
+[Am]Ven, Espíritu Santo de [C]Dios,
+mándanos [Am]tu luz ...
 `
   },
-  {
+    {
     id: 279,
     titulo: "SANTO ESPÍRITU",
     autor: "Anónimo",
     categoria: "espiritusanto",
     tonoOriginal: "C",
     letra: `
-Intro: [C] [F] [C] / [G] [C] [Am] [F] [C]
+Intro: [C] [F] [C] [G] [C] [Am] [F] [C]
 
-[C]Santo espíritu ven, [G]santo espíritu ven a [C]mi
-[Am]Santo espíritu [F]ven a mi. (x2)
+[C]Santo espíritu ven, santo espíritu [G]ven a [C]mí
+Santo espíritu [Am]ven a [F]mí (x2)
 
-[C]Ven espíritu santo, ven a lle[G]nar mi cora[C]zón
-[Am]Y enciende en el [F]fuego de tu amor.
-[C]Envía hoy tu espíritu. [G]Tu espíritu crea[C]dor
-[Am]Y renueva hoy la [F]tierra y tu cre[C]ación.
+[C]Ven espíritu santo, ven a [G]llenar mi corazón
+[Am]Y enciende en el fuego de tu [F]amor
+[C]Envía hoy tu espíritu. Tu espíritu [G]creador
+[Am]Y renueva hoy la tierra y tu [F]creación
 
-[C]Oh dios que ilumi[G]naste mi cora[C]zón
+[C]Santo espíritu ven, santo espíritu [G]ven a [C]mí
+Santo espíritu [Am]ven a [F]mí (x2)
+
+[C]Oh Dios que ilumi[G]naste mi cora[C]zón
 [Am]Conduce tu espí[F]ritu consola[C]dor.
-[C]Hazme más dócil [G]a tu inspira[C]ción
+[C]Hazme más dócil [G]a tu inspira[C]ción [F#m]
 [Am]Quiero gozar [F]siempre de bien y de tu con[C]suelo.
 
-[D]Santo espíritu ven, [A]santo espíritu ven a [D]mi
-[Bm]Santo espíritu [G]ven a mi. (x2)
+[C]Santo espíritu ven, santo espíritu [G]ven a [C]mí
+Santo espíritu [Am]ven a [F]mí (x2)
+
+Puente: [Am] [Em] [F] [Fm] / [Am] [C] [F] [G]
+
+Santo espíritu [D]ven (santo espíritu ven (ven a mi))
+santo espíritu [A]ven a mi
+Santo espíritu [Bm]ven (santo espíritu ven (a mi)) [G]a mi
+
+[C]Oh Dios que ilumi[G]naste mi cora[C]zón
+[C]Hazme más dócil [G]a tu inspira[C]ción
 `
   },
   // Agregar esta estructura dentro del arreglo 'canciones' en lista_canciones.js
