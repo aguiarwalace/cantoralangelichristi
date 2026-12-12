@@ -3013,58 +3013,6 @@ El vino del dolor y de nuestra alegría,
 El vino que es la fuerza en nuestro diario caminar.
 `
   },
-  {
-  id: 999,
-  titulo: "Pan y vino (Pão e vinho)",
-  autor: "Ministério Amor e Adoração",
-  categoria: "ofertorio",
-  tonoOriginal: "A",
-  linkYoutube: "https://www.youtube.com/watch?v=m_piMLNVbVE&t=3s",
-  letra: `
-  {Intro} [D9] [C#m7] [Bm7]
-{Tab - Intro}
-[D9] [C#m7] [E7(4/9)]
-{E|--5------7/9---4-----------7-------------| 
-B|--5---7---7/9---5-----------7-------------| 
-G|--7-7-----------4---6h7/9---7-------------| 
-D|--0-------------6---7--/9---7-------------| 
-A|----------------4-------------------------| 
-E|------------------------------------------|}
-
-{Primera Parte}
-Pan y[A9] vino te pres[E/G#]entamos en este altar
-una seña[C#m7]l que Tu acep[D9]tas nuestra of[C#m7]erta
-Todo lo que [Bm7]somos dej[Bm7/A]amos aqu[E]í {2x}
-
-{coro}{bold}
-[A/C#]Es un milagro que se [A/C#]hará
-El pan y el [D9]vino en [F°]cuerpo y [F#m7]sangre
-Se transf[Bm]ormarán[E]
-
-[A/C#]No hay [D9]límites para el [A/C#]amor
-Transfó[D9]rmame también mi [F#m7]vida
-Mi Seño[Bm7]r, 
-es T[E]uyo ese milagro de am[A4]or[A9]{/bold}
-
-{Segunda Parte - sube a Ré}
-Pan y v[D9]ino te presen[A]tamos en este a[B#m7]ltar
-una seña[F#m7]l que Tu acep[G9]tas nuestra of[F#m7]erta
-Todo lo que [Em7]somos dejamos aquí[A] {2x}
-
-{coro}{bold}
-[D/C#]Es un mil[G9]agro que se h[F#m7]ará
-El pan y el[G9] vino en cuerpo y[B#m7] sangre
-Se transf[Em7]ormarán    [A]
-
-[D/C#]No hay [G9]límites para el [F#m7]amor
-Transfór[G9]mame también mi v[B#m7]ida
-Mi Seño[Em7]r, 
-es T[A]uyo ese milagro de am[D9]or[Bm7] [Em7]{/bold}
-
-{Final}
-es [A]Tuyo ese milagro de a[D9]mor [Bm7]     [Em7]
-es [A]Tuyo ese milagro de a[D9]mor`
-},
   // --- SECCIÓN: CANTOS DE SANTO No terminado---
   {
     id: 88,
@@ -6753,7 +6701,7 @@ y en Él perma[A]nece.{/bold}
 },
 
     // --- SECCIÓN: CANTOS DE Adoración ---
-     {
+{
     id: 337,
     titulo: "AL CONTEMPLARTE EN LA CRUZ",
     autor: "Anónimo",
@@ -6762,56 +6710,79 @@ y en Él perma[A]nece.{/bold}
     letra: `
 Intro: [Dm] [Bb] [F] [C]
 
-[F]Siendo Dios [C]Fuiste tan humilde
-[Gm]Hombre tu te hiciste [C]Traicionado y rechazado
-[F]Siendo Dios [C]Tomaste mi lugar
-[Gm]Cargaste en tus hombros [C]mis heridas y pecados
+Siendo [F]Dios
+Fuiste [C]tan humilde
+Hombre [Gm]tu te hiciste
+Traicionado [C]y rechazado
 
-[Gm]Fue por mi, [Dm]Te entregaste
-[Bb]Para darme [Gm]vida nueva [C]Y rescatarme
+Siendo [F]Dios
+Tomaste [C]mi lugar
+Cargaste [Gm]en tus hombros
+mis heri[C]das y pecados
 
-[F]Al contemplarte en la Cruz [C]Al contemplar tanto amor
-[Gm]No puedo más que Adorarte [Am]Y mi vida [Bb]entre[C]garte
-[F]Al contemplarte en la Cruz [C]Al contemplar tanto amor
-[Gm]No puedo más que Adorarte [Am]Y mi vida [Bb]entre[C]garte, [F]Jesús.
+Fue [Gm]por mi, Te entre[Dm]gaste
+[Bb]Para darme [Gm]vida nueva
+Y res[C]catarme
 
-[Dm] [Bb] [F] [C] 
+Al contemplar[F]te en la Cruz
+Al contemplar[C] tanto amor
+No puedo [Gm]más que Adorarte
+Y [Am]mi vida [Bb]entre[C]garte
+Al contemplarte [F]en la Cruz
+Al contemplar [C]tanto amor
+No puedo más [Gm]que Adorarte
+Y [Am]mi vida [Bb]entre[C]garte, [F]Jesús
 
-[F]Siendo Dios [C]Tomaste mi lugar
-[Gm]Cargaste en tus hombros [C]mis heridas y pecados
+[Dm] [Bb] [F] [C]
 
-[Gm]Fue por mi [Dm]Te entregaste
-[Bb]Para darme [Gm]vida nueva [C]Y rescatarme.
+Siendo [F]Dios
+Tomaste [C]mi lugar
+Cargaste [Gm]en tus hombros
+mis heri[C]das y pecados
 
-[F]Al contemplarte en la Cruz 
-[C]Al contemplar tanto amor
-[Gm]No puedo más que Adorarte 
-[Am]Y mi vida [Bb]entre[C]garte (2x)
+Fue [Gm]por mi
+Te entre[Dm]gaste
+[Bb]Para darme [Gm]vida nueva
+Y res[C]catarme
 
-(suave/forte) 
-[Bb/D] [C/E] [F]
-[F]Al contemplarte en la Cruz [C]Al contemplar tanto amor
-[Gm]No puedo más que Adorarte [Am]Y mi vida [Bb]entre[C]garte
-[F]Al contemplarte en la Cruz [C]Al contemplar tanto amor
-[Gm]No puedo más que Adorarte [Am]Y mi vida [Bb]entre[C]garte, [F]Jesús.
+Al contemplar[F]te en la Cruz
+Al contemplar[C] tanto amor
+No puedo [Gm]más que Adorarte
+Y [Am]mi vida [Bb]entre[C]garte
+Al contemplarte [F]en la Cruz
+Al contemplar [C]tanto amor
+No puedo más [Gm]que Adorarte
+Y [Am]mi vida [Bb]entre[C]garte
+
+(suave / forte) [Bb/D] [C/E] [F]
+Al contemplar[F]te en la Cruz
+Al contemplar[C] tanto amor
+No puedo [Gm]más que Adorarte
+Y [Am]mi vida [Bb]entre[C]garte
+Al contemplarte [F]en la Cruz
+Al contemplar [C]tanto amor
+No puedo más [Gm]que Adorarte
+Y [Am]mi vida [Bb]entre[C]garte, [F]Jesús
 
 [F] [Bb] [F] [C] [F]
 `
   },
-  {
-  id: 338,
-  titulo: "ANÍMATE",
-  autor: "Verónica Sanfilippo",
-  categoria: "adoracion",
-  tonoOriginal: "Am (capo 1)",
-  letra: `
-[Am]Ya confe[G]sé mi fe ante [C]ti,
+{
+    id: 338,
+    titulo: "ANÍMATE",
+    autor: "Verónica Sanfilippo",
+    categoria: "adoracion",
+    tonoOriginal: "Am (capo 1)",
+    letra: `
+Intro: [Am] [G] [C] [F] [G]
+
+[Am]Ya confe[G]se mi fe ante [C]ti,
 [Am]Hoy me re[G]velaste el ca[C]mino que ele[F]gí.
 [Am]Que es renun[G]ciar a todo [C]lo que un día fui,
 [Am]Cargar mi [G]cruz y segui[C]rte hasta el [F]fin.
 
 [Am]Y en esta [G]vida junto a [C]ti,
-[Am]Me en[G]señas que no [C]solo se trata de [F]mi.
+[Am]Me en[G]sañas que no [C]solo se trata de [F]mi.
 [Am]Me invitas [G]a que abra el [C]corazón,
 [Am]Para mir[G]ar al otro y [C]ver en su inte[F]rior.
 
@@ -6829,63 +6800,67 @@ Oh a[Am]ní[G]ma[C]te,
 A perde[F]rte en mí,
 una y [G]otra vez.
 Oh a[Am]ní[G]ma[C]te,
-a que tu [F]vida sea res[G]puesta de amor.[Am][G][C][F][G] 
+a que tu [F]vida sea mi res[G]puesta de amor.
+[Am] [G] [C] [F] [G]
 
 Y con tu gracia yo me a[Am]ni[G]ma[C]ré,
 A sa[F]lir de mí, [G]de morir a mi.
 Yo me a[Am]ni[G]ma[C]ré,
 Cargar[F]é mi cruz [G]y te seguiré.
 Yo me a[Am]ni[G]ma[C]ré,
-a perde[F]rme en ti, Una y [G]otra vez.
-Yo me a[Am]ni[G]ma[C]ré, 
-a que mi [F]vida sea respu[G]esta de amor.[Am][G][C][F][G] 
+a perde[F]rme en ti, Una u [G]otra vez.
+Yo me a[Am]ni[G]ma[C]ré,
+a que mi [F]vida sea respu[G]esta de amor.
+[Am] [G] [C] [F] [G]
 
-Yo [Am]quiero que mi [F]vida sea resp[G]uesta de amor.[Am][G][C][F][G] [Am] 
+Ooh
+Yo [Am]quiero que mi [F]vida sea resp[G]uesta de amor.
+[Am] [G] [C] [F] [G] [Am]
 `
-},
+  },
   {
-  id: 339,
-  titulo: "APÓSTOL DE TU LUZ",
-  autor: "Anónimo",
-  categoria: "adoracion",
-  tonoOriginal: "C (capo 1)",
-  letra: `(capo 1)
-Intro: [C] [F] [G] [(x2)]
+    id: 339,
+    titulo: "APÓSTOL DE TU LUZ",
+    autor: "Anónimo",
+    categoria: "adoracion",
+    tonoOriginal: "C (capo 1)",
+    letra: `
+Intro: [C] [F] [G] (x2)
 
 [C]Sentí muy dentro la[F]tir mi cora[G]zón
-[C]mire tu rostro y [F]luego oí tu voz y te creí [Dm] 
-creí en tu forma de [G]amar y en tu forma de [C]vivir [F] [G] 
+[C]mire tu rostro y [F]luego oí tu voz y te [Dm]creí
+creí en tu forma de a[G]mar y en tu forma de [C]vivir [F] [G]
 
-[C]dijiste vayan yo [F]los envío a[G]hí
-[C]donde tu hermano ne[F]cesite oír hablar de mi [Dm] 
+[C]Dijiste vayan yo [F]los envío a[G]hí
+[C]Donde tu hermano ne[F]cesite oír hablar de [Dm]mi
 del [G]amor
 
-[C]Le digo si a tu en[F]vío 
-[G]ya quiero empezar a [C] andar,
+[C]Le digo si a tu en[F]vío
+ya [G]quiero empezar a [C]andar,
 decirle al mundo que estas [F]vivo
-que el [G]camino y la ver[Am]dad eres [Dm]Tú
-quiero [G]ser apóstol de tu [Am]luz [G] [F] 
+que el ca[G]mino y la ver[Am]dad eres [Dm]tu
+quiero [G]ser apóstol de tu [Am]luz [G] [F]
 
 [F]bajo tu luz mi [G]fe no tiene [C]lími[Am]tes
-[F]bajo tu luz mi [G]fe no tiene [C]límites [F] [G] 
+[F]bajo tu luz mi [G]fe no tiene [C]límites [F] [G]
 
 [C]Mi voz se ha vuelto un [F]eco de tu [G]voz
 [C]Y en cada paso encu[F]entro una razón para [Dm]seguir,
-para nunca du[G]dar, yo sé que hablas por [C]mi [F][G] ,
+para nunca du[G]dar, yo sé que hablas por [C]mi [F] [G]
 [C]Me has dado fuerzas para [F]poder cam[G]biar,
-[C]Sé que mis ojos te [F]pueden reflejar, Señor yo [Dm]estoy 
+[C]Sé que mis ojos te [F]pueden reflejar, Señor yo [Dm]estoy
 [G]dispuesto.
 
-[C]Le digo si a tu en[F]vío 
-[G]ya quiero empezar a [C] andar,
+[C]Le digo si a tu en[F]vío
+ya [G]quiero empezar a [C]andar,
 decirle al mundo que estas [F]vivo
-que el [G]camino y la ver[Am]dad eres [Dm]Tú
-quiero [G]ser apóstol de tu [Am]luz [G] [F] 
+que el ca[G]mino y la ver[Am]dad eres [Dm]tu
+quiero [G]ser apóstol de tu [Am]luz [G] [F]
 
 [F]bajo tu luz mi [G]fe no tiene [C]lími[Am]tes
-[F]bajo tu luz mi [G]fe no tiene [C]lími[Am]tes [F][G]
+[F]bajo tu luz mi [G]fe no tiene [C]lími[Am]tes [F] [G]
 `
-}, 
+  }, 
   {
     id: 340,
     titulo: "AQUÍ ESTOY YO",
@@ -6895,111 +6870,118 @@ quiero [G]ser apóstol de tu [Am]luz [G] [F]
     letra: `
 Intro: [G] [C]
 
-[G]No quiero perder [Em]Las cosas que me quedan por hacer,
-[C]Las cosas que me quedan por vi[G]vir en ti.
-[G]No quiero olvidar [Em]Las cosas que planeaste para mi,
-[C]Los sueños que me diste quiero [G]ver cumplir.
+No [G]quiero perder
+Las cosas que [Em]me quedan por hacer
+Las cosas que me [C]quedan por vi[G]vir en ti
+[G]No quiero olvidar
+Las cosas que planeaste [Em]para mí
+Los sue[C]ños que me diste lograré, por [D]ti
 
-[D]Aquí estoy yo, [C]listo para lo que [G]quieras,
-[D]Aquí estoy yo, [C]en tus manos mi [G]vida entera.
-[Em]Úsame [D]Señor, [C]úsame [G]Señor,
-[D]Aquí es[C]toy yo. [G]
+[G]No tienes que buscar a nadie más
+Yo quie[D]ro ir
+Aquí está mi tiempo, Aquí están mis [C]horas
+Aquí es[D]toy yo
+Mi [G]vida es para ti
+Y en ti la quiero inver[D]tir, Aquí están mis manos
+Aquí está mi [C]voz
+Aquí estoy [D]yo, aquí es[C]toy [D]yo
 
-[G]Listo quiero estar, [Em]Los dones que me diste voy a usar,
-[C]Los años que me has dado vi[G]viré Por ti.
-[G]Voy a conquistar [Em]La tierra que me diste sin dudar,
-[C]Viviré por [G]ti.
-`},
+[G]Listo quiero estar, [Em]los dones que me diste voy a usar,
+[C]los años que me has dado vi[G]viré por ti.
+[G]Voy a conquistar [Em]la tierra que me diste sin dudar,
+[C]viviré por [G]ti.
+`
+  },
   {
-  id: 342,
-  titulo: "CONFESIÓN DE FE",
-  autor: "Verónica Sanfilippo",
-  categoria: "adoracion",
-  tonoOriginal: "C (capo 1)",
-  letra: `
+    id: 342,
+    titulo: "CONFESIÓN DE FE",
+    autor: "Verónica Sanfilippo",
+    categoria: "adoracion",
+    tonoOriginal: "C (capo 1)",
+    letra: `
 Intro: [F] [G] [C] [Am] [G] [C]
 
-[F] Muchas cosas me han con[G]tado de [C]ti
-[Am] Tus milagros y lo que hi[G]ciste por [C]mi
-[F] Sin embargo no supe de [G]ti se[C]ñor
-[Am] Hasta que por fin tu a[G]mor me conquis[C]to
+[F]Muchas coas me [G]han contado de [C]ti
+[Am]Tus milagros y lo [G]que hiciste por [C]mi
+[F]Sin embargo no [G]supe de ti, [C]Señor
+[Am]Hasta que porfin [G]tu amor me conquis[C]to
 
-[F] [G] [C] Ohh [Am] oohh [G] oohh [C] ooohh
+[F] [G] [C] Ohh [Am]oohh [G]oohh [C]ooohh
 
-[F] Y si pre[G]guntas [C] ¿quién eres tu?
-[Am] Quien [G] es Je[C]sús
-[F] Es quien me [G] salva, me da [C] vida y paz
-[Am] El hijo de dios [G] vivo, mi camino y mi ver[C]dad
+Y si preguntas ¿[F]quien [G]eres [C]tu?
+[Am]Quien [G]es Je[C]sús
+[F]Es quien me sal[G]va, me da vida y [C]paz
+[Am]El hijo de Dios vi[G]vo, mi camino y [C]mi verdad
 
-[F] [G] [C] Ooh [Am] oooh [G] ooh [C] oooh
+[F] [G] [C] Ooh [Am]oooh [G]ooh [C]oooh
 
-[F] Es esta mi confe[G]sión de fe se[C]ñor
-[Am] Se que habitas en mi [G]cora[C]zón
-[F] Me has dado un nombre que [G]marca mi mi[C]sión
-[Am] Y quieres que se cumpla en [G]mi tu plan de a[C]mor
+[F]Es esta mi confe[G]sión de fe, Se[C]ñor
+[Am]Se que habitas en mi [G]cora[C]zón
+[F]Me has dado un nombre que [G]marca mi mi[C]sión
+[Am]Y quieres que se cumpla en [G]mi tu plan de a[C]mor
 
-[F] Y si pre[G]guntas [C] quién eres tu?
-[Am] Quien [G] es Jesús
-[F] Es quien me [G] salva, me da [C] vida y paz
-[Am] El hijo de dios [G] vivo, mi camino y mi ver[C]dad (x2)
+[F]Y si pre[G]guntas ¿[C]quien eres tu?
+[Am]Quien [G]es Jesús
+[F]Es quien me [G]salva, me da [C]vida y paz
+[Am]El hijo de Dios [G]vivo, mi camino y mi ver[C]dad (x2)
 
-[F] [G] [C] Ooooh [Am] oooh [G] oooh [C] oooh
+[F] [G] [C] Ooooh [Am]oooh [G]oooh [C]oooh
 
-[F] Es esta mi confe[G]sión de fe se[C]ñor
-[Am] Se que habitas en mi [G]cora[C]zón
+[F]Es esta mi confe[G]sión de fe, Se[C]ñor
+[Am]Se que habitas en mi [G]cora[C]zón
 `
-},
+  },
   {
-  id: 343,
-  titulo: "DÉJATE",
-  autor: "Pais misión",
-  categoria: "adoracion",
-  tonoOriginal: "C (capo 1)",
-  letra: `(capo 1)
-[C] Hace ya tiempo que comprendí
-[F] Tú me bus[G] caste en todas [C] partes
-[Am] La llama que un día empe[Em] zó a fallar
-[F] Tú no de[G] jaste se apa[C] gase
+    id: 343,
+    titulo: "DÉJATE",
+    autor: "Pais misión",
+    categoria: "adoracion",
+    tonoOriginal: "C (capo 1)",
+    letra: `
+Hace ya tiempo que compren[C]dí
+[F]Tú me buscaste [G]en todas [C]partes
+[Am]La llama que un día empezó a [Em]fallar
+[F]Tú no dejaste se apa[G]gase
 
-[C] Yo lo contemplo y digo ¿qué será?
-[F] Será que es[G] taba equi[C] vocado
-[Am] Y he descubierto que este [Em] loco está
-[F] De amor mu[G] riendo porque le [C] ame
+[C]Yo lo contemplo y digo ¿qué será?
+[F]Será que es[G]taba equi[C]vocado
+[Am]Y he descubierto que este [Em]loco está
+[F]De amor mu[G]riendo porque le [C]ame
 
-[C] Yo no he querido saber más
-[F] De la lo[G] cura que me [C] late
-[Am] Pero la fiebre quiere re[Em] gresar
-[F] Y Él no de[G] jó de predi[C] carme
+[C]Yo no he querido saber más
+[F]De la lo[G]cura que me [C]late
+[Am]Pero la fiebre quiere re[Em]gresar
+[F]Y Él no de[G]jó de predi[C]carme
 
 Y Tú me dices…
-[C] Déja [G] te, [F] que te con [G] suma este [Am] fuego [Em]
-[F] No apa [G] gues ya más esta ho [Am] guera [Em]
-[F] Que si no hay fuego no ha [G] brá luz
+[C]Dé[G]jate, [F]que [G]te consuma [Am]este [Em]fuego
+[F]No [G]apagues ya más esta [Am]ho[Em]guera
+[F]Que si no hay fuego no ha[G]brá luz
 
-[C] Créeme que estoy clavado
-[F] Porque te [G] amo [C]
-[Am] No encontrarás en [Em] otro lado
-[F] Quien quiera [G] ya morir por [C] ti
+[C]Créeme que estoy clavado
+[F]Porque te [G]amo [C]
+[Am]No encontrarás en [Em]otro lado
+[F]Quien quiera [G]ya morir por [C]ti
 
-[C] No tengas miedo no te deja [G] ré
-[Am] Las veces [Em] que tú me reclames
-[C] Yo gozo al ver que quieres re [G] gresar
-[Am] Déjame [Em] que Yo te levante
+[C]No tengas miedo no te deja[G]ré
+[Am]Las veces [Em]que tú me reclames
+[C]Yo gozo al ver que quieres re[G]gresar
+[Am]Déjame [Em]que Yo te levante
 
-[F] Señor no ves que quiero re [C] gresar
-[Dm] Pero me [G] pesa mi pasado
-[C] Acaso pides lo que no [G] sé dar
-[Am] El tiempo me ha lim [Em] piado el alma
+[F]Señor no ves que quiero re[C]gresar
+[Dm]Pero me [G]pesa mi pasado
+[C]Acaso pides lo que no [G]sé dar
+[Am]El tiempo me ha lim[Em]piado el alma
 
-[F] Tanto he besado el suelo ¿no lo [C] ves?
-[Dm] Mis manos se han ce [G] rrado tanto
-[Am] No te preocupes no te deja [Em] ré
-[F] Mi vida [G] cambio por la [C] tuya
+[F]Tanto he besado el suelo ¿no lo [C]ves?
+[Dm]Mis manos se han ce[G]rrado tanto
+[Am]No te preocupes no te deja[Em]ré
+[F]Mi vida [G]cambio por la [C]tuya
 
-Y tú me dices… [C] Déja [G] te… [F] No apa [G] gues ya más esta ho [C] guera
-[F] Que Yo en [G] cendí en tu cora [C] zón.
+Y tú me dices… [C]Déja[G]te… [F]No apa[G]gues ya más esta ho[C]guera
+[F]Que Yo en[G]cendí en tu cora[C]zón.
 `
-},
+  },
   {
     id: 344,
     titulo: "DELANTE DEL REY",
@@ -7007,29 +6989,30 @@ Y tú me dices… [C] Déja [G] te… [F] No apa [G] gues ya más esta ho [C] gu
     categoria: "adoracion",
     tonoOriginal: "A",
     letra: `
-[A]Ven Se[E]ñor Jesús,
-[F#m]El corazón ya late fuerte al [C#m]verte a ti,
-[D]tu gracia quiero en mi [A]vida recibir,
-[Bm]sin tu bendición Señor, no [E]se vivir.
+[A]Ven [E]Señor Jesús
+El [F#m]corazón ya late fuerte [C#m]al verte a ti
+tu gra[D]cia quiero en [A]mi vida recibir,
+sin tu [Bm]bendición Se[E]ñor, no se vivir.
 
-[A]Ven Se[E]ñor Jesús,
-[F#m]Mirar el pueblo entorno a ti me [C#m]hace acordar,
-[D]la multitud que aguar[A]daba tu llegar,
-[Bm]Ven Oh Santo de Israel, pasa también [E]en este lugar.
+[A]Ven [E]Señor Jesús,
+Mirar [F#m]el pueblo entorno a ti [C#m]me hace acordar,
+la [D]multitud que aguardaba [A]tu llegar,
+Ven Oh [Bm]Santo de Israel, pasa también
+[E]en este lugar.
 
-[D]Es el Rey, y al frente [E]nuestro está, 
-es fe[C#m]liz quien le a[D]dora,
-[D]Es Jesús el gran ma[E]estro y Rey,
-que a[C#m]quí, muy cerca se [D]deja encontrar,
-delante [D]del Rey de Reyes, 
-las rodi[Bm]llas se [E]han de do[A]blar.
+Es el [D]Rey, y al fren[E]te nuestro está,
+es [C#m]feliz quien [D]le adora,
+Es [D]Jesús el [E]gran maestro y Rey,
+que [C#m]aquí, muy cer[D]ca se deja encontrar,
+delan[D]te del Rey de Reyes,
+las [Bm]rodillas [E]se han [A]de doblar.
 
-[D]Es el Rey, y al frente [E]nuestro está, 
-es fe[C#m]liz quien le a[D]dora,
-[D]Es Jesús el gran ma[E]estro y Rey,
-que a[C#m]quí, muy cerca se [D]deja encontrar,
-delante [D]del Rey de Reyes, 
-las rodi[Bm]llas se [E]han de do[A]blar. (x3)
+Es el [D]Rey, y al fren[E]te nuestro está,
+es [C#m]feliz quien [D]le adora,
+Es [D]Jesús el [E]gran maestro y Rey,
+que [C#m]aquí, muy cer[D]ca se deja encontrar,
+[delan[D]te del Rey de Reyes,
+las [Bm]rodillas [E]se han [A]de doblar.] x3
 `
   },
   {
@@ -7037,22 +7020,33 @@ las rodi[Bm]llas se [E]han de do[A]blar. (x3)
     titulo: "DIGNO DE ALABAR",
     autor: "Anónimo",
     categoria: "adoracion",
-    tonoOriginal: "A",
+    tonoOriginal: "A (capo 2)",
     letra: `
-[A]Levanto mis manos, [F#m]Cierro mis ojos,
-[D]Para proclamar tu [E]nombre, [A]Dios de poder. (x2)
+[A]Levanto mis manos
+Cierro [F#m]mis ojos,
+[D]Para proclamar [E]tu nombre,
+Dios de po[A]der. (x2)
 
-[D]Digno de ala[E]bar, Señor, [F#m]Gloria y ma[E]jestad, sean [A]a ti,
-[D]Rey de la cre[E]ación, [F#m]Por [E]siempre [A]Ameeeen.
+Digno de [D]alabar, [E]Señor,
+Gloria y [F#m]majestad, [E] [A]sean a ti,
+Rey de la cre[D]ación,
+Por [E]siempre [F#m]A[E]me[A]eeen
 
-[A]Levanto mis manos, [F#m]Cierro mis ojos,
-[E]Para proclamar tu nombre, [F#m]Dios [E]de podeeeee[A]er.
+[A]Levanto mis manos
+Cierro [F#m]mis ojos,
+Para proclamar tu [E]nombre,
+Dios de po[F#m]de[E]eeeee[A]er.
 
-[D]Digno de ala[E]bar, Señor, [F#m]Gloria y ma[E]jestad, sean [A]a ti,
-[D]Rey de la cre[E]ación, [F#m]Por [E]siempre [A]Ameeeen.
+Digno de [D]alabar, [E]Señor,
+Gloria y [F#m]majestad, [E] [A]sean a ti,
+Rey de la cre[D]ación,
+Por [E]siempre [F#m]A[E]me[A]eeen
+
+Rey de la cre[D]ación,
+Por [E]siempre [F#m]A[E]me[A]eeen
 `
   },
-   {
+  {
     id: 346,
     titulo: "DIME PADRE",
     autor: "Anónimo",
@@ -7061,54 +7055,62 @@ las rodi[Bm]llas se [E]han de do[A]blar. (x3)
     letra: `
 Intro: [Bm]
 
-[Bm]Dime Padre ¿Qué po[Em7]demos hacer? Tus hijos se [A]pierden y no en[F#]tiendo por [Bm]qué, [A] 
-[Bm]Dime Padre, cada [Em7]día se alejan más y de ver[A]dad que no he [F#]hecho nada mal,
-[Bm]pero curan sus he[A]ridas con lo que no les cu[G]rará.
+Dime [Bm]Padre ¿Qué [Em7]podemos hacer? [A]Tus [F#]hijos [Bm]se [A]
+pierden y no entiendo por qué
+Dime [Bm]Padre, cada [Em7]día se alejan más y de [A]verdad [F#]que
+no he hecho nada mal,
+pero [Bm]curan sus heridas [A]con lo que [G]no les curará.
 
-[G]Les di el Mandamiento del a[Bm]mor me crucificaría mil veces [A]más,
-[D]pero ellos [F#]huyen de su cre[G]ador y de su eterna felicidad.
-[G]Y es que los hemos hecho [Em]tan libres que a veces me duele pen[A]sar,
-[F#]que este don, que este regalo lo utili[Bm]cen para el mal.
+Les di [G]el Mandamien[Bm]to del amor me crucifica[A]ría
+mil veces más,
+pero [D]ellos huyen de su [F#]creador y de [G]su eterna
+felicidad.
+[G]Y es que los hemos [Em]hecho tan libres que [A]a veces
+me duele pensar
+que este [F#]don, que este regalo lo utili[Bm]cen para el mal.
 
-[Bm]Dime Padre, ¿Cómo a [Em7]nuestra familia reunir?,
-[A]les ofrecemos la eter[F#]nidad, [Bm]pero pre[A]fieren huir.
-[Bm]Dime Padre, ¿Cómo ablan[Em7]dar su corazón?
-[A]¿Cómo quitar esta co[F#]raza formada por el do[Bm]lor?
+Dime [Bm]Padre, ¿Cómo a [Em7]nuestra familia reunir?,
+les ofre[A]cemos la eter[F#]nidad, pero pre[Bm]fieren [A]huir.
+Dime [Bm]Padre, ¿Cómo ablan[Em7]dar su corazón?
+¿Cómo qui[A]tar esta co[F#]raza formada por el do[Bm]lor?
 
-[G]Si supieran cuánto les a[Em]mamos, si supieran que todo tiene un por [A]qué
-Dime Padre, ¿Cómo sus [D]almas acoger?.
+[G]Si supieran cuánto les a[Em]mamos, si supieran que
+todo tiene un por qué
+Dime [A]Padre, ¿Cómo sus [D]almas acoger?.
 [Em]Si supieran que [F#]ahora somos depen[Bm]dientes [A]de que [G]nuestra creación nos quiera
-[Gm]Nuestro único deseo es que sus [A]almas estén llenas. 
+[Gm]Nuestro único deseo es que sus [A]almas estén llenas.
 
-[Bm]Dime Padre, ¿Cómo les expli[Em7]camos que son [A]lo que [F#]más a[Bm]mamos? [A] 
-[Bm]Dime Padre, ¿Cómo les [Em7]guiamos a a[A]quello que les com[F#]pleta
-si es que se [Bm]refugian en [A]falsas metas? 
+Dime [Bm]Padre, ¿Cómo les expli[Em7]camos que son [A]lo que [F#]más a[Bm]mamos? [A]
+Dime [Bm]Padre, ¿Cómo les [Em7]guiamos a a[A]quello que les com[F#]pleta
+si es que se [Bm]refugian en [A]falsas metas?
 
 [G]Y nos destroza [Gm]verles odiarse, verles o[Bm]diarse con tanta fuerza.
 [Em]Dime Padre, ¿[F#]Cómo parar este do[Bm]lor?
-[Em]Quiero que me [F#]quieran pero no es obli[Bm]gación. [B7] 
+[Em]Quiero que me [F#]quieran pero no es obli[Bm]gación. [B7]
 [Em]Les mi[A]ro con mis ojos, [D]llenos de compasión
-[Em]y te aseguro que a[Em]cepto cualquier tipo de per[D]dón. 
+[Em]y te aseguro que a[Em]cepto cualquier tipo de per[D]dón.
 
 [Em]Solo nos queda espe[Bm]rar a que escuchen nuestra voz
 [D]y que vean las puertas a[A]biertas de este cielo acogedor.
 [Em]Qué siempre serán bienve[Bm]nidos a los brazos de este corazón
-[D]que solo quiere [A]verlos unidos en la [G]tierra con su Salva[Gm]dor. 
+[D]que solo quiere [A]verlos unidos en la [G]tierra con su Salva[Gm]dor.
 
 [Bm]Y me hago pan, pero no me [Em]ven. Me cuelo en sus pensamientos, pero no me ven
 [A]Me meto en sus entrañas una y otra [D]vez. [A/C#]Lloro todos los días pero no me ven
 [Bm]Dime Padre qué puedo ha[Em]cer, tus hijos se pierden y se alejan
-[F#]y me da miedo que no [Bm]sepan volver. 
+[F#]y me da miedo que no [Bm]sepan volver.
 
-(Instrumental: [Em] [F#m] [Bm] - [G] - [A] | [Em] [F#m] [Bm] - [D] - [E] x2)
+(Instrumental: [Em] [F#m] [Bm] - [G] - [A] | [Em] [F#m] [Bm] - [D] - [E] x2 [B])
 
 [G]Pa[A]pá, deja[D]rán de llorar.
 [G]Espero que esos ca[A]minos vacíos se [D]puedan solucionar.
 [G]Espe[A]raré hasta el [D]último se[A]gundo para [G]volverlo a intentar,
-[A]no me rendiré, quiero a tus [Gm]hijos [Em]de ver[A]dad. 
+[A]no me rendiré, quiero a tus [Gm]hijos [Em]de ver[A]dad.
 
-[G]No ven qué bien ya he ven[A]cido a la ser[D]piente que [A/C#]les hace tem[Bm]blar.
-[G]Ya la ha pisado mi [A]Madre, solo tienen que [D]mirarme y vivirán. 
+No [G]ven qué [A]bien ya he venci[D]do a la [A/C#]serpiente [Bm]que
+les hace temblar.
+Ya la ha pi[G]sado mi Madre, [A]solo [D]tienen que
+mirarme y vivirán.
 `
   },
   {
@@ -7124,45 +7126,50 @@ Intro: [G] [D] [Em] [C]
 
 [G]Es el cielo en la tierra, Aquí veo tu gloria,
 [D]Regalo de amor, de tu corazón,
-[Em]Es el cielo en la tierra, este es mi lu[C]gar. (x2)
+[Em]Es el cielo en la tierra, [C]este es mi lugar. (x2)
 
 [G]Mi alma sedienta, [D]De misericordia, [Em]Necesita de ti, [C]Señor ven a mi.
 [G]Pobre te busco, [D]humilde me acerco, [Em]A ti oh Jesús, [C]a tu inmenso amor.
 
-[G]Maestroooo, [D]que bueno, [Em]Que bello, que bello estar a[C]quí (x3)
+[G]Es el cielo en la tierra, Aquí veo tu gloria,
+[D]Regalo de amor, de tu corazón,
+[Em]Es el cielo en la tierra, [C]este es mi lugar. (x2)
+
+[G]Maestroooo, que [D]bueno,
+[Em]Que bello, que bello estar a[C]quí (x3)
 
 [G]Es el cielo en la tierra, Aquí veo tu gloria,
 [D]Regalo de amor, de tu corazón,
-[Em]Es el cielo en la tierra, este es mi lu[C]gar. (x2)
+[Em]Es el cielo en la tierra, [C]este es mi lugar. (x2)
 `
   },
   {
-  id: 348,
-  titulo: "EL QUE MUERE POR MI",
-  autor: "Anónimo",
-  categoria: "adoracion",
-  tonoOriginal: "D",
-  letra: `
-[D]Todo empezó en una [G]cruz
-[Bm]Donde un hombre murió y un [A]Dios se entregó
-[D]Silenciosa la muerte lle[G]gó
-[Bm]Extinguiendo la luz que en un [A]grito se ahogó
+    id: 348,
+    titulo: "EL QUE MUERE POR MI",
+    autor: "Anónimo",
+    categoria: "adoracion",
+    tonoOriginal: "D",
+    letra: `
+[D]Todo empezó en [G]una cruz
+Donde un hombre mu[Bm]rió y un Dios se entre[A]gó
+[D]Silenciosa la muerte [G]llegó
+Extinguiendo la [Bm]luz que en un grito se aho[A]gó
 
-[D]Viendo su faz de do[G]lor
-[Dm]Una madre lloró y su [A]amigo calló
-[D]Pero siendo una entre[G]ga de amor
-[Bm]Su ca[A] mino si[G]guió y en algún otro lado
-[A]Una luz se encen[D] dió[A]
+[D]Viendo su faz [G]de dolor
+Una madre [Dm]lloró y su [A]amigo calló
+[D]Pero siendo una entrega [G]de amor
+Su camino [Bm]siguió [A]y en algún otro [G]lado
+Una [A]luz se encen[D]dió [A]
 
-[G]Siendo hombre, amigo, es[A]clavo y ma[Bm]estro
-[A]Siendo carga pe[G]sada, profesor y aprendiz
-[A]Entregó hasta su [A]cuerpo en el pan y en la [D]vid
+[G]Siendo hombre, [A]amigo, esclavo y maes[Bm]tro
+Siendo carga pesada, profe[A]sor y apren[G]diz
+[A]Entregó hasta su cuer[A]po en el pan y en la [D]vid
 
-[Bm]Desde en[G]tonces lo he visto cami[D]nar a mi [A]lado [Bm]
-A ese [G]Dios que se hu[D]milla y [A]muere por [Bm]mí
-Es la [G]barca en mi [D]playa, el [A]ruido del si[Bm]lencio
-Que se [G]acerca a su [D]hijo y me a[A]braza fe[Em]liz
-Que se [G]acerca a su [A]hijo y me abraza fe[D]liz
+[Bm]Desde [G]entonces lo he [D]visto caminar [A]a mi [Bm]lado
+A [G]ese Dios que se [D]humilla y [A]muere por [Bm]mí
+Es la [G]barca en mi [D]playa, el [A]ruido del [Bm]silencio
+Que se [G]acerca a su [D]hijo y me [A]abraza [Em]feliz
+[G]Que se acerca a su [A]hijo y me abraza fe[D]liz
 
 Viendo un humilde calvario
 Con un rostro cansado, soporta la cruz
@@ -7172,7 +7179,7 @@ Me acoge otra vez
 
 Siendo fuego, paloma, el agua, y el viento
 Siendo un niño inocente, un padre y pastor
-Voy a aceptar mi ofrenda que mi vida señor
+Voy a aceptar mi ofrenda que mi vida Señor
 
 Desde entonces lo he visto caminar a mi lado
 A ese Dios que se humilla y muere por mí
@@ -7180,8 +7187,8 @@ En la barca en mi playa, el ruido del silencio
 Que se acerca a su hijo y me abraza feliz
 Que se acerca a su hijo y me abraza feliz
 
-[G]Y si ahora yo a[A]cepto esa cruz
-[F#m]Fue por esa per[Bm]sona, [A]ese [G]Dios
+[G]Y si ahora yo [A]acepto esa cruz
+[F#m]Fue por esa per[Bm]sona, ese Dios [A] [G]
 [A]Fue por Cristo Je[D]sús [A]
 
 Desde entonces lo he visto caminar a mi lado
@@ -7190,52 +7197,65 @@ En la barca en mi playa, el ruido del silencio
 Que se acerca a su hijo y me abraza feliz
 Que se acerca a su hijo y me abraza feliz
 `
-},
-  {
+  },
+{
     id: 349,
     titulo: "ENCONTRÉ MI LUGAR",
     autor: "Anónimo",
     categoria: "adoracion",
     tonoOriginal: "C",
     letra: `
-[C]A Tus pies, [Am]Soy feliz, [F]Jesús mi Rey, [G]Vivo por Ti.
-[C]Encontré, [Am]Mi lugar, [F]Tu corazón, [Dm]Es mi hogar.
-[Am]Bendita la hora en [G]que me acer[Dm]qué,
-[Am]Bendito el momento en [G]que Te escu[Dm]ché,
-[Am]Que hermoso llamado, que [G]hermosa Tu [Dm]voz,
-[Am]Me Llama mi Amado, y [C]yo te [G]digo Señor:
+[C]A Tus pies, [Am]Soy feliz,
+Jesús mi [F]Rey, [G]Vivo por Ti.
+[C]Encontré, [Am]Mi lugar,
+Tu [F]corazón, [Dm]Es mi hogar.
 
-[F]Aquí es[Am]toy, [G]A ofrecerme, [F]Aquí es[Am]toy, [G]A entregarme,
-[Dm]Aquí es[Am]toy, [G]A servirte, [F]Aquí es[C]toy, [G]A adorarte.
+Bendita la [Am]hora en que me [G]acer[Dm]qué,
+Bendito el [Am]momento en [G]que Te [Dm]escuché,
+Que hermoso [Am]llamado, que [G]hermosa Tu [Dm]voz,
+Me Llama mi [Am]Amado,
+Y yo te [C]digo [G]Señor:
 
-[Dm]Aquí está mi tiempo, [Am]Aquí está mi his[G]toria,
-[Dm]Aquí está mi vida, [Am]A Tú disposi[G]ción. (x2)
-[Dm]Mi vida es [Am]tuya Se[G]ñor. [Dm] [Am] [G]
+Aquí [F]estoy [Am]
+A [G]ofrecerme,
+Aquí [F]estoy [Am]
+A [G]entregarme,
+Aquí [Dm]estoy [Am]
+A [G]servirte,
+Aquí [F]estoy [C]
+A [G]adorarte.
+
+Aquí está mi [Dm]tiempo,
+[Am]Aquí está mi [G]historia,
+Aquí está mi [Dm]vida,
+[Am]A Tu disposi[G]ción. (x2)
+Mi [Dm]vida es tuya [Am]Señor [G] [Dm] [Am] [G]
 `
   },
   {
-  id: 350,
-  titulo: "ES EL SEÑOR",
-  autor: "Anónimo",
-  categoria: "adoracion",
-  tonoOriginal: "Dm",
-  letra: `
+    id: 350,
+    titulo: "ES EL SEÑOR",
+    autor: "Anónimo",
+    categoria: "adoracion",
+    tonoOriginal: "Dm",
+    letra: `
 Intro: [Bm] [F] [C] [C]
 
-[Dm] Confiaré y [Bb] no temeré,
-[F] Porque él es mi fuerza [C] Y mi protección
-[Dm] Aunque oscuros, [Bm] Sean los cielos
-[Gm] O fuerte sople el viento, [C] Dios tiene el control
+[Dm]Confiaré y no [Bb]temeré,
+Porque él es mi [F]fuerza
+Y mi [C]protección
+Aunque [Dm]oscuros, Sean los [Bm]cielos
+O [Gm]fuerte sople el viento, Dios [C]tiene el control
 
-[Bm] Es el señor
-[F] Quien conduce mi barca
-[C] En medio de tormentas
-[Dm] En medio de las aguas
-[Bm] Es el señor
-[F] De la tierra y los mares
-[C] Quien tiene el timón
-[Dm] Quien tiene el control
-[Bm] Y yo descan[F]saré en su volun[C]tad
+Es el [Bm]Señor
+Quien conduce mi [F]barca
+En medio de [C]tormentas
+En medio de las [Dm]aguas
+Es el [Bm]Señor
+De la tierra y los [F]mares
+Quien tiene el [C]timón
+Quien tiene el [Dm]control
+Y [Bm]yo descansaré [F]en su volun[C]tad
 
 Confiaré, En él esperaré
 Porque él va conmigo
@@ -7244,11 +7264,11 @@ Aunque el futuro
 Hoy sea incierto, Y más allá del miedo
 Sé que él tiene el control
 
-Es el señor
+Es el Señor
 Quien conduce mi barca
 En medio de tormentas
 En medio de las aguas
-Es el señor
+Es el Señor
 De la tierra y los mares
 Quien tiene el timón
 Quien tiene el control
@@ -7257,7 +7277,7 @@ Y yo descansaré en su voluntad
 Oh-oh
 A la otra orilla cruzaré
 Aunque hoy no pueda ver
-En cada prueba mi señor
+En cada prueba mi Señor
 Ha sido fiel
 Una palabra bastará
 Y calmará la tempestad
@@ -7266,115 +7286,127 @@ Yo confiaré
 
 A la otra orilla cruzaré
 Aunque hoy no pueda ver
-En cada prueba mi señor
+En cada prueba mi Señor
 Ha sido fiel
 Una palabra bastará
 Y calmará la tempestad
 En cada prueba en Jesús
 Yo confiaré
 
-Es el señor
+Es el Señor
 Quien conduce mi barca
 En medio de tormentas
 En medio de las aguas
-Es el señor
+Es el Señor
 De la tierra y los mares
 Quien tiene el timón
 Quien tiene el control
 Y yo descansaré en su voluntad…
 `
-},
+  },
   {
-  id: 351,
-  titulo: "ESTOY A LA PUERTA Y LLAMO",
-  autor: "Anónimo",
-  categoria: "adoracion",
-  tonoOriginal: "C (capo1)",
-  letra: `
+    id: 351,
+    titulo: "ESTOY A LA PUERTA Y LLAMO",
+    autor: "Anónimo",
+    categoria: "adoracion",
+    tonoOriginal: "C (capo1)",
+    letra: `
+Capo 1
 Intro: [Am] [G] [Am] [G]
 
-[C]Estoy a la [Em]puerta y [F]llamo
-[C]Espera[Em]ndo a que me [F]abras
-[Dm]Ábreme que quiero ent[G]rar
-[F]Que estoy a la [G]puerta y [F]llamo
+[C]Estoy a la [Em]puerta y [F]llamo [C]
+Espera[Em]ndo a que me [F]a[Dm]bras
+Ábreme que quiero ent[G]rar
+Que es[F]toy a la puer[G]ta y [F]llamo [Am] [G]
 
-El[C]cora[Em]zón que te he [F]dado
+El [C]cora[Em]zón que te he [F]dado
 [C]Es mo[Em]rada que yo [F]anhelo
 [Dm]Pero es tan digno y s[G]agrado
 Que esto[F]y a la [G]puerta y [F]llamo
 
-[C]Si me abres entra[G]ré [Dm]
-[Am]Y yo ce[G]naré [F]contigo
-[G]Si no me abres segui[D]ré [F]
+[C]Si me abres ent[G]raré [Dm]
+Y yo cenaré con[Am]tigo [G] [F]
+Sino me [G]abres segui[D]ré [F]
 [Dm]Afuera como un men[G]digo [Am] [G]
 
 L[C]laman[Em]do, ll[F]amand[G]o
 L[Am]laman[G]do, l[F]lamand[G]o
 `
-},
+  },
   {
-  id: 352,
-  titulo: "ETERNO VIAJERO",
-  autor: "Anónimo",
-  categoria: "adoracion",
-  tonoOriginal: "D",
-  letra: `
-[D] Redes al [C] hombre sol [G] bajo, [A] cierto extraño se em [D] barcó, [C] [G] [A]
-con su mirada a lo largo, con el viento se alejó,
-Después de haber navegado, solitario se encontró,
-muy pocos peces quedaron, atrapados en su amor.
+    id: 352,
+    titulo: "ETERNO VIAJERO",
+    autor: "Anónimo",
+    categoria: "adoracion",
+    tonoOriginal: "D",
+    letra: `
+[D]Redes al [C]hombre [G]sol bajo,
+cierto [A]extraño se [D] [C] [G] [A]embarcó,
+con su mirada a lo largo,
+con el viento se alejó,
+Después de haber navegado,
+solitario se encontró,
+muy pocos peces quedaron,
+atrapados en su amor.
 
-[A] Quiero ir con [G] tigo, Espé [A] rame señor,
-[G] Aun no ter [A] mino, espera por fa [G] vor,
-[A] Escucha el canto que nace de mi voz.
+[A]Quiero ir [G]contigo, Espé[A]rame Señor,
+Aun no [G]termino, es[A]pera por favor,
+Escucha el [G]canto que [A]nace de mi voz.
 
-[D] Te quie [G] [A] rooo [G] oooo, [D] señor yo te [G] [A] [G] quiero,
-[D] Te quie [G] [A] ooo [G] ooo, [D] eterno via [G] [A] [G] jero.
+[D]Te quie[G] [A]rooo[G]oooo, [D]Señor yo te [G] [A] [G]quiero,
+[D]Te quie[G] [A]ooo[G]ooo, [D]eterno [G] [A] [G]viajero.
 
-Con su mirada de niño, izó velas y marchó,
-y un ave vino y me dijo, que en su rostro había dolor.
-Es noche y duerme cansado, otro día terminó,
-tal vez mañana a su lado, pescador me vuelva yo.
+Con su mirada de niño,
+izó velas y marchó,
+y un ave vino y me dijo,
+que en su rostro había dolor.
+Es noche y duerme cansado,
+otro día terminó,
+tal vez mañana a su lado,
+pescador me vulva yo.
 
-Quiero ir contigo, Espérame señor,
+Quiero ir contigo, Espérame Señor,
 Aun no termino, espera por favor,
 Escucha el canto que nace de mi voz.
 
-Te quiero, señor yo te quiero,
+Te quiero, Señor yo te quiero,
 Te quiero, eterno viajero.
 
-[D] Pienso y no [G] dejo de [A] pensar,
-[G] en el ex [D] traño que em [G] [A] [G] barcó,
-quiero y no quiero recordar, el recuerdo de su voz.
-Te quiero, señor yo te quiero, Te quiero, eterno viajero.
+[D]Pienso y [G]no dejo de [A]pensar,
+en el [G]extraño que [D] [G] [A] [G]embarcó,
+quiero y no quiero recordar,
+el recuerdo de su voz.
+
+Te quiero, Señor yo te quiero,
+Te quiero, eterno viajero.
 `
-},
+  },
   {
-  id: 354,
-  titulo: "HURACÁN",
-  autor: "Hakuna",
-  categoria: "adoracion",
-  tonoOriginal: "G (capo 4)",
-  letra: `
+    id: 354,
+    titulo: "HURACÁN",
+    autor: "Hakuna",
+    categoria: "adoracion",
+    tonoOriginal: "G (capo 4)",
+    letra: `
 Cejilla en 4
 Intro: [G] [D] [Em] [C] (x2)
 
-[G]Me he hecho tantas pre[D]guntas
-[Em]intentando enten[C]der
-[G]Me he lanzado a bus[D]carte
+[G]Me he hecho [D]tantas preguntas
+[Em]intentando [C]entender
+[G]Me he lanzado a [D]buscarte
 [Em]sin saberte [C]ver
-[G]Me he asomado al a[D]bismo
-[Em]me he atrevido a sal[C]tar
-[G]y ca[D]er [Em]
+[G]Me he asomado al [D]abismo
+[Em]me he atrevido a [C]saltar
+y [G]caer [D] [Em]
 
 [G]Y un huracán
 [D]romperá
-[Em]el cielo desde mi gar[C]ganta
+el [Em]cielo desde mi [C]garganta
 [G]gritándote
-[D]¿dónde estás [C]cuando me haces falta?
+¿dónde [D]estás cuando [C]me haces falta?
 
 Me han dado respuestas
-pero no se que hacer
+pero no sé qué hacer
 He prometido seguirte
 sin entender
 Y hay un eco en lo hondo
@@ -7386,16 +7418,17 @@ Y un huracán, romperá
 el cielo desde mi garganta, gritándote
 ¿dónde estás cuando me haces falta?
 
-[G]Estoy aqui,soy el si[D]lencio
-[Em]Estoy aquí,soy este [C]viento
-[G]Estoy aquí,soy este [D]trozo de [C]pan
-[G]Estoy aqui,soy tu la[D]mento
-[Em]Estoy aquí, soy este [C]eco
-[G]Estoy aquí, soy este [D]trozo de [C]pan
+[G]Estoy aquí, soy [D]el silencio
+[Em]Estoy aquí, soy [C]este viento
+[G]Estoy aquí, soy [D]este [C]trozo de pan
+[G]Estoy aquí, soy [D]tu lamento
+[Em]Estoy aquí, soy [C]este eco
+[G]Estoy aquí, soy [D]este [C]trozo de pan
 
 Y un huracán, romperá
 el cielo desde mi garganta, gritándote
 ¿dónde estás cuando me haces falta?
+
 Y un huracán
 (estoy aquí)
 romperá
@@ -7408,56 +7441,57 @@ gritándote
 
 [G]Y tú huracán
 [D]romperá
-[Em]el cielo desde mi gar[C]ganta
+el [Em]cielo desde mi [C]garganta
 [G]gritándome
-[D]cuanto me ha[C]ces falta
+cuánto [D]me [C]haces falta
 `
-},
+  },
   {
-  id: 355,
-  titulo: "JESÚS CARPINTERO",
-  autor: "Anónimo",
-  categoria: "adoracion",
-  tonoOriginal: "E",
-  letra: `
+    id: 355,
+    titulo: "JESÚS CARPINTERO",
+    autor: "Anónimo",
+    categoria: "adoracion",
+    tonoOriginal: "E",
+    letra: `
 Intro: [A] [E] [A] [B] (x2)
 
-[A]En el bosque per[E]dido de mi corazón,
-[A]No hay camino ni sen[E]tido ni una dirección.
-[A]Me has amado siempre y [E]yo te di la espalda,
+[A]En el bosque perdido de mi cora[E]zón,
+[A]No hay camino ni sentido ni una [E]dirección.
+[A]Me has amado siempre y yo te di la [E]espalda,
 [F#m]Ahora soy un madero en medio de la [B]nada.
 
-[A]Vacío sin forma [E]sólo y sin amor,
-[A]Astillado y malhe[E]rido invadido por el temor.
-[A]Tú me tomas en tus [E]manos, clavas tu mirada,
+[A]Vacío sin forma sólo y sin [E]amor,
+[A]Astillado y malherido invadido por el [E]temor.
+[A]Tú me tomas en tus manos, clavas tu [E]mirada,
 [F#m]Me renuevas todo, vuelve la espe[B]ranza.
 
-[E]Tómame, Conviérte[G#m]me
+[E]Tómame, [G#m]Conviérteme
 [Am]Como tú me pen[A]saste,
-[B]Cómo tu me soñaste.
-[E]Tallame, Transfórma[C#m]me
-[Am]Vuelve hacer que yo [A]crea,
-[E]Con tus manos mol[C#m]dea,
+Como tú me [B]soñaste.
+[E]Tállame, [C#m]Transfórmame
+[Am]Vuelve a hacer que yo [A]crea,
+[E]Con tus manos [C#m]moldea,
 [E]Jesús Carpintero.
 
 Instrumental: [E] [C#m7] [A] [B]
 
-[F#m]Y ahora que estoy con[C#m]tigo
-[B]Ya no hay nada que me pueda derrumbar.
-[F#m]Ahora eres mi ca[C#m]mino
-[B]Encontré un sentido para caminar.
-[F#m]Invítame a tu [C#m]barca
-[B]Ahora yo ya estoy listo para nave[A]gar, Señor.
+[F#m]Y ahora que estoy contigo
+Ya no hay nada que me pueda der[C#m]rumbar [B]
+[F#m]Ahora eres mi camino
+Encontré un sentido [C#m]para cami[B]nar.
+[F#m]Invítame a tu barca
+Ahora yo ya estoy [C#m]listo para nave[B]gar,
+[A]Señor.
 
-[E]Tómame, Conviérte[G#m]me
+[E]Tómame, [G#m]Conviérteme
 [Am]Como tú me pen[A]saste,
-[B]Cómo tu me soñaste.
-[E]Tallame, Transfórma[C#m]me
-[Am]Vuelve hacer que yo [A]crea,
-[E]Con tus manos mol[C#m]dea,
+Como tú me [B]soñaste.
+[E]Tállame, [C#m]Transfórmame
+[Am]Vuelve a hacer que yo [A]crea,
+[E]Con tus manos [C#m]moldea,
 [E]Jesús Carpintero.
 `
-},
+  },
   {
     id: 356,
     titulo: "LLEGAS TÚ (Pedro)",
@@ -7467,73 +7501,75 @@ Instrumental: [E] [C#m7] [A] [B]
     letra: `
 Intro: [Bb] [F/A] [Gm] [Bm] [Eb] [Bb/D] [Eb] [F] (x2)
 
-[Bb]Tú me has en[F/A]viado mar a[Gm]dentro [F]
-[Eb]Aun sa[Bb/D]biendo mi fragili[F]dad.
+[Bb]Tú me has [F/A]enviado mar [Gm]adentro [F]
+[Eb]Aun sa[Bb/D]biendo mi [F]fragilidad.
 [Bb]Yo no sé si [F/A]es el mo[Gm]mento [F]
-[Eb]Pero tú co[Bb/D]noces mi ver[F]dad.
-[Bb]Y este viaje [F/A]yo lo em[Gm]prendo [F]
-[Eb]Confi[Bb/D]ando en que tú me guia[F]rás.
+[Eb]Pero tú [Bb/D]conoces mi [F]verdad.
+[Bb]Y este [F/A]viaje yo lo [Gm]emprendo [F]
+[Eb]Confiando [Bb/D]en que tú [F]me guiarás.
 
-[Gm]Pero azota el [F]viento en [Eb]mí, [Gm]no te en[F]cuentro a[Eb]quí.
+[Gm]Pero azota el [F]viento [Eb]en mí,
+[Gm]No te encuen[F]tro a[Eb]quí.
 
-[Bb]Llegas [F]Tu, me le[Gm]vantas Se[Dm]ñor,
-[Eb]Pues mi poca fe no me [F]deja ver 
+[Bb]Llegas [F]Tú, me le[Gm]vantas Se[Dm]ñor,
+[Eb]Pues mi poca fe no me deja [F]ver
 [Eb]tu milagro en [F]mí.
-[Bb]Ven a [F]Mí [Bb]y no temas más 
+[Bb]Ven a [F]Mí, [Bb]no temas [Bb]más
 [Eb]pues estoy aquí,
-[Dm]junto a ti cami[Eb]nando cru[F]cemos el [Bb]mar.
+[Dm]junto a ti [Eb]caminando cruce[F]mos el mar [Bb]
 
-[Bb]Esa voz que [F/A]calma el [Gm]viento [F] 
+[Bb]Esa voz que [F/A]calma el [Gm]viento [F]
 [Eb]Es la [Bb/D]misma que calma mi [F]mar.
 [Bb]Y si clavo la mi[F/A]rada en [Gm]ti [F]
 ¿[Eb]Cómo puedo [Bb/D]ver la tempes[F]tad?
 
-Y ahora azota el viento  en mí
+Y ahora azota el viento en mí
 Sé que tú estás aquí.
 
-[Bb]Llegas [F]Tu, me le[Gm]vantas Se[Dm]ñor,
-[Eb]Pues mi poca fe no me [F]deja ver 
+[Bb]Llegas [F]Tú, me le[Gm]vantas Se[Dm]ñor,
+[Eb]Pues mi poca fe no me deja [F]ver
 [Eb]tu milagro en [F]mí.
-[Bb]Ven a [F]Mí [Bb]y no temas más 
+[Bb]Ven a [F]Mí, [Bb]no temas [Bb]más
 [Eb]pues estoy aquí,
-[Dm]junto a ti cami[Eb]nando cru[F]cemos el [Bb]mar.
+[Dm]junto a ti [Eb]caminando cruce[F]mos el mar [Bb]
 
-[Db]Tu presencia en [Eb]mi será 
-[Db]fuerza para [Eb]a[F]mar. 
+[Db]Tu presencia en mí [Eb]será
+[Db]Fuerza para [Eb]a[F]mar.
 
-[Bb] [F/A] [Gm] Bm] [Eb] [Bb/D] [Eb] [F] (x2)
+[Bb] [F/A] [Gm] [Bm] [Eb] [Bb/D] [Eb] [F] (x2)
 
-[Bb]Ven a [F]Mí [Bb]y no temas más 
+[Bb]Ven a [F]Mí, [Bb]no temas [Bb]más
 [Eb]pues estoy aquí,
-[Dm]junto a ti cami[Eb]nando cru[F]cemos el [Bb]mar.
+[Dm]junto a ti [Eb]caminando cruce[F]mos el mar [Bb]
 `
   },
   {
-  id: 357,
-  titulo: "LO PEQUEÑO",
-  autor: "Verónica Sanfilippo",
-  categoria: "adoracion",
-  tonoOriginal: "C (capo2)",
-  letra: `
+    id: 357,
+    titulo: "LO PEQUEÑO",
+    autor: "Verónica Sanfilippo",
+    categoria: "adoracion",
+    tonoOriginal: "C (capo2)",
+    letra: `
+Capo 2
 Intro: [C] [Am] [F] [G]
 
-[C]Gracias señor, por sem[Am]brar en mi interior
+[C]Gracias Señor, por sem[Am]brar en mi interior
 [F]Regalando tu palabra
 [G]Que renueva el corazón
-[C]Quiero recibir, tu se[Am]milla en mi
+[C]Quiero recibir, tu se[Am]milla en mí
 Para que crezca, y permanezca
 
-[Am]Y transforme mi ser
-[F]En un nuevo amanecer
-[C]Dejando atrás
-[G]Toda oscuridad
+Y transforme mi [Am]ser
+En un nuevo [F]amanecer
+Dejando [C]atrás
+Toda [G]oscuridad
 
-[C] [Am] [F] [G] Mmmh mmmh ooh ooh
+[C]Mmmh [Am]mmmh [F]oooh [G]ooh
 
-Gracias señor por hablar al corazón
+Gracias Señor por hablar al corazón
 Y enseñar que en lo pequeño
-Esta la clave de tu reino
-Quiero recibir, tu gracia en mi
+Está la clave de tu reino
+Quiero recibir, tu gracia en mí
 Para que crezca y permanezca
 
 Esa pequeñez, que encierra inmensidad
@@ -7544,31 +7580,31 @@ Gracias Señor, por hablar al corazón
 Y enseñar que en lo pequeño
 Está la clave de tu reino
 `
-},
+  },
   {
-  id: 358,
-  titulo: "ME RINDO ANTE TI",
-  autor: "Anónimo",
-  categoria: "adoracion",
-  tonoOriginal: "Ab",
-  letra: `
-[Ab]Cuántas vir[Cm]tudes han [Bb]de ador[Ab]nar
-[Cm]Mi cora[Bb]zón al consa[Ab]grarse en el altar
-[Fm]Al Dios indefenso que ha na[Bb]cido en un portal
-[Fm]Y ha muerto en la cruz para las [Bb]almas salvar 
+    id: 358,
+    titulo: "ME RINDO ANTE TI",
+    autor: "Anónimo",
+    categoria: "adoracion",
+    tonoOriginal: "Ab",
+    letra: `
+[Ab]Cuán[Cm]tas vir[Bb]tudes [Ab]han de adornar
+Mi [Cm]corazón al [Bb]consagrarse [Ab]en el altar
+Al Dios [Fm]indefenso que ha nacido [Bb]en un portal
+Y ha muerto [Fm]en la cruz para [Bb]las almas salvar
 
-[Gm]¿Será po[Ab]sible tanto amor para mí?
-[Fm]¿Tendré yo el [Fm7]valor para a[Bb]marte solo a ti? 
+¿Será [Gm]posible tanto amor [Ab]para mí?
+¿Tendré yo el [Fm]valor [Fm7]para amarte [Bb]solo a ti?
 
-[G] [Ab] [Bb] Me rindo ante ti, Jesús
-[Cm7]Me rindo ante ti
-[Ab] [Bb] Me rindo ante ti, Jesús
-[Cm]Me rindo ante ti
-[Ab]Con todo mi ser
-[Bb]Y mi amor
-[Eb]Te con[Bb]sagro el [Cm]corazón
-[Bb] [Ab] Me rindo ante ti
-[Bb]Mi dulce Je[Eb]sús, me rindo ante ti 
+Me [G]rindo [Ab]ante [Bb]ti, Jesús
+Me [Cm7]rindo ante ti
+Me rindo [Ab]ante [Bb]ti, Jesús
+Me rindo [Cm]ante ti
+Con todo [Ab]mi ser
+Y mi [Bb]amor
+Te [Eb]consagro [Bb]el [Cm]corazón
+Me [Bb]rindo [Ab]ante ti
+Mi dulce [Bb]Jesús, me [Eb]rindo ante ti
 
 ¿Será posible tanto amor para mí?
 ¿Tendré yo el valor para amarte solo a ti?
@@ -7577,128 +7613,132 @@ Me rindo ante ti, Jesús
 Me rindo ante ti
 Me rindo ante ti, Jesús
 Me rindo ante ti
-[Ab]Con todo mi ser
-[Bb]Y mi amor
-[Eb]Te con[Bb]sagro el [Cm]corazón
-Mi dulce Jesús, me rindo ante ti 
+Con todo [Ab]mi ser
+Y mi [Bb]amor
+Te [Eb]consagro [Bb]el [Cm]corazón
+Mi dulce Jesús, me rindo ante ti
 
-[Ab]Con todo mi ser
-[Bb]Y mi amor
-[Eb]Te con[Bb]sagro el [Cm]corazón
-[Bb] [Ab] Me rindo ante ti
-[Bb]Mi dulce Je[Eb]sús, me rindo ante ti 
+Con todo [Ab]mi ser
+Y mi [Bb]amor
+Te [Eb]consagro [Bb]el [Cm]corazón
+Me [Bb]rindo [Ab]ante ti
+Mi dulce [Bb]Jesús, me [Eb]rindo ante ti
 `
-},
+  },
   {
-  id: 359,
-  titulo: "NECESITO DE TU AMOR",
-  autor: "Anónimo",
-  categoria: "adoracion",
-  tonoOriginal: "G (capo 1)",
-  letra: `
+    id: 359,
+    titulo: "NECESITO DE TU AMOR",
+    autor: "Anónimo",
+    categoria: "adoracion",
+    tonoOriginal: "G (capo 1)",
+    letra: `
 Capo 1
 Intro: [G] [C] [G] [C]
 
-[G] Una vez más, tu palabra me en[C]seña
-[G] Una vez más, en ella te re[C]velas
-[G] Una vez más, puedo escuchar tu [C]voz
-[G] Que me llama a toda [C]hora
-[G] Porque quieres, regalarme tu a[C]mor
+[G]Una vez más, tu palabra me [C]enseña
+[G]Una vez más, en ella te [C]revelas
+[G]Una vez más, puedo escuchar [C]tu voz
+[G]Que me llama a toda [C]hora
+[G]Porque quieres, regalarme tu [C]amor
 
-[G] [C] [G] [C] 
+[G] [C] [G] [C]
 
-[G] Siempre estás, buscando mi [C]alma
-[G] Sin mirar, cuántas horas tra[C]baja
-[G] Porque a ti no te importa el [C]tiempo
-[G] Tu bondad supera todo porque [C]quieres
-[G] Para mí el [C]cielo
+[G]Siempre estás, buscando mi [C]alma
+[G]Sin mirar, cuántas horas tra[C]baja
+[G]Porque a ti no te importa el [C]tiempo
+[G]Tu bondad supera todo porque [C]quieres
+[G]Para mí el [C]cielo
 
-[G] Hoy vuelvo a ti con mi humani[C]dad
-[G] Dejo atrás mi justicia y mi ver[C]dad
-[Am] Quiero abrir mi cora[G]zón
-[F] A esta despropor[C]ción del amor de [G]Dios
+[G]Hoy vuelvo a ti con mi huma[C]nidad
+[G]Dejo atrás mi justicia y mi [C]verdad
+[Am]Quiero abrir mi cora[G]zón
+[F]A esta desproporción [C]del amor de [G]Dios
 
-[C] Necesito de tu amor, Se[G]ñor
-[C] Necesito de tu amor, Se[G]ñor (x2)
+[C]Necito de tu amor, [G]Señor
+Necito de tu amor, Señor (x2)
 
-[G] Hoy vuelvo a ti con mi humani[C]dad
-[G] Dejo atrás mi justicia y mi ver[C]dad
-[Am] Quiero abrir mi cora[G]zón
-[F] A esta despropor[C]ción del amor de [G]Dios
-[Am] Quiero abrir mi cora[G]zón
-[F] A esta despropor[C]ción del amor de [G]Dios
+[G]Hoy vuelvo a ti con mi huma[C]nidad
+[G]Dejo atrás mi justicia y mi [C]verdad
+[Am]Quiero abrir mi cora[G]zón
+[F]A esta desproporción [C]del amor de [G]Dios
+[Am]Quiero abrir mi cora[G]zón
+[F]A esta desproporción [C]del amor de [G]Dios
 `
-},
+  },
   {
-  id: 360,
-  titulo: "NOCHE",
-  autor: "Hakuna",
-  categoria: "adoracion",
-  tonoOriginal: "Dm",
-  letra: `
+    id: 360,
+    titulo: "NOCHE",
+    autor: "Hakuna",
+    categoria: "adoracion",
+    tonoOriginal: "Dm",
+    letra: `
 Intro: [Dm] [Bb] [F] [Am]
 
-[Dm]Por tu iglesia que te espera a oscu[Bb]ras
+Por tu [Dm]iglesia que te espera a [Bb]oscuras
 Por tu [F]pueblo que te [Am]reza aguardando la aurora
-[Dm]Te [Bb]rogamos, [F]te roga[Am]mos.
+[Dm]Te ro[Bb]gamos, [F]te [Am]rogamos.
 
-[Dm]Por las naciones paganas, [Bb]que tienen sed de ti sin sab[F]erlo
-[Am]Ten piedad, ten piedad.
-[Dm]Por los pueblos oprimidos por el [Bb]totalitarismo,
-y la [Am]opresión de la mentira
+Por las [Dm]naciones paganas,
+[Bb]que tienen sed de ti sin [F]saberlo
+Ten [Am]piedad, ten piedad.
 
-[Dm]Por aquellos perseguidos por tu [Bb]nombre que se ocultan para [F]orar
-Y aquellos extraídos[Am] de su hogar.
-Por [Dm]sus perseguidores, [Bb]cegados por el odio
-[F]Perdónales Padre, no [Am]saben lo que hacen.
+Por los [Dm]pueblos oprimidos [Bb]por el [F]totalitarismo,
+Y la [Am]opresión de la mentira
+Por [Dm]aquellos perseguidos [Bb]por tu nombre
+Que se ocultan [F]para orar
+Y aquellos [Am]extraídos de su hogar.
+Por [Dm]sus persegui[Bb]dores, cegados por el odio
+[F]Perdonales Padre, no [Am]saben lo que hacen.
 
-[Dm]Por los que no nos aman, [Bb]por los que no sabemos amar
-[F]Por los que sufren y agonizan [Am]y hoy duermen en el hospital.
-[Dm]Por los que hoy es su última noche [Bb]y cuyos ojos no verán el nuevo día
-[F]Ten piedad, ten pieda[Am]d.
+Por los [Dm]que no nos aman,
+Por los [Bb]que no sabemos amar
+Por los [F]que sufren y agonizan
+Y hoy [Am]duermen en el hospital.
+Por los [Dm]que hoy es su última noche
+[Bb]Y cuyos ojos no verán el [F]nuevo día
+Ten [Am]piedad, ten piedad.
 
-[Dm]Por todos los que sufren la tentaci[Bb]ón del suicidio,
-[F]Por los dispuestos a dejar ganar al [Am]mal.
-Por [Dm]aquellos cuyas noches son interminables[Bb]
-Y a [F]los que la angustia les ha [Am]quitado la [A7] paz. [A] [Dm]
+Por [Dm]todos los que sufren la [Bb]tentación del suicidio,
+Por los [F]dispuestos a dejar [Am]ganar al mal.
+[Dm]Por aquellos cuyas [Bb]noches son interminables
+Y [F]a los que la angustia [Am]les ha [A7]quitado [A]la [Dm]paz.
 
-[Dm] Kyrie El[Bb]eison, Kyrie El[F]eison [Am] [A7]
-[Dm] Kyrie El[Bb]eison, Kyrie El[F]eison [Am] [A7]
+Kyrie [Bb]Eleison, [F]Kyrie [Am]Eleison [A7]
+Kyrie [Dm]Eleison, [Bb]Kyrie Eleison, [F]Kyrie [Am]Eleison [A7]
 
-[Dm]Por aquellos que trabajan en la prostitución 
-y se [Bb]ven obligados a vender su amor
-[F]Por los que caen en la trampa 
-[Am]del vicio y las drogas.
-[Dm]Por los que hoy duermen en prisión 
-[Bb]por los que hoy esperan su ejecución
-[F]Por aquellos a los que [Am]torturan.
-[Dm] Por criminales, por los ladrones, 
-[Bb] por los que erran en soledad
-[F]Por los que sufren la [Am]indiferencia de los demás. [A7]
+[Dm]Por aquellos que trabajan en la prostitución
+Y se [Bb]ven obligados a vender su amor
+Por [F]los que caen en la trampa
+[Am]Del vicio y las drogas.
+[Dm]Por los que hoy duermen en prisión
+Por los [Bb]que hoy esperan su ejecución
+Por [F]aquellos a los [Am]que torturan.
+Por [Dm]criminales, por los ladrones,
+Por los [Bb]que erran en soledad
+Por los [F]que sufren la [Am]indiferencia [A7]de [A]los [Dm]demás.
 
-[Dm] Kyrie El[Bb]eison, Kyrie El[F]eison [Am] [A7]
-[Dm] Kyrie El[Bb]eison, Kyrie El[F]eison [Am] [A7]
+Kyrie [Bb]Eleison, [F]Kyrie [Am]Eleison [A7]
+Kyrie [Dm]Eleison, [Bb]Kyrie Eleison, [F]Kyrie [Am]Eleison [A7]
 
-[Dm]Por la ciudad, por todos sus habit[Bb]antes
-[F]Que en sus sueños solo existas tú.[Am]
-[Dm]Por nuestros difuntos, 
+Por la [Dm]ciudad, por [Bb]todos sus habitantes
+Que [F]en sus sueños [Am]solo existas tú.
+[Dm]Por nuestros difuntos,
 [Bb]que aún no han visto tu rostro
-[F]Por los alejados entre la multitud.[Am]
+Por [F]los alejados entre la [Am]multitud.
 
-[Dm]Por los niños que descansan en el [Bb]seno de su madre,
-[F]Por las mujeres que van a dar a [Am]luz.
-[Dm]Para que reine tu paz en cada [Bb]hogar,
-Por los que [F]quieren saciar su sed de [Am]amar. [A7]
+Por los [Dm]niños que descansan [Bb]en el seno de su madre,
+Por las [F]mujeres que van [Am]a dar a luz.
+Para [Dm]que reine tu paz en [Bb]cada hogar,
+Por los [F]que quieren saciar su [Am]sed [A]de [Dm]amar.
 
-[Dm] Kyrie El[Bb]eison, Kyrie El[F]eison [Am] [A7]
-[Dm] Kyrie El[Bb]eison, Kyrie El[F]eison [Am] [A7]
+Kyrie [Bb]Eleison, [F]Kyrie [Am]Eleison [A7]
+Kyrie [Dm]Eleison, [Bb]Kyrie Eleison, [F]Kyrie [Am]Eleison [A7]
 
-[Dm] [F] [Bb] [Am]
-Ten piedad, ten piedad, ten piedad (x3)
+Ten [Dm]piedad, ten piedad, ten piedad x3
 Ten piedad, Señor, ten piedad.
 `
-},
-  {
+  },
+{
     id: 361,
     titulo: "NOMBRE SOBRE TODO NOMBRE",
     autor: "Anónimo",
@@ -7707,35 +7747,44 @@ Ten piedad, Señor, ten piedad.
     letra: `
 Intro: [Dm] [G] [C] [Am] (x4)
 
-[Am] La verdad en la que vi[G]vimos,
-[Am] Cristo, a pesar de su condi[G]ción Divina,
-[Am] por amor se despren[G]dió de su [C]rango
-[D] pasando por uno de [F]tantos [G] y tomó condi[Am]ción de es[E]clavo.
-[F] Y así, actuando como un [C]hombre cual[G]quiera,
-[Dm] se rebajó hasta so[Em]meterse incluso a la [F]muerte,
-[G] y una muerte en la cruz.
+[Am]La verdad en la [G]que vivimos,
+[Am]Cristo, a pesar de [G]su condición Divina,
+[Am]por amor [G]se despren[C]dió de su rango
+[D]pasando por [F]uno de tantos
+y tomó condi[G]ción de esclavo.
+[Am]Y así, ac[E]tuando
+[F]como un [C]hombre cual[G]quiera,
+[Dm]se rebajó [Em]hasta someterse incluso a la
+[F]muerte,
+y una [G]muerte en la cruz.
 
-[Am] Por eso Dios lo levan[F]tó 
-[C7] sobre el mundo en[G]tero.
-[Am] Por eso Dios le conce[F]dió 
-[C] el nombre sobre todo [G]nombre. (x2)
+[Am]Por eso Dios lo levan[F]tó
+[C7]sobre el mundo en[G]tero.
+[Am]Por eso Dios le conce[F]dió
+[C]el nombre sobre todo [G]nombre.
+[Am]Por eso Dios lo levan[F]tó
+[C7]sobre el [G]universo.
+[Am]Por eso Dios le conce[F]dió
+[C]el nombre sobre todo [G]nombre.
 
-[Am] Al nombre de Jesús, 
-[F] toda lengua pro[G]clame:
-[Am] ¡Cristo es el Se[F]ñor! 
-[G] para gloria del Padre.
-[Am] Toda rodilla se [G]doble en el [C]Cielo,
-[D] en el cielo, [F] tierra y abismo, 
-[G] que se grite su nombre:
+[Am]Al nombre de Jesús,
+[F]toda [G]lengua proclame:
+[Am]¡Cristo es el [F]Señor!
+para glo[G]ria del Padre.
+[Am]Toda rodilla [G]se doble [C]en el Cielo,
+[D]en el cielo, [F]tierra y abismo,
+que se [G]grite su nombre:
 
-[Dm] Nombre sobre [G]todo nombre 
-[C] y Salva[Am]dor.
-[Dm] Nombre sobre [G]todo nombre, 
-[C] mi Reden[Am]tor.
-[Dm] Nombre sobre [G]todo nombre, 
-[C] [E7] sobre todo, te levan[Am]tó. 
+[F] [Am] [C] [E]
 
-[Dm] [G] [Am] 
+[Dm]Nombre sobre [G]todo nombre
+[C]y Salva[Am]dor.
+[Dm]Nombre sobre [G]todo nombre,
+[C]mi Reden[Am]tor.
+[Dm]Nombre sobre [G]todo nombre,
+[C]sobre [E7]todo, te levan[Am]tó.
+
+[Dm] [G] [Am]
 `
   },
   {
@@ -7747,31 +7796,35 @@ Intro: [Dm] [G] [C] [Am] (x4)
     letra: `
 Intro: [C#m] [E] [A] [B] [C#m] [E] [A] [Am]
 
-[E] Pajarito [B] no sabe volar 
-[C#m] y se pregunta [A] cuándo podrá despegar.
-[E] Él quisiera [B] ser un águila, 
-[C#m] pero comprende lo que [A] puede dar.
+[E]Pajarito no [B]sabe volar
+[C#m]y se pregunta cuándo podrá des[A]pegar.
+[E]Él quisiera ser [B]una águila,
+pero com[C#m]prende lo que puede [A]dar.
 
-[E] Dime qué mis[C#m]terio es este, 
-[A] que, aunque sea peque[E]ñito, 
-te fijas en [B]él.
-[C#m] Y aunque sea dis[A]traído, 
-[E] no lo moverán de [B] su lugar.
+[E]Dime que misterio es [C#m]este,
+que, aunque [A]sea pequeñito,
+[E]te fijas en [B]él.
+[C#m]Y aunque sea dis[A]traído,
+[E]no lo moverán de su lu[B]gar.
 
-[C#m] Quiere seguir mirando al di[A]vino 
-Sol [E] que le brinda su a[B]mor.
-[C#m] Nada podrá asus[A]tarlo: ni el viento, ni la [E]lluvia, 
+[C#m]Quiere seguir mirando [A]al divino
+[E]sol que le brinda su a[B]mor.
+[C#m]Nada podrá asustarlo: [A]ni el viento, ni la [E]lluvia,
 ni nada que sa[B]cuda.
 
-[C#m] Más allá de las nubes os[A]curas, 
-sigue bri[E]llando su sol de ve[B]rano.
-[C#m] Pajarito sabe muy [A] bien que le cuida 
-el mo[E]mento para despe[B]gar.
+[C#m]Más allá de la nubes [A]oscuras,
+sigue [E]brillando su sol
+de [B]verano.
+Pajarito [C#m]sabe muy [A]bien que le cuida [E]el momento
+para des[B]pegar.
 
-[C#m] Pajarito se queda mi[A]rando a lo alto, 
-[E] a ver si logra algún [B] día volar.
-[C#m] Y aunque los buitres [A] vengan, no les temerá; 
-[E] sus amigas las águilas [B] lo protege[C#m]rán.
+[C#m]Pajarito se queda mi[A]rando a lo alto,
+[E]a ver si logra algún [B]día volar.
+[C#m]Y aunque los buitres [A]vengan, no les temerá;
+[E]sus amigas las águilas [B]lo protege[C#m]rán.
+
+{Pre coro}
+{Coro}
 `
   },
   {
@@ -7781,25 +7834,25 @@ el mo[E]mento para despe[B]gar.
     categoria: "adoracion",
     tonoOriginal: "C",
     letra: `
-[C] Cuántas veces mi humani[C]dad 
-[C] no me deja procla[F]mar tu ver[G]dad.
-[C] Cuántas veces no hablé de [C]ti, 
-[F] cuando frente a mi her[G]mano no me compade[C]cí.
+[C]Cuántas veces mi humani[C]dad
+[C]no me deja pro[F]clamar tu ver[G]dad.
+[C]Cuántas veces no hablé de [C]ti,
+cuando [F]frente a mi her[G]mano no me compade[C]cí.
 
-[C] Hoy me enseñas que hay que perdo[C]nar 
-[C] y no importa la can[F]tidad,[G]
-[C] sino ser como [C]tú, 
-[F] que tanto a[G]maste que te diste en la [C]cruz.
+[C]Hoy me enseñas que hay que perdo[C]nar
+[C]y no importa la can[F]tidad,
+[C]sino ser como [C]tú,
+[F]que tanto a[G]maste que te diste en la [C]cruz.
 
-[F] Yo quiero [G]ser como tú,
-[F] quiero que mi vida sea un reflejo de tu [G]luz.
-[F] Quiero de tu [G]paz en mi inte[Em]rior [Am]
-[F] para ver a mi hermano y perdo[G]nar de cora[C]zón. (x2)
+[F]Yo quiero [G]ser como tú,
+[F]quiero que mi vida sea un reflejo de tu [G]luz.
+[F]Quiero de tu paz, [G]en mi inte[Em]rior [Am]
+[F]para ver a mi hermano y per[G]donar de cora[C]zón.
 
-[F] Yo quiero [G]ser como tú,
-[F] quiero que mi vida sea un reflejo de tu [G]luz.
-[F] Quiero de tu [G]paz en mi inte[Em]rior,
-[F] para ver a mi hermano y perdo[G]nar de cora[C]zón.
+[F]Yo quiero [G]ser como tú,
+[F]quiero que mi vida sea un reflejo de tu [G]luz.
+[F]Quiero de tu paz, [G]en mi inte[Em]rior [Am]
+[F]para ver a mi hermano y per[G]donar de cora[C]zón.
 `
   },
   {
@@ -7811,9 +7864,9 @@ el mo[E]mento para despe[B]gar.
     letra: `
 Intro: [F] [G] [C]
 
-[F]A partir de este mo[G]mento una vida comen[C]zamos,
+[F]A partir de este [G]momento una [C]vida comenzamos,
 [F]por el resto de mis [G]días estaré junto a tu [C]lado.
-[F]Una alianza e[Em]terna de a[Am]mor
+[F]Una alianza [Em]eterna de [Am]amor
 [F]que nos une y nos ben[G]dice desde [C]hoy.
 
 [F]Compartiendo día a [G]día eres mi felici[C]dad,
@@ -7821,8 +7874,8 @@ Intro: [F] [G] [C]
 [F]hoy de[Em]cido a[Am]marte por la eternidad,
 [F]mi amor por [G]ti no perece[C]rá.
 
-[F]Eres mi [G]luz, mi inspira[C]ción,
-[F]el re[Em]galo que llega del [Am]cielo
+[F]Eres [G]mi [C]luz, [F]mi ins[G]pira[C]ción,
+[F]el regalo que [Em]llega del [Am]cielo
 [F]y que llena de ale[G]gría mi cora[C]zón.
 
 [F]Y que todo el mundo [G]sepa que te [C]amo,
@@ -7836,39 +7889,51 @@ Intro: [F] [G] [C]
     titulo: "PORQUE TE AMO",
     autor: "Anónimo",
     categoria: "adoracion",
-    tonoOriginal: "Bm",
+    tonoOriginal: "Bm (capo 4)",
     letra: `
 Capo 4
 Intro: [Bm] [G] [D] [A]
 
 [Bm]Hoy que te veo a[G]sí,
-[D]no puedo más que mirarte con dul[A]zura y sufrir con[Bm]tigo.
-[G]Quiero que sepas que [D]siempre he estado a tu lado,
-[A]lo que has llorado lo he llo[Bm]rado tam[G]bién, [D]e[A]ee.
+no puedo más que mi[D]rarte con dulzura y su[A]frir
+con[Bm]tigo.
+Quiero que sepas que [G]siempre estado a tu la[D]do,
+lo que has llo[A]rado lo he llorado también, [Bm] [G] [D] e[A]ee.
 
-[Em]Y date cuenta que tu sole[A]dad, que tu incompre[Bm]nsión,
-[G]han [A]sido [Em]mías también; que ningún hombre por más que a[A]mó,
-[Bm]se hubiera entre[G]gado al do[A]lor como yo por ti.
+[Em]Y date cuenta que tu sole[A]dad, que tu
+incompre[Bm]nsión,
+han [G]sido [A]mías [Em]también; que ningún hombre [A]por
+más que amo,
+se hubiera entregado al [Bm]dolor, como [G]yo por [A]ti.
 
-[Bm]Porque te a[G]mooo, y fue por a[D]mor que yo te cre[A]é.
-[Bm]Mírame en la [G]cruuuz, no hay [D]nada que yo no [A]haga por [Bm]ti.
-[Bm]Eeee [G]uuuu [D]uu [A]
+[Bm]Porque te a[G]aamoo, y [D]fue por [A]amor que yo te
+[Bm]creé.
+Mírame en la [G]cruuzz, [D]no hay nada que yo no ha[A]ga
+por [Bm]ti.
+[Bm]Eeeee [G]uuuu [D]uu [A]
 
-[Bm]Déjame entrar en tu [G]vida, [D]quiero ven[A]dar tus heridas,
-[Bm]traigo las [G]mías para cu[D]rar las tuya[A]as,
-[A]pues vengo a ha[Em]cer mío todo tu dolor.
-[Bm]Y vengo a reno[G]varte y darte nueva vida,
-[D]quiero que [A]seas e[Em]terno y feliz.
+[Bm]Déjame entrar en tu vida [G]ooo [D]quiero vendar
+[A]tus heridas,
+[Bm]traigo las mías [G]para curar las [D]tuyaaas,
+pues vengo hacer [A]mío todo tu do[Em]lor.
+Y vengo a re[Bm]novarte y darte [G]nueva vida,
+quiero que [D]seas [A]eterno y [Em]feliz.
 
-[Bm]No temas que a mi lado no hay [G]viento ni tormenta,
-[D]yo te pro[A]tejo con el [Bm]muro de mi amor.
-[G]Y es que te a[D]aaamooo y fue por a[A]mor que yo te cre[Bm]é.
-[G]Mírame en la [D]cruuuz no hay nada que yo no [A]haga por [Bm]tii.
+No temas que a mi [Bm]lado no hay viento ni
+[G]tormenta,
+yo te [D]protejo con [A]el muro de mi a[Bm]mor.
+Y es que te [G]aaaamooo y [D]fue por [A]amor
+que yo te [Bm]creee.
+Mírame en la [G]cruuzz, [D]no hay nada que yo no ha[A]ga
+[Bm]por tii.
 
-[G]Y ábreme tu cora[D]zón y déjame en[A]trar, quiero que [Bm]seas feliz.
-[G]Y abre tus ojos, ca[D]mina en mi senda y [A]yo te guiaré hasta el fin.
-[Bm]Te a[G]mooooo, [D] y es que te a[A]moooooooooo
-[Bm]asiii[G]iiiiee [D]oooooo[A]ooooo
+Y ábreme tu [G]corazón y déjame en[D]trar,
+[A]quiero que seas fe[Bm]liz.
+Y abre tus [G]ojos, camina en mi [D]senda
+y yo te [A]guiaré hasta el fin.
+[Bm]Te a[G]amooooo
+y es que [D]te a[A]moooooooooo
+[Bm]asiiiiiiiiieee [G]ooooooooooo [D] [A]
 `
   },
   {
@@ -7880,15 +7945,19 @@ Intro: [Bm] [G] [D] [A]
     letra: `
 Intro: [C] [D]
 
-[Am] Que bien se está a[D]quí, Señor,
-[G] no hay otro lu[D]gar donde es[Em]tar mejor.
-[A] Tus manos nos guían, [C] tu amor nos protege,
-[D] confiamos en [G]ti. (x2)
+Que bien se está [Am]aquí, [D]Señor,
+no hay otro [G]lugar donde es[D]tar me[Em]jor.
+Tus manos nos [A]guían,
+tu amor nos pro[C]tege,
+confiamos [D]en [G]ti. (x2)
 
-[C] Seremos tus manos [D] para construir un mundo [G]nuevo,
-[C] Seremos tu boca [D] para no callar la ver[G]dad.
-[C] Seremos tus [Bm]ojos para mi[A]rarnos con ternura,
-[Am] y tu miseri[C]cordia [F] para escuchar sin juz[D]gar…
+Seremos tus [C]manos
+para [D]construir un mundo [G]nuevo,
+seremos tu [C]boca
+para no [D]callar la ver[G]dad.
+Seremos tus ojos [C]para mi[Bm]rarnos con ter[A]nura
+y tu mise[Am]ricordia
+para es[C]cuchar sin [F]juzgar… [D]
 `
   },
   {
@@ -7898,29 +7967,58 @@ Intro: [C] [D]
     categoria: "adoracion",
     tonoOriginal: "A (capo 1)",
     letra: `
+Capo 1
 Intro: [A] [D] [Bm] [E]
 
-[A] Qué bien se está a[D]quí, en tu pre[Bm]sencia,
-[E] glorioso por siempre Se[A]ñor.
-[A] Qué bien se está a[D]quí, a tu [Bm]lado,
-[E] sintiendo tu paz y tu a[A]mor.
+[A]Qué bien se está aquí,
+en [D]tu presencia,
+[Bm]glorioso por siem[E]pre Señor.
+Qué [A]bien se está aquí,
+a [D]tu lado,
+[Bm]sintiendo tu paz [E]y tu amor.
 
-[D] Cuán hermoso [A]eres, Señor,
-[D] tú no tienes [A]comparación.
-[D] Quiero [E]perma[F#m]necer
-[D] por siempre [E]en tu a[A]mor. (da capo ad fine)
+Cuán [D]hermoso eres, Se[A]ñor,
+tú no [D]tienes compara[A]ción.
+[D]Quiero [E]perma[F#m]necer
+por [D]siempre en tu a[E]mor.
 
-[D] Con [A]todo [E]mi cora[F#m]zón
-[D] te a[A]doro, Se[E]ñor.
-[D] Con [A]todo [E]mi cora[F#m]zón
-[D] te a[A]labo, Se[E]ñor.
+[A]Qué bien se está aquí,
+en [D]tu presencia,
+[Bm]glorioso por siem[E]pre Señor.
+Qué [A]bien se está aquí,
+a [D]tu lado,
+[Bm]sintiendo tu paz [E]y tu amor.
 
-[D] Cuán hermoso [A]eres, Señor,
-[D] tú no tienes [A]comparación.
-[D] Quiero [E]perma[F#m]necer
-[D] por siempre [E]en tu a[A]mor.
+Cuán [D]hermoso eres, Se[A]ñor,
+tú no [D]tienes compara[A]ción.
+[D]Quiero [E]perma[F#m]necer
+por [D]siempre en tu a[E]mor.
 
-[A] Qué bien se está a[D]quí, en tu pre[Bm]sencia.
+Cuán [D]hermoso eres, Se[A]ñor,
+tú no [D]tienes compara[A]ción.
+[D]Quiero [E]perma[F#m]necer
+por [D]siempre en tu a[E]mor.
+
+[D]Con [A]todo,
+[E]mi cora[F#m]zón
+te [D]a[A]doro, Se[E]ñor.
+
+Cuán [D]hermoso eres, Se[A]ñor,
+tú no [D]tienes compara[A]ción.
+[D]Quiero [E]perma[F#m]necer
+por [D]siempre en tu a[E]mor.
+
+[D]Con [A]todo,
+[E]mi cora[F#m]zón
+te [D]a[A]labo, Se[E]ñor.
+
+Cuán [D]hermoso eres, Se[A]ñor,
+tú no [D]tienes compara[A]ción.
+[D]Quiero [E]perma[F#m]necer
+por [D]siempre en tu a[E]mor.
+
+[A]Qué bien se está aquí,
+en [D]tu presencia.
 `
   },
   {
@@ -7932,22 +8030,32 @@ Intro: [A] [D] [Bm] [E]
     letra: `
 Intro: [Am] [C] [F]
 
-[C] Oh, Señor mi Dios, te he buscado tanto [Am]tiempo y te encuentro hoy.
-[F] Y te hablo en oración, pero en mi [Dm]corazón hay heridas sin sa[Fm]nar,
-y en mi alma solo hay [G]oscuridad.
+Oh, [C]Señor mi Dios,
+te he buscado tanto tiempo
+y te en[Am]cuentro hoy.
+Y te hablo en oración, pero en mi cora[F]zón
+[Dm]hay heridas sin sanar,
+y en mi [Fm]alma solo hay oscuri[G]dad.
 
-[C] Oh, Jesús mi Señor, tú moriste en una [Am]cruz para mi salvación.
-[F] Y tu sangre derramaste por mi re[Dm]dención. Solo tú tienes po[Fm]der,
+[C]Oh, Jesús mi Señor,
+tú moriste en una [Am]cruz para mi salvación.
+[F]Y tu sangre derramaste por mi re[Dm]dención.
+Solo tú tienes po[Fm]der,
 solo en ti mi alma puede [G]renacer.
 
-[C] Quebrántame, toma lo que soy y [Am]renuévame, hazme como tú, Señor.
-[F] Transfórmame, [Dm] a tu imagen, [G] quiero renacer en ti.
+[C]Quebrántame, toma lo que soy y
+[Am]renuévame, hazme como tú, Señor.
+[F]Transfórmame, [Dm]a tu [G]imagen,
+quiero renacer en ti.
 
-[C] Oh, Señor mi Dios, me abandono en tus [Am]manos pues de barro soy,
-[F] y tú eres el alfarero, vuelve a ha[Dm]cerme oh, Dios.
-[Fm] Reconstrúyeme Señor [G] y mi ser proclamará tu salvación.
+[C]Oh, Señor mi Dios,
+me abandono en tus [Am]manos pues de barro soy,
+[F]y tú eres el alfarero,
+vuelve a ha[Dm]cerme, oh, Dios.
+[Fm]Reconstrúyeme, Señor,
+[G]y mi ser proclamará tu salvación.
 
-[F] Toma lo que [G]soy, quiero re[Am]nacer en [G]ti.
+[F]Toma lo que soy, [G]quiero re[Am/G]nacer en ti.
 `
   },
   {
@@ -7959,22 +8067,33 @@ solo en ti mi alma puede [G]renacer.
     letra: `
 Intro: [C] [Am] [F] [C] [G]
 
-[C]Hoy venimos a tu casa [Am]a ofrendarte nuestro amor.
-[F]Queremos que tu gracia nos inunde [C]y consagre [G]nuestra u[Am]nión.
-[C]Te entregamos los que somos, [Am]te abrimos nuestro corazón.
-[F]Ven entra a nuestra casa, [C]ven y [G]quédate, Señor.
+[C]Hoy venimos a tu casa,
+[Am]a ofrendarte nuestro amor.
+Queremos que tu [F]gracia nos inunde
+y con[C]sagre nuestra u[G]nión… [Am]uohh.
+[C]Te entregamos los que somos,
+[Am]te abrimos nuestro corazón.
+Ven entra a [F]nuestra ca..sa,
+ven y [C]quédate, Se[G]ñor.
 
-[G]Y danos [Am]de tu paz, [F]alumbra con tu luz,
-[C]bendice nuestro hogar, [G]ven y quédate, Jesús.
-[Am]Y enciende en nuestro corazón [F]el fuego de tu amor,
-[C]para que esta familia [G]sea un reflejo de tu luz.
+[G]Y [Am]dannos de tu paz,
+alumbra [F]con tu luz,
+bendice [C]nuestro hogar,
+ven y [G]quédate, Jesús.
+Y enciende en nuestro cora[Am]zón
+el [F]fuego de tu amor,
+para que [C]esta familia
+sea un reflejo [G]de tu luz.
+Ven y [Am]quédate, Jesús… [F]Mmm,
+ven y [C]quédate, Je[G]sús… Ohhh.
 
-[C]Bendice a este esposo, [Am]bendice a esta esposa,
-[F]bendice a esta familia que hoy [C]te con[G]sagra su a[Am]mor.
-
-[Am]Ven y quédate, Se[F]ñor, ohh ohh
-[C]Ven y quédate, Se[G]ñor, ohh ohh
-ven y quédate, Se[C]ñor.
+Bendice a [C]este esposo,
+bendice a [Am]esta esposa,
+bendice a esta [F]familia que hoy
+te con[C]sagra su a[G]mor. Ohh.
+Ven y [Am]quédate, Se[F]ñor… Ohh… ohh,
+ven y [C]quédate, Se[G]ñor, ahh ahh,
+ven y [C]quédate, Señor.
 `
   },
   {
@@ -7984,16 +8103,15 @@ ven y quédate, Se[C]ñor.
     categoria: "comunion, adoracion",
     tonoOriginal: "D",
     letra: `
-[D] En la intimidad de tu pre[G]sencia,
-[D] te rindo hoy mi ser y mi cora[G]zón.
-[Bm] No hay [A] lugar mejor [G] que a tus [D] pies Señor,
-[D] en ti encuentro [A] paz, encuentro amor.
-{coro}{bold}
-[Bm] Recibe mi [G] corazón, [D] Jesús mi buen pas[A]tor,
-[Bm] recibe mi o[G]ración, te [D] entrego hoy mi [A] corazón.{/bold}
-{da capo}
-{coro 3x}
-[D] En la intimidad de tu pre[G]sencia.
+[D]En la intimidad de tu pre[G]sencia,
+te [D]rindo hoy mi ser y mi cora[G]zón.
+No hay [Bm]lugar me[A]jor que [G9]ha tus [D]pies, Señor,
+[D]en ti encuentro paz, encuentro a[A]mor.
+{bold}
+Recibe mi co[Bm]razón, Je[G]sús, mi [D]buen pas[A]tor,
+recibe mi o[Bm]ración, te [G]entrego [D]hoy mi cora[A]zón.
+{/bold}
+En la [D]intimidad de tu pre[G9]sencia.
 `
   },// --- revisado até aqui ---
   {
@@ -8003,61 +8121,177 @@ ven y quédate, Se[C]ñor.
     categoria: "adoracion",
     tonoOriginal: "Em",
     letra: `
-[Em]Creo sencilla[C]mente
-[G]Quiero disfrutar de la sere[B7]nidad del cre[Em]er,
-desligar el cre[C]er del sentir, [G]creo, mi Dios [B7]¡y basta!
+[Em]Creo [C]sencilla mente,
+[G]quiero disfrutar de la sere[B7]nidad del cre[Em]er,
+[Em]desligar el creer del sen[C]tir,
+[G]creo, mi [B7]Dios, ¡y basta!
 
-[Em]Te creo en tus misterios [C]sin entenderlos.
+[Em]Te creo en tus misterios
+[C]sin entenderlos.
 [G]Te creo en mí y en el [B7]Pan Blanco,
-[Em]en el prójimo [C]y en la creación [G]sin verte en [B7]ningún lado.
+en el [Em]prójimo y en la crea[C]ción
+[G]sin verte en [B7]ningún lado.
 
-[Em]Creo, Señor, sencilla[C]mente [G]porque creer es con[B7]fiar.
-¡Y cómo me gusta cre[Em]erte [C]sintiendo [G]dudas! [B7] (x3)
+[Em]Creo, Señor, sencilla[C]mente
+[G]porque creer es confiar.
+[B7]¡Y como me gusta creerte
+sintiendo [Em]dudas,
+sintiendo [C]dudas,
+sintiendo [G]du[B7]das!
 
-[Em]Digo que eres amor, [C]escucho que soy tu amado,
-[G]no siento y ¡qué más da! [B7]¡Te quiero y eso basta!
+[Em] [C] [G] [B7]
+
+[Em]Digo que eres amor,
+[C]escucho que soy tu amado,
+[G]no siento y ¡qué más da!
+¡Te quiero y eso [B7]basta!
+
+[Em]Amo, Señor, sencilla[C]mente
+[G]porque amar, es entregarse.
+[B7]¡Como me gusta amarte
+estando [Em]frío,
+estando [C]frío,
+estando [G]frí[B7]o!
+
+[Em]Espero en tu Palabra,
+[C]vivo en tu Promesa.
+[G]¡Gozo en [B7]ti lo que aún me falta!
+[Em]Espero, Señor, sencilla[C]mente
+[G]porque esperar es descansar.
+[B7]¡Y como me gusta, esperaré
+sintiendo [Em]miedo,
+sintiendo [C]miedo,
+sintiendo [G]mie[B7]do!
+
+[Em]Creo, [C]amo, [G]espero.
+[B7]¡Como me gusta seguirte
+sintiendo [C]dudas,
+estando [G]frío,
+sintiendo [B7]miedo!
+¡Como me [Em]gusta!
+¡Como me [C]gusta!
+[G]Quererte, amarte y espe[B7]rarte.
+
+[Em]Te sigo sencilla mente.
 `
   },
   {
     id: 372,
-    titulo: "SI TIENES FE",
+    titulo: "SI TIENES FÉ",
     autor: "Anónimo",
     categoria: "adoracion",
     tonoOriginal: "Bm",
     letra: `
-[Bm]Cada noche o[A]ré, [F#m]no sé si alguien me escu[Bm]cho
-[Bm/A]En el alma una can[G]ción [Em]que nunca enten[F#m]dí
-No hay miedo en mi interior, aunque haya tanto que temer
-Moverás montañas porque en ti está el poder.
+[Bm]Cada noche o[A]ré,
+[F#m]no sé si alguien [Bm]me escucho.
+[Bm/A]En el alma una can[G]ción
+[Em]que nunca enten[F#m]dí.
+No hay miedo en mi interior,
+aunque haya tanto que temer.
+Moverás montañas
+porque en ti está el poder.
 
-[D]Habrá milagros [A]hoy si tienes [Bm]fe [F#m]
-[G]La ilusión [D]no ha de mo[A]rir
-[D]Un gran milagro [A]hoy al fin ve[Bm]ré [F#m]
-[G]Si tienes fe [Em]lo logra[A]rás, [Bm]podrás si tienes fe.
+[D]Habrá milagros hoy
+si [A]tienes fe.
+[Bm]La ilu[F#m]sión
+[G]no ha de morir.
+[D]Un gran milagro hoy
+al [A]fin veré.
+[Bm]Si tienes [F#m]fe,
+[G]lo lograrás.
+[Em]Podrás si [A]tienes [Bm]fe.
 
-[Em]Malos tiempos [A]son, [F#m]ni la oración ayu[Bm]da ya
-[Em/A]La esperanza puede [G#7]huir [Em]cual pájaro y vo[F#m]lar
-Mas hoy yo sigo aquí creciendo en gozo y en amor
-Con la fe y la devoción que nunca imagine.
+[Em]Malos tiempos [A]son,
+[F#m]ni la oración ayu[Bm]da ya.
+[Em/A]La esperanza puede [G#7]huir
+[Em]cual pájaro y vo[F#m]lar.
+Mas hoy yo sigo aquí (hoy yo sigo aquí),
+creciendo en gozo y en amor,
+con la fe y la devoción
+que nunca imagine.
+
+[D]Habrá milagros hoy
+si [A]tienes fe (si tienes fe).
+[Bm]La ilu[F#m]sión
+[G]no ha de morir (no ha de morir).
+[D]Un gran milagro hoy
+al [A]fin veré (al fin veré).
+[Bm]Si tienes [F#m]fe,
+[G]lo lograrás.
+[Em]Podrás si [A]tienes [Bm]fe.
+
+[D]Habrá milagros hoy
+si [A]tienes fe (si tienes fe).
+[Bm]La ilu[F#m]sión
+[G]no ha de morir (no ha de morir).
+[D]Un gran milagro hoy
+al [A]fin veré (al fin veré).
+[Bm]Si tienes [F#m]fe,
+[G]lo lograrás.
+[Em]Podrás si [A]tienes [Bm]fe.
+
+[A]Asi sera,
+([F#m] [A]) lo veras.
+[F#m]Será si [Bm]tienes [Em]fe,
+[F#m]será si [Bm]tienes [Em]fe.
 `
   },
-  {
+{
     id: 373,
     titulo: "SIEMPRE",
     autor: "Anónimo",
     categoria: "adoracion",
     tonoOriginal: "A",
     letra: `
-[A]Siempre, te he bus[D]cado a ti, [A]siempre, he so[D]ñado en ti
-[F#m]Y aunque mi con[E]ciencia, no enten[D]día cual era tu melo[A]día
-[F#m]Y mi igno[E]rancia me impe[D]día conocerte de verdad.
+Intro: [A] [D] [A] [D]
 
-[A]Tu fideli[E]dad me com[D]pleta mas
-[F#m]No quiero se[E]guir perdido en el [D]ruido del afán
-[A]Y no tendré [E]miedo aunque a [D]veces nos sepa hablar
-[F#m]Pues tu no me [E]hablas tú me [D]cantas [Dm]y me enseñas a bailar.
+[A]Siempre, te he buscado [D]a ti
+[A]Siempre, he soñado [D]en ti
+Y aunque mi con[F#m]ciencia, no [E]entendía
+[D]Cual era tu melo[A]día
+[F#m]Y mi ignorancia me impe[E]día cono[D]certe de verdad
 
-[A]Nunca me sepa[D]raré de ti, [A]nunca mori[D]rá el amor por ti.
+[A]Siempre me vas a espe[D]rar
+[A]Siempre me protege[D]rás
+Y aunque mi con[F#m]ciencia, no [E]entendía
+[D]Cual era tu melo[A]día
+[F#m]Y mi ignorancia me impe[E]día cono[D]certe de verdad
+
+Tu fi[A]delidad [E]me com[D]pleta mas
+No quiero seguir per[F#m]dido en[E] el ruido [D]del afán
+Y no [A]tendré [E]miedo
+[D]Aunque a veces nos sepa hablar
+Pues tu no me [F#m]hablas tu me cantas [E]
+Y me [D]enseñas a bai[Dm]lar
+
+[A]Nunca me sepa[D]raré de ti
+[A]Nunca mori[D]rá el amor por ti
+Y ahora que te [F#m]tengo
+Y comprendo donde es[E]ta tu melo[D]día
+Mi ignorancia termina y comienza tu canción
+
+Tu fi[A]delidad [E]me com[D]pleta mas
+No quiero seguir per[F#m]dido en[E] el ruido [D]del afán
+Y no [A]tendré [E]miedo
+[D]Aunque a veces nos sepa hablar
+Pues tu no me [F#m]hablas tu me cantas [E]
+Y me [D]enseñas a bai[Dm]lar
+
+Te quiero encon[A]trar, se[E] que es[D]tas aca
+Y todas las co[A]sas que [E]oigo y [D]que veo
+No voy a espe[A]rar a que[E] me vuelvas a [D]llamar
+Eres mi pa[A]pa y me [E]quieres a[D]brazar
+Para conso[A]larme y de[E]cirme cuanto me [D]amas
+
+Tu fi[A]delidad [E]me com[D]pleta mas
+No quiero seguir per[F#m]dido en[E] el ruido [D]del afán
+Y no [A]tendré [E]miedo
+[D]Aunque a veces nos sepa hablar
+Pues tu no me [F#m]hablas tu me cantas [E]
+Y me [D]enseñas a bai[Dm]lar
+
+[A]Siempre, me vas a espe[D]rar
+[A]Nunca, mori[D]rá el amor por ti
 `
   },
   {
@@ -8067,17 +8301,20 @@ Con la fe y la devoción que nunca imagine.
     categoria: "adoracion",
     tonoOriginal: "G",
     letra: `
-[G]Te conozco desde [D]antes que nacieras
-[Em]se tu historia, co[C]nozco tus problemas
-[G]vi tus llantos y [D]tus alegrías, [Am]y aún así te [C]amo.
+[G]Te conozco des[D]de antes que nacieras
+Se tu [Em]historia, cono[C]zco tus problemas
+Vi tus [G]llantos y tus a[D]legrías
+Y aún [Am]así te amo. [C](x2)
 
-[G]Te amo, no importa [D]lo que hagas
-[Em]Te amo, no importa [C]donde vayas
-[G]Te amo, no importa [D]lo que digas
-[Am]por siempre te [C]amo, y siempre te ama[G]ré.
+Te [G]amo, no impor[D]ta lo que hagas
+Te [Em]amo, no importa [C]donde vayas
+Te [G]amo, no impor[D]ta lo que digas
+Por siempre [Am]te amo, y siem[C]pre te amaré.
 
-[Em]Nunca temas, [D]siempre esta[C]ré [D]
-[Em]y en mi mano [D]yo te sosten[C]dré.
+Te conozco...
+
+[Em]Nunca temas, [D]siempre es[C]taré [D]
+[Em]Y en mi [D]mano yo te sos[C]tendré.
 `
   },
   {
@@ -8087,17 +8324,46 @@ Con la fe y la devoción que nunca imagine.
     categoria: "adoracion",
     tonoOriginal: "C#m",
     letra: `
+Intro: [C#m] [A] [E] [G#7]
+
 [C#m]Cuántas veces me hablaron de felicidad
 [A]Que podía encontrarla en la fiesta, en el bar
-[E]Al principio lo disfrutaba, y pensaba que me sa[G#]ciaba
+[E]Al principio lo disfrutaba, y pen[G#]saba que me
+Sa[G#m]ciaba
 [C#m]Pero en mí encontraba jamás la razón
-[A]Porque fue más profunda la desilusión y el [E]miedo de no ser un hombre [B]nuevo.
+[A]Porque fue más profunda la desilusión y el [E]miedo
+De no ser un [B]hombre nuevo
 
-[A]Ahora siento que eres más que un senti[B]miento
-[E]Tu plenitud más que un momento [B]porque no había nadie [C#m]más
-[A]Contigo yo descanso y [B]siento que tú te mueves en el [E]viento
-Tanta sole[B]dad clamaba un a[C#m]brazo que fal[B]taba y que siempre lo so[F#m]ñé
-[A]Estaba muerto, [B]pero en ti, volví a na[C#m]cer.
+Ahora [A]siento que eres más que un senti[B]miento
+Tu plenitud más que un mo[E]mento
+[B]Porque no había [C#m]nadie más
+Contigo yo descanso y [A]siento
+Que tú te mueves en el [B]viento
+Tanta sole[E]dad clamaba un a[B]brazo
+Que [C#m]faltaba y que [B]siempre lo so[F#m]ñé
+[A]Estaba muerto, pero en [B]ti, volví a na[C#m]cer.
+
+[C#m]Oooh [A]ooh [E]ooooh [B]oooh
+
+[C#m]Volví a nacer cuando tú me miraste y viste mi dolor
+[A]Entendiste que soy frágil, pero a ti no te importó
+[E]¿Quién diría que algún día yo podría conocer
+A un amor sin condiciones para volver a cre[B]er?
+
+Tú no, no me quieres soltar
+Te necesito a mi lado, porque a tu lado yo quiero estar
+Por qué tú, no me quieres soltar
+En el pasado fui esclavo
+
+Hoy de tu mano, vuelvo a empezar
+Ahora [A]siento que eres más que un senti[B]miento
+Tu plenitud más que un mo[E]mento
+[B]Porque no había [C#m]nadie más
+Contigo yo descanso y [A]siento
+Que tú te mueves en el [B]viento
+Tanta sole[E]dad clamaba un a[B]brazo
+Que [C#m]faltaba y que [B]siempre lo so[F#m]ñé
+[A]Estaba muerto, pero en [B]ti, volví a na[C#m]cer.
 `
   },
   {
@@ -8107,15 +8373,23 @@ Tanta sole[B]dad clamaba un a[C#m]brazo que fal[B]taba y que siempre lo so[F#m]�
     categoria: "adoracion",
     tonoOriginal: "C",
     letra: `
-[C]Señor, puedes conver[G]tir mi cora[Am]zón
-[F]En un templo de ala[C]banza [F]y continua ado[G]ración.
+[C]Señor, puedes con[G]vertir mi cora[Am]zón
+En un [F]templo de a[C]labanza
+Y [F]continua ado[G]ración (x2)
 
-[F]He pasado por la [G]puerta que es Je[Em]sús [Am]
-[F]He tomado el sacri[G]ficio de la [Em]cruz [Am]
-[F]Caminaré [G]hacia tu [C]luz. [G]
+[F]He pasado [G]por la puerta [Em]que es Je[Am]sús
+[F]He tomado [G]el sacrificio [Em]de la cruz [Am]
+[F]Caminaré [G]hacia tu [C]luz [G]
 
-[C]Mírame y que[G]brántame, [Am]hazme humilde y pe[Em]queño
-[F]Aquí estoy señor, [C]hazlo hoy, [F]esta es mi vida, te la o[G]frezco.
+[C]Mírame y que[G]brántame
+[Am]Hazme humilde y pe[Em]queño
+[F]Aquí estoy Señor, [C]hazlo hoy
+[F]Esta es mi vida, te la o[G]frezco [D](x2)
+
+[D]Mírame y que[A]brántame
+[F]Hazme humilde y pe[F#m]queño
+[G]Aquí estoy Señor, [D]hazlo hoy
+[G]Esta es mi vida, te la o[A]frezco (x2) [A7]
 `
   },
   {
@@ -8125,17 +8399,40 @@ Tanta sole[B]dad clamaba un a[C#m]brazo que fal[B]taba y que siempre lo so[F#m]�
     categoria: "adoracion",
     tonoOriginal: "Em",
     letra: `
-[Em]Tengo ya desde hace [G]tiempo mi mi[Bm]rada en el [A]cielo
-[Em]Más tu amor voy cono[G]ciendo, más miseri[Bm]cordia en[A]cuentro.
-[Em]Oh Jesús, tu dime a [A]quién i[D]remos [Bm]si en ti, todo lo en[A]cuentro
-[Em]Quiero estar, con[A]tigo cada [D]día [Bm]hoy y toda mi [A]vida.
+[Em]Tengo ya desde hace [G]tiempo
+[Bm]Mi mirada en el [A]cielo
+[Em]Más tu amor voy co[G]nociendo
+[Bm]Más misericordia en[A]cuentro
 
-[G]Yo, toda [Em]tuya, [Bm]Tú, todo [A]mío
-[G]Eternamente [Em]tuya, [Bm]Eternamente, eterna[A]mente.
+[Em]Oh Jesús, tu dime a [A]quién i[D]remos
+Si en [Bm]tí, todo lo [A]encuentro
+Quiero [Em]estar, contigo [A]cada [D]día
+Hoy y [Bm]toda mi [A]vida
 
-Tanto amor me ha conquistado Cristo rey Eucaristía
-De la fuente de este amor brota el fruto de mi vida.
-Por amor, tú por mí diste la vida, por amor te doy yo la mía.
+[G]Yo, toda [Em]tuya, [Bm]Tu, todo [A]mio
+[G]Eternamente [Em]tuya, [Bm]Eternamente, eterna[A]mente
+[G]Yo, toda [Em]tuya, [Bm]Tu, todo [A]mio
+[G]Eternamente [Em]tuya, [Bm]Eternamente, eterna[A]mente
+[Em]Mío…
+
+[Em]Tanto amor me ha conquis[G]tado
+[Bm]Cristo rey Eucaris[A]tía
+[Em]De la fuente de este a[G]mor
+[Bm]Brota el fruto de mi [A]vida
+
+[Em]Oh Jesús
+Por ti todo lo entrego
+De ti, todo lo espero
+Por amor, tú por mí
+Diste la vida
+Por amor
+Te doy yo la mía
+
+[G]Yo, toda [Em]tuya
+[Bm]Tu, todo [A]mio
+[G]Eternamente [Em]tuya
+[Bm]Eternamente, eterna[A]mente (x3)
+[Em]Mío…
 `
   },
   {
@@ -8145,15 +8442,31 @@ Por amor, tú por mí diste la vida, por amor te doy yo la mía.
     categoria: "adoracion",
     tonoOriginal: "C",
     letra: `
-[C]Cuanto espe[G]ré [Am]encontrarme con[F]tigo otra vez
-[C]Alumbras mi [G]fe [Am]y contigo yo [F]siempre estaré
+Intro: [C] [G] [Am] [F] (x2)
+
+[C]Cuanto es[G]peré
+Encontrar[Am]me contigo otra [F]vez
+[C]Alumbras [G]mi fe
+Y con[Am]tigo yo siempre esta[F]ré
 [C]Vienes, me buscas, aunque huya de [G]ti
 [Am]Conquistas mi alma, y me vuelvo hacia [F]ti
 
-[F]Tu mi Se[G]ñor [Em]has venido para que[Am]darte [G]por a[F]mor
+[F]Tu mi Se[G]ñor
+Has [Em]venido para que[Am]darte
+[G]Por a[F]mor
 [F]Hoy vengo a pe[Fm]dirte:
-[C]Tómame todo como soy, [G]transforma mi vida y mi interior
-[Am]Enséñame a amarte [F]como sólo tu amaste Señor.
+
+[C]Tómame todo como soy
+[G]Transforma mi vida y mi interior
+[Am]Enséñame a amarte
+[F]Como sólo tú amaste Señor
+[C]Me entrego confiado a ti mi Dios
+[G]Abraza mi alma por favor
+[Am]Enséñame a amarte
+[F]Como sólo tu a[Fm]maste Señor [C]
+
+[C] [G] [Am] [F] (x2)
+Solo: [Am] [G] [F] [Fm] [Am] [G] [F] [G]
 `
   },
   {
@@ -8163,18 +8476,58 @@ Por amor, tú por mí diste la vida, por amor te doy yo la mía.
     categoria: "adoracion",
     tonoOriginal: "D",
     letra: `
-[D]Miras al frente y no sabes [G]dónde vas
-[D]Propones planes que no logras reali[G]zar
-[A]Será el miedo el que te nuble la razón, te para[A]liza y congela el corazón.
-[D]No te [F#m]rindas hay [G]mucho más por conocer
-[A]En la pa[D]ciencia tu [F#m]corazón [G]vuelve a [A]ver.
+Intro: [D] [Gmaj7] [D] [Gmaj7]
 
-[Bm]¡Tranquilo! [G]Que no estás solo siempre hay alguien con[D]tigo
-[A]Y que en sus brazos te carga ren[Bm]dido
-[G]Te vuelves más ligero si te aban[D]donas en [A]mí.
-[Bm]No te agites, [G]cierra los ojos, abre el alma y ven con[D]migo
-[A]Soy tu refugio, tu resguardo, y tu a[Bm]migo
-[G]En mi palabra sabrás donde es[D]tá el ca[A]mino.
+[D]Miras al frente y no sabes [G]dónde vas
+Propones planes que [D]no logras realizar
+Será el miedo el que te [G]nuble la razón
+Te paraliza y con[A]gela el corazón
+No te [D]rindas hay [F#m]mucho [G]más por conocer
+[A]En la pa[D]ciencia tu [F#m]corazón [G]vuelve a [A]ver
+
+[Bm]¡Tranquilo!
+Que no [G]estás solo siempre hay alguien con[D]tigo
+Y que [A]en sus brazos te carga ren[Bm]dido
+Te [G]vuelves más ligero si te aban[D]donas en [A]mi
+[Bm]No te agites
+Cierra [G]los ojos, abre el alma y ven con[D]migo
+Soy [A]tu refugio, tu resguardo, y tu a[Bm]migo
+En [G]mi palabra sabrás donde es[D]ta el ca[A]mino
+
+Te [D]vi llorar en tu ha[A]bitación
+Buscando [Bm]respuesta en el [G]dolor
+No [D]veas el pasado, ca[A]mina a mi lado
+Yo [Bm]te levantaré, aunque [G]caigas mil veces
+[A]No te rin[D]das hay [F#m]mucho [G]más por conocer
+[A]En la pa[D]ciencia tu [F#m]corazón [G]vuelve a ver
+
+[Bm]¡Tranquilo!
+Que no [G]estás solo siempre hay alguien con[D]tigo
+Y que [A]en sus brazos te carga ren[Bm]dido
+Te [G]vuelves más ligero si te aban[D]donas en [A]mi
+[Bm]No te agites
+Cierra [G]los ojos, abre el alma y ven con[D]migo
+Soy [A]tu refugio, tu resguardo, y tu a[Bm]migo
+En [G]mi palabra sabrás donde es[D]ta el ca[A]mino
+Aunque [Bm]todos te aban[G]donen
+Yo es[D]taré a tu lado
+Es[A]taré a tu lado
+Aunque [Bm]todos te aban[G]donen
+Yo es[D]taré a tu lado
+Es[A]taré a tu lado (Silencio)
+
+¡Tranquilo!
+Que no estás solo siempre hay alguien [D]contigo
+Y que [A]en sus brazos te carga ren[Bm]dido
+Te [G]vuelves más ligero si te aban[D]donas en [A]mi
+[Bm]No te agites
+Cierra [G]los ojos, abre el alma y ven con[D]migo
+Soy [A]tu refugio, tu resguardo, y tu a[Bm]migo
+En [G]mi palabra sabrás donde es[D]ta el ca[A]mino
+Aunque [Bm]todos te aban[G]donen
+Yo es[D]taré a tu lado
+Es[A]taré a tu lado
+Es[A]taré a tu lado (x3)
 `
   },
   {
@@ -8184,21 +8537,56 @@ Por amor, tú por mí diste la vida, por amor te doy yo la mía.
     categoria: "adoracion",
     tonoOriginal: "Eb",
     letra: `
-[Eb]Su corazón acep[Gm]taba vivir la ale[Bb]gría ligada al do[F]lor
-[Eb]En sueños le confir[Gm]maban y aún con te[Bb]mor aceptó la mi[F]sión
-[Eb]Dos corazones u[Gm]nidos entrela[Bb]zados rogaban a [F]Dios
-[Eb]Cuidar del tesoro más [Gm]grande, ofrenda di[Eb]vina, el Hijo de [F]Dios. [27]
+Intro: [Eb] [Gm] [Bb] [F]
 
-[Bb]Son los cora[Eb]zones [Gm]que le dan vida a lo que [F]soy
-[Bb]Jesús, José y Ma[Eb]ría, Tres Cora[Gm]zones, en un solo A[F]mor.
+[Eb]Su corazón acep[Gm]taba
+Vivir la a[Bb]legría
+Ligada al do[F]lor
+[Eb]En sueños le confir[Gm]maban
+[Bb]Y aún con temor aceptó la mi[F]sión
 
-[Eb]Dónde cabe tanto a[Gm]mor, que un [Bb]único Dios quiso un Cora[F]zón.
-[Eb]Un Corazón prisio[Gm]nero, se que[Bb]dó en la tierra ex[F]puesto al do[Eb]lor. [28]
+[Eb]Dos corazones u[Gm]nidos
+[Bb]Entrelazados rogaban a [F]Dios
+[Eb]Cuidar del tesoro más [Gm]grande
+[Eb]Ofrenda divina
+[F]El Hijo de Dios
 
-[Eb]Dos corazones u[Gm]nidos entrela[Bb]zados ro[F]gaban a Dios.
-[Eb]Cuidar del tesoro más [Gm]grande, ofrenda di[Eb]vina, el Hijo de [F]Dios. [29]
+[Bb]Son los cora[Eb]zones
+[Gm]Que le dan vida a lo que [F]soy
+[Bb]Jesús, José y Ma[Eb]ría
+[Gm]Tres Corazones, en un solo A[F]mor
 
-[Eb]Entrega[Bb]ré [Gm]Confia[F]ré [Eb]Descansa[Bb]ré [Gm]Unido a [F]ellos. (x2)
+[Eb]Dónde cabe tanto a[Gm]mor
+Que un [Bb]único Dios quiso un Cora[F]zón
+[Eb]Un Corazón prisio[Gm]nero
+Se que[Bb]dó en la tierra
+Ex[F]puesto al do[Eb]lor
+
+[Eb]Dos corazones u[Gm]nidos
+[Bb]Entrelazados rogaban a [F]Dios
+[Eb]Cuidar del tesoro más [Gm]grande
+[Eb]Ofrenda divina
+[F]El Hijo de Dios
+
+[Bb]Son los cora[Eb]zones
+[Gm]Que le dan vida a lo que [F]soy
+[Bb]Jesús, José y Ma[Eb]ría
+[Gm]Tres Corazones, en un solo A[F]mor
+
+[Eb]Entrega[Bb]ré
+[Gm]Confia[F]ré
+[Eb]Descansa[Bb]ré
+[Gm]Unido a [F]ellos (x2)
+
+[Bb]Son los cora[Eb]zones
+[Gm]Que le dan vida a lo que [F]soy
+[Bb]Jesús, José y Ma[Eb]ría
+[Gm]Tres Corazones, en un solo A[F]mor
+
+[Bb]Son los cora[Eb]zones
+[Gm]Que le dan vida a lo que [F]soy
+[Bb]Jesús, José y Ma[Eb]ría
+[Gm]Tres Corazones, en un solo A[F]mor
 `
   },
   {
@@ -8208,16 +8596,47 @@ Por amor, tú por mí diste la vida, por amor te doy yo la mía.
     categoria: "adoracion",
     tonoOriginal: "C",
     letra: `
-[C]Me amas tanto que te [Em]das para [D]mí
-[C]Te haces pequeño para ha[Em]bitar en [D]mí
-[C]Tú en [Em]mí, [D]Yo en Ti.
+Intro: [C] [Em] [D] (4x)
 
-Me amas tanto que quisiste quedarte
-Vives verdaderamente en cuerpo y sangre
-Tú en mí, Yo en Ti.
+Me [C]amas tanto que te [Em]das para [D]mí
+Te [C]haces pequeño para ha[Em]bitar en [D]mí
+[C]Tú en [Em]mí
+[D]Yo en Ti
+[C]Tú en [Em]mí
+[D]Yo en Ti
 
-[Am]No soy [G]digno de que [C]entres en mi [D]casa
-Pero una pa[Am]labra basta[G]rá para sa[C]narme.
+Me [C]amas tanto que qui[Em]siste que[D]darte
+[C]Vives verdaderamente en [Em]cuerpo y [D]sangre
+[C]Tú en [Em]mí, [D]Yo en Ti
+[C]Tú en [Em]mí, [D]Yo en Ti
+
+[Am]No soy [G]digno
+De que [C]entres
+En mi [D]casa
+Pero una pa[Am]labra basta[G]rá
+Para sa[C]narme
+[Am]Quiero que [G]entres
+[C]Solo una palabra basta[D]rá
+[C]Tú en [Em]mí
+[D]Yo en Ti
+[C]Solo una palabra basta[D]rá
+[C]Tú en [Em]mí, [D]Yo en Ti
+[C]Solo una palabra basta[D]rá
+
+Me [C]amas tanto que te [Em]das para [D]mí
+Te [C]haces pequeño para ha[Em]bitar en [D]mí
+[C]Tú en [Em]mí, [D]Yo en Ti
+[C]Tú en [Em]mí, [D]Yo en Ti
+
+Me [C]amas tanto que qui[Em]siste que[D]darte
+[C]Vives verdaderamente en [Em]cuerpo y [D]sangre
+[C]Tú en [Em]mí, [D]Yo en Ti
+[C]Tú en [Em]mí, [D]Yo en Ti
+
+No soy digno…
+[C] [Em] [D] (2x)
+[Am] [G] [C] (2x)
+No soy digno…
 `
   },
   {
@@ -8225,98 +8644,134 @@ Pero una pa[Am]labra basta[G]rá para sa[C]narme.
     titulo: "UNA LUZ",
     autor: "Anónimo",
     categoria: "adoracion",
-    tonoOriginal: "C",
+    tonoOriginal: "C (capo 5)",
     letra: `
-[C]Hay una [F]luz que ilu[C]mina mis ca[F]mi[C]nos
-[C]Que me acom[F]paña en la oscuri[G]dad
-[F]Aunque ca[G]mine por de[Am]siertos y mon[G]ta[C]ñas
-[F]Es esa [G]luz la que siempre esta[C]rá.
+Intro: [C] [F] [G] [F] [C] [F] [C]
 
-[F]Él es Je[G]sús mi amigo incompa[C]rable
-[F]Y de su [G]mano aprendo a cami[C]nar
-[F]Cuando me [E7]caigo él es quien me le[Am]van[D9]ta
-[F]Él va con[G]tigo, me cubre con su [C]paz.
+Hay una [C]luz que i[F]lumina mis ca[C]minos [F] [C]
+Que me a[C]compaña [F]en la oscuri[G]dad
+Aunque ca[F]mine por de[G]siertos y mon[Am]ta[G]ñas [C]
+Es [F]esa luz la que [G]siempre esta[C]ra.
 
-[F]Luz que ilu[G]mina, luz que da [C]vida, [G]luz que [Am]llena [G]mi exis[F]tir
-[F]Luz que me a[G]lumbra, [C]luz [G]de mi [Am]vi[G]da.
+Él es [F]Jesús mi a[G]migo incompa[C]rable
+Y [F]de su mano a[G]prendo a cami[C]nar
+Cuando me [F]caigo [E7]él es quien me le[Am]van[D9]ta
+Él [F]va conmigo, me [G]cubre con su [C]paz. (x2)
+
+[F]Luz que ilumina, [G]luz que da vida, [C]luz que [G]llena [Am]mi exis[G]tir
+[F]Luz que [G]me alumbra, [C]luz [G]de mi [Am]vi[G]da.
+
+Él es [F]Jesús mi a[G]migo incompa[C]rable
+Y [F]de su mano a[G]prendo a cami[C]nar
+Cuando me [F]caigo [E7]él es quien me le[Am]van[D9]ta
+Él [F]va conmigo, me [G]cubre con su [C]paz. (x2)
 `
   },
   {
-   id: 383,
-  titulo: "VIDA EN ABUNDANCIA",
-  autor: "Anónimo",
-  categoria: "adoracion",
-  tonoOriginal: "G (capo 1)",
-  letra: `
+    id: 383,
+    titulo: "VIDA EN ABUNDANCIA",
+    autor: "Anónimo",
+    categoria: "adoracion",
+    tonoOriginal: "G (capo 1)",
+    letra: `
 [G]Los lirios del [C]campo y las [D]aves del cielo
 [G]No se preo[C]cupan por que es[D]tán en mis manos
-[Em]Tené con[C]fianza en mí, [G]acá estoy [D]junto a vos.
+[Em]Tené con[C]fianza en mí
+A[G]cá estoy [D]junto a vos
 
 [G]Amá lo que [C]sos y tus circuns[D]tancias
-[G]Estoy con [C]vos, con tu [D]cruz en mi espalda
-[Em]Todo termi[C]nará bien, [G]yo hago nuevas [D]todas las cosas.
+[G]Estoy con [C]vos, con tu cruz en mi es[D]palda
+[Em]Todo termi[C]nará bien
+Yo [G]hago nuevas [D]todas las cosas
 
-[Em]Yo vengo a tra[C]erte vida, [G]vida en abun[D]dancia.
-[Em]Vida en abun[C]dancia, [D]en abundancia.
-[Em]Yo soy el ca[C]mino, [G]la verdad y la [D]vida.
-[Em]Vida en abun[C]dancia, [D]en abundancia.
+[Em]Yo [C]vengo a tra[G]erte [D]vida
+Vida en [Em]abun[C]dancia
+En a[D]bundancia
+Yo soy [Em]el [C]camino
+La ver[G]dad y [D]la vida
+Vida en [Em]abun[C]dancia
+En a[D]bundancia
+
+([G] [C] [D] [D])
 
 [G]No hice al [C]hombre para que es[D]té solo
-[G]Caminen [C]juntos como [D]hermanos
-[Em]Sopórtense [C]mutuamente, [G]ámense [D]unos a otros.
+[G]Caminen [C]juntos [D]como hermanos
+[Em]Sopórtense mu[C]tuamente
+[G]Ámense [D]unos a otros
 
-[G]La felici[C]dad de la vida [D]eterna
+[G]La felici[C]dad de la [D]vida eterna
 [G]Empie..[C]za con[D]migo en la tierra
-[Em]Senti..[C]te vivo, [G]la fiesta del [D]reino comienza acá.
+[Em]Senti..[C]te vivo
+[G]La fiesta del [D]reino comienza acá
 
-[Em]Yo vengo a tra[C]erte vida, [G]vida en abun[D]dancia.
-[Em]Vida en abun[C]dancia, [D]en abundancia.
-[Em]Yo soy el ca[C]mino, [G]la verdad y la [D]vida.
-[Em]Vida en abun[C]dancia, [D]en abundancia.
+[Em]Yo [C]vengo a tra[G]erte [D]vida
+Vida en [Em]abun[C]dancia
+En a[D]bundancia
+Yo soy [Em]el [C]camino
+La ver[G]dad y [D]la vida
+Vida en [Em]abun[C]dancia
+En a[D]bundancia
+
+[Em]Yo [C]vengo a tra[G]erte [D]vida
+Vida en [Em]abun[C]dancia
+En a[D]bundancia
+Yo soy [Em]el [C]camino
+La ver[G]dad y [D]la vida
+Vida en [Em]abun[C]dancia
+En a[D]bundancia
 `
-},
-   {
+  },
+  {
     id: 384,
     titulo: "YO TE MIRO (Pan del cielo)",
     autor: "Anónimo",
     categoria: "adoracion",
-    tonoOriginal: "Am(capo3)",
+    tonoOriginal: "Am (capo 3)",
     letra: `
 Intro: [Am] [F] [C] [G]
 
 [Am]Ahí estas yo te [F]miro
-Tú me [C]miras a mí, nos mi[G]ramos así
+[C]Tu me miras a mí, nos mi[G]ramos así
 
 Una con[Am]quista, un a[F]mor
 Que por las [C]grietas tu en[G]tras
-A lo [Am]más pro[F]fundo [D]de mi cora[G]zón.
+A lo [Am]más pro[F]fundo
+[D]De mi cora[G]zón
 
-[F]Pan del [G]cielo, [Am]Pan de amor, alimento de mi [C]vida
-[F]Pan del [G]cielo, [Am]pan de amor, Sangre y Cuerpo del [C]Señor.
-[F]Ooh[G][Am] 
+[F]Pan del [G]cielo, pan de a[Am]mor
+Alimento de mi [C]vida
+[F]Pan del [G]cielo, pan de a[Am]mor
+Sangre y cuerpo del [C]Señor
+[F] [G] [Am]Ooh
 
 No hay a[Am]mor, más [F]grande
-[C]que el que has Dado por [G]mí
+[C]Que el que has Dado por [G]mi
 Te de[Am]jaste, tu [F]cuerpo
-[D]para poderte mirar [G]así.
+[D]Para poderte mirar [G]así
 
-[F]Pan del [G]cielo, [Am]Pan de amor, alimento de mi [C]vida
-[F]Pan del [G]cielo, [Am]pan de amor, Sangre y Cuerpo del [C]Señor.
-[F]Ooh[G][Am] 
+[F]Pan del [G]cielo, pan de a[Am]mor
+Alimento de mi [C]vida
+[F]Pan del [G]cielo, pan de a[Am]mor
+Sangre y cuerpo del [C]Señor
+[F] [G] [Am]Oohh
 
-[(Am] [F] [C] [G)]
+([Am] [F] [C] [G])
 
-[Am]Yo te miro,[F]tú me miras, 
-nos [C]miramos así, e[G]stás ahí.
+[Am]Yo te miro, [F]Tu me miras
+[C]Nos miramos así, es[G]tás ahí (x3)
 
-[F]Pan del [G]cielo, [Am]Pan de amor, alimento de mi [C]vida
-[F]Pan del [G]cielo, [Am]pan de amor, Sangre y Cuerpo del [C]Señor. [(x2)]
+[F]Pan del [G]cielo, pan de a[Am]mor
+Alimento de mi [C]vida
+[F]Pan del, [G]pan de a[Am]mor
+Sangre y cuerpo del [C]Señor (x2)
 
-[F]Pan del [G]cielo, [Am]Pan de amor, alimento de mi [C]vida
-[F]Pan del [G]cielo, [Am]pan de amor, hasta que se apague mi [C]voz. [F] [G] [Am] 
+[F]Pan del [G]cielo, pan de a[Am]mor
+Sana todas mis he[C]ridas
+[F]Pan del [G]cielo, pan de a[Am]mor
+Hasta que se apague mi [C]voz
 
-[Am]Ahí estas yo te [F]miro
-Tú me [C]miras a mí, nos mi[G]ramos así
+[Am]Ahí estas, yo te [F]miro
+[C]Tu me miras a mí, es[G]tás ahí
 `
   },
   {
@@ -12285,52 +12740,75 @@ No te avergüences y alaba a tu Se[G]ñor,
   },
   {
     id: 353,
-    titulo: "FORÓFOS", //necesita revisión de acordes
+    titulo: "FORÓFOS",
     autor: "Hakuna",
     categoria: "alabanza",
     tonoOriginal: "D",
     letra: `
-[D]Que seamos todos uno como el Padre y tú sois [G]uno
-[D]Todos forofos de todos, [G]Que nos queramos siempre más.
-[Em]Por los que viven para mi[A]rarte y nada [D]más, [A] [Bm]
-[Em]Fuerza de todos, [A]Adelantando el [D]cielo. [13]
+Que seamos todos uno como el Padre y tú sois uno
+Todos [D]forofos de todos,
+Que nos [G]queramos siempre más.
+[Em]Por los que viven para [A]mirarte y nada [D]más,
+[A]Fuerza [Bm]de [Em]todos,
+Adelantando [A]el cielo.
 
-[D]Hermanas de Belén, Benedictinos, Cister, [G]Iesu Communio, Clarisas,
-[Bm]Concepcionistas, Carmelitas y tantos [A]más. (Y tantos más)
+Hermanas de [D]Belén, Benedictinos, Cister,
+Iesu [G]Communio, Clarisas,
+[Bm]Concepcionistas, Carmelitas y [A]tantos más.
+Y tantos más
 
-[D]Que seamos todos uno como el Padre y tú sois [G]uno
-[D]Todos forofos de todos, [G]Que nos queramos siempre más.
-[Em]Por los que son tu prima[A]vera pentecos[D]tal, [A] [Bm]
-[Em]Llenos de vida, [A]Movidos por el es[D]píritu. [14]
+[D]Que seamos todos uno como el [G]Padre y tú sois uno
+Todos [D]forofos de todos,
+Que nos [G]queramos siempre más.
+[Em]Por los que son [A]tu primavera [D]pentecostal,
+[A]Llenos [Bm]de [Em]vida,
+Movidos por [A]el espíritu.
 
-[D]Cursillos, Comunión y Liberación, Renovación Carismática, [G]Schöenstatt,
-[Bm]Opus Dei, Focolares, Hakuna, Camino, Effetá [A]Y tantos más.
+Cursillos, [D]Comunión y Liberación, [G]Renovación
+Carismática, Schöenstatt,
+[Bm]Opus Dei, Focolares, Hakuna, [A]Camino, Effetá
+Y tantos más
 
-[D]Que seamos todos uno como el Padre y tú sois [G]uno
-[D]Todos forofos de todos, [G]Que nos queramos siempre más.
-[Em]Por los que son con[A]suelo tuyo en el do[D]lor, [A] [Bm]
-[Em]Besando heridas, [A]En tu pobreza y margina[D]ción. [15]
+[D]Que seamos todos uno como el [G]Padre y tú sois uno
+Todos [D]forofos de todos,
+Que nos [G]queramos siempre más.
+[Em]Por los que son [A]consuelo tuyo [D]en el dolor,
+[A]Besando [Bm]heri[Em]das,
+En tu pobreza [A]y marginación.
 
-[D]Hijas y Misioneras de la Caridad, Mercedarios, [G]Trinitarios,
-[Bm]Hospitalarios, Hermanitas y tantos [A]más. (Y tantos más)
+Hijas y [D]Misioneras de la Caridad, [G]Mercedarios,
+Trinitarios,
+[Bm]Hospitalarios, Hermanitas y [A]tantos más.
+Y tantos más
 
-[D]Que seamos todos uno como el Padre y tú sois [G]uno
-[D]Todos forofos de todos, [G]Que nos queramos siempre más.
-[Em]Por los que te es[A]tudian y predican, [D]Inconfor[A]mistas sin [Bm]límites
-[Em]Siempre mar a[A]dentro.
+[D]Que seamos todos uno como el [G]Padre y tú sois uno
+Todos [D]forofos de todos,
+Que nos [G]queramos siempre más.
+[Em]Por los que te estudian y [A]predican,
+Incon[D]formistas [A]sin [Bm]límites,
+[Em]Siempre mar [A]adentro.
 
-[D]Maristas, Salesianos, Escolapios, Agustinos, [G]Franciscanos
-[Bm]Mercenarios, Jesuitas, Dominicos y tantos [A]más.
+Maristas, [D]Salesianos, Escolapios, [G]Agustinos,
+Franciscanos,
+[Bm]Mercenarios, Jesuitas, Dominicos y [A]tantos más.
+Y tantos más
 
-[D]Que seamos todos uno como el Padre y tú sois [G]uno
-[D]Todos forofos de todos, [D]Que nos queramos siempre más.
-[Em]Por los que sos[A]tienen tu fa[D]milia día a [A]día, [Bm]Siervos de todos.
+[D]Que seamos todos uno como el [G]Padre y tú sois uno
+Todos [D]forofos de todos,
+Que nos [D]queramos siempre más.
+[Em]Por los que sostienen [A]tu familia [D]día a día,
+[A]Siervos de [Bm]todos.
 
-[Em]Sacerdotes dioce[A]sanos, parroquias, semi[D]naristas, [A]misio[Bm]neros
-[Em]Obispos junto a [A]Pedro, el [E]Papa.
+[Em]Sacerdotes dioce[A]sanos, parro[D]quias,
+[A]semina[Bm]ristas, misioneros
+[Em]Obispos junto a [A]Pedro, [E]el Papa.
 
-[A]Que seamos todos uno como el Padre y tú sois [E]uno
-[A]Somos forofos de todos, que nos queramos siempre [E]más. (x2)
+Que seamos todos uno como el [A]Padre y tú sois uno
+Somos [E]forofos de todos,
+Que nos [A]queramos siempre más.
+[E]Que seamos todos uno como el [A]Padre y tú sois uno
+Somos [E]forofos de todos,
+Que nos [A]queramos siem[F#m]pre [E]más.
 `
   },
   {
@@ -12996,33 +13474,57 @@ a[A]braza el mundo [F#m]con su [Bm]a[E]mor.[A4] [G] [A]
 “[Bb/C]¡Sean [C7]misiona[F4]rios![F]”
 `
   },
-{
+  {
     id: 341,
     titulo: "BIENAVENTURADOS (Himno JMJ 2016 - Cracovia)",
     autor: "Anónimo",
     categoria: "adoracion, salida, jmj",
     tonoOriginal: "E",
     letra: `
-[C#m7]Levanto mis [A2]ojos a los [E]montes, [D]¿Quién me ayu[A2]da[E]rá?
-[Bsus]La ayuda me [B]viene del Se[F#sus]ñor, [F#]por [A]Su gran com[B]pa[C#sus]sión. [C#]
-[C#m7]Aun cuando es[A2]tamos en el e[E]rror, [D]nos a[A2]braza con Su a[E]mor,
-[Bsus]con Su [B]sangre nuestro do[F#sus]lor [F#]al [A]fin se [B]sa[C#sus]na[C#]rá.
+[C#m7] [A2] [E] [B]
 
-[E]Bienaventura[B]dos los misericor[C#m7]dio[A]sos,
-[E]porque ellos alcan[Bsus]za[B]rán miseri[F#sus]cor[F#]dia. (x2)
+[C#m7]Levanto mis [A2]ojos a [E]los montes,
+[D]¿Quién [A2]me ayu[E]dará?
+La ayu[Bsus]da me [B]viene [F#sus]del Se[F#]ñor,
+[A]por [B]Su gran com[C#sus]pa[C#]sión.
 
-[C#m7]Si no perdo[A2]namos, ¿Quién ga[E]nará? [D]¿Quién puede soste[A2]nerse en [E]pie?
-[Bsus]¡Si Él nos per[B]dona, nosotros tam[F#sus]bién [F#]ha[A]gamos como [B]nuestro [C#sus]Dios! [C#]
+[C#m7]Aun cuando [A2]estamos [E]en el error,
+nos [D]abra[A2]za con [E]Su amor,
+con [Bsus]Su san[B]gre nues[F#sus]tro do[F#]lor
+al [A]fin [B]se sa[C#sus]na[C#]rá.
 
-[C#m7]En la [A2]cruz Él nos re[E]dimió, [D]de la [A2]tumba resuci[E]tó.
-[Bsus]¡Jesucris[B]to es el Se[F#sus]ñor! [F#]¡Al [A]mundo hay que anun[B]ciar! [C#sus] [C#]
+Biena[E]ven[B]turados los [C#m7]misericordio[A]sos,
+por[E]que ellos [Bsus]alcanza[B]rán [F#sus]misericor[F#]dia. (x2)
 
-[A]Hay que soltar el [B]miedo y ser [C#m]fiel, [A]con la mi[E]rada en Su [B]amor, [A] 
-Confiar por[B]que Él resuci[C#m]tó. [A] [B]¡Vive el Se[C#sus]ñor! [C#] 
+[C#m7]Si no [A2]perdonamos, ¿Quién ga[E]nará?
+[D]¿Quién [A2]puede soste[E]nerse en pie?
+¡Si Él nos [Bsus]perdona, [B]nosotros tam[F#sus]bién [F#]
+haga[A]mos [B]como nues[C#sus]tro [C#]Dios!
 
-[E]Bienaventura[B]dos los misericor[C#m7]dio[A]sos,
-[E]porque ellos alcan[Bsus]za[B]rán miseri[F#sus]cor[F#]dia. (x2)
-`},
+Biena[E]ven[B]turados los [C#m7]misericordio[A]sos,
+por[E]que ellos [Bsus]alcanza[B]rán [F#sus]misericor[F#]dia. (x2)
+
+[C#m7] [A2] [E] [B] [C#m7]
+
+[C#m7]En la [A2]cruz Él nos re[E]dimió,
+[D]de la [A2]tumba resu[E]citó.
+¡Jesu[Bsus]cristo [B]es el Se[F#sus]ñor! [F#]
+¡Al [A]mundo [B]hay que anun[C#sus]ciar! [C#]
+
+Biena[E]ven[B]turados los [C#m7]misericordio[A]sos,
+por[E]que ellos [Bsus]alcanza[B]rán [F#sus]misericor[F#]dia. (x2)
+
+[A]Hay que [B]soltar el mie[C#m]do y ser fiel,
+con [A]la mi[E]rada en [B]Su [A]amor,
+Confiar [B]porque [C#m]Él resucitó.
+[A]¡Vive [B]el [C#sus]Señor! [C#]
+
+Biena[A]na[E]venturados los miseri[F#m]cordio[D]sos,
+porque [A]ellos alcan[Esus]za[E]rán miseri[Bsus]cor[B]dia. (x4)
+
+[C#m7] [A2] [E] [Bsus] [B] [E]
+`
+  },
 {
     id: 428,
     titulo: "HE AQUÍ LA SIERVA DEL SEÑOR (Himno JMJ 2019 - Panamá)",
@@ -13119,26 +13621,26 @@ cuenta conmigo, nunca callaré.”
 [E]JESÚS VIVE, NO TE ABANDO[Eadd9/G#]NARÁ
 [C#m7]NUNCA DEJA[Bsus4]REMOS DE A[Asus2]MAR. (x4)
 
-{Português-Jessica/Walace}
+Português:
 Todos vão ouvir a nossa voz,
 Levantemos os braços, há pressa no ar.
 Jesus vive e não nos deixa sós:
 Não mais deixaremos de amar.
 
-{English-Andrea/Lissie}
+English:
 Every nation will hear our voice
 (As we) shout out His praise
 There's a thrill in the air
 (With the) Risen Christ now always by our side
 His merciful love we now share
 
-{Français-Walace}
-Nous acclamons le Seigneur Vivant!
+Français:
+Nous acclamons le Seigneur Vivant !
 Nous portons au monde le Fils du Très Haut,
 Oui, son Règne est au milieu de nous
 Et nous annonçons son amour.
 
-{Italiano-Oliver}
+Italiano:
 E la nostra voce correrà!
 Alziamo le braccia, in fretta si va.
 Con Gesù non siamo soli mai.
@@ -13152,85 +13654,85 @@ Mai più smetteremo di amar.
     categoria: "jmj, final",
     tonoOriginal: "C",
     letra:  `
-  {KR}
+  [KR]
 동쪽에 떠오른
 빛을 따라온 너와 나
 
 잠들던 마음을 깨워
 걸어가기 시작하네
 
-{EN}
+[EN]
 ‘Till the world’s farthest end
 The Lord remains by our side
 
 Whenever our weary footsteps fall
 The Word of Love brings grace to all
 
-{KR}
+[KR]
 '너희는 세상의 빛이다'
 서로의 길을 비추어라
 
-{EN}
+[EN]
 Through the fear, darkness, our trembling way
 We shall carry hope
 
-And now, {KR} '용기를 내어라
+And now, [KR] '용기를 내어라
 내가 세상을 이겼다'
 
-{LAT} Confidite ego vici mundum.
+[LAT] Confidite ego vici mundum.
 
-{IT} Si compia in me
-{FR} Ainsi soit-il
-{ES} Que así sea
-{PT} Assim seja
+[IT] Si compia in me
+[FR] Ainsi soit-il
+[ES] Que así sea
+[PT] Assim seja
 
-{IT}
+[IT]
 Lungo un nuovo cammin
 La mia preghiera sale a te
 
 Dalla mia delusione
 mi chiami a te, risponderò
 
-{ES}
+[ES]
 Aun si la noche acecha
 En nosotros presente estás
 
 Cuando la tristeza queda
 Tu palabra siembra esperanza
 
-{KR}
+[KR]
 '너희는 세상의 빛이다'
 서로의 길을 비추어라
 
-{EN}
+[EN]
 Through the fear, darkness, our trembling way
 We shall carry hope
 
-And now, {KR} '용기를 내어라
+And now, [KR] '용기를 내어라
 내가 세상을 이겼다'
 
-{LAT} Confidite ego vici mundum.
+[LAT] Confidite ego vici mundum.
 
-{KR}
+[KR]
 이뤄지소서.
 
 '너희는 세상의 빛이다'
 서로의 길을 비추어라
 
-{EN}
+[EN]
 Through the fear, darkness, our trembling way
 We shall carry hope
 
-And now, {KR} '용기를 내어라
+And now, [KR] '용기를 내어라
 내가 세상을 이겼다'
 
-{LAT} Confidite ego vici mundum.
+[LAT] Confidite ego vici mundum.
 
-{IT} Si compia in me
-{FR} Ainsi soit-il
-{ES} Que así sea
-{PT} Assim seja
-{KR}이뤄지소서.`
+[IT] Si compia in me
+[FR] Ainsi soit-il
+[ES] Que así sea
+[PT] Assim seja
+[KR]이뤄지소서.`
 },
 
     // --- SECCIÓN: CANTOS para boda ---
