@@ -65,7 +65,7 @@ function filterSongs() {
 
     const filtradas = listaBase.filter(s => {
         const coincideCategoria = (categoryTerm === 'todos' || 
-                                    s.categoria.toLowerCase().includes(categoryTerm.toLowerCase()));
+                                    s.categoria.toLowerCase().split(',').map(c => c.trim()).includes(categoryTerm.toLowerCase()));
         if (!coincideCategoria) return false;
 
         if (palabrasClave.length === 0) return true;
