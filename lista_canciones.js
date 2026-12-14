@@ -1361,6 +1361,7 @@ En la gloria de Dios Padre.
   autor: "Comunidade Católica Shalom - Divino Corazón",
   categoria: "gloria",
   tonoOriginal: "A",
+  linkYoutube: "https://www.youtube.com/watch?v=sSsx2Rp2MbA",
   letra: `
 Intro: [D9] [A9] [D9] [E] / [D9] [A9] [F#m] [E]
 
@@ -1371,22 +1372,22 @@ Intro: [D9] [A9] [D9] [E] / [D9] [A9] [F#m] [E]
 
 ( [E4] [E] [F#m] [E/G#] )
 
-[A9] Señor Dios, [D/A] rey celestial, [E/G#] Dios [A4] padre [A] omnipotente.
-[A] Te ala[D/A]bamos, te [E/G#] bendi[A4]ce[A]mos,
+[A9] Señor Dios, [D/A] Rey celestial, [E/G#] Dios [A4] Padre [A] omnipotente.
+[A] Te ala[D/A]bamos, te [E/G#] bende[A4]ci[A]mos,
 te [D9] adoramos, te [A/C#] glorificamos, te [Bm7] damos gracias
 [E4] Por tu inmensa [G9] gloria.
 
 ( [E4] [E] [F#m] [E/G#] )
 
-[A9] Señor [D/A] jesucristo, [E/G#] hijo [A4] unigé[A/C#]nito,
-Señor [D9] Dios, cordero de [A/C#] Dios, hijo de [Bm7] Dios [E4] pa[E]dre.
+[A9] Señor [D/A] Jesucristo, [E/G#] Hijo [A4] unigé[A/C#]nito,
+Señor [D9] Dios, cordero de [A/C#] Dios, Hijo de [Bm7] Dios [E4] Pa[E]dre.
 
 [F#m7] Tú que quitas el [D] pecado del mundo, [A9] ¡ten piedad de [E4] nos[E]otros!
 [F#m] Tú que quitas el [D] pecado del mundo, [A] ¡atiende nuestra [E4] sú[E]plica!
-[D] Tú que estás a la [A/C#] derecha del padre, [G9] ¡ten piedad de [E4] nos[E]otros!
+[D] Tú que estás a la [A/C#] derecha del Padre, [G9] ¡ten piedad de [E4] nos[E]otros!
 
-[A] Sólo tú eres [D/A] santo, [E/G#] sólo tú el [A4] se[A/C#]ñor, el [D] altísimo, [A/C#] jesucristo
-con el [Bm7] espíritu santo [E4] en la gloria de [E] Dios [G9] padre. [E4] A[E]mén.
+[A] Sólo tú eres [D/A] santo, [E/G#] sólo tú el [A4] se[A/C#]ñor, el [D] Altísimo, [A/C#] Jesucristo
+con el [Bm7] Espíritu Santo [E4] en la gloria de [E] Dios [G9] Padre. [E4] A[E]mén.
 
 [D] Glo-[D9]ria, [A] oooh [D/F#] gloria [F#m7] a [E4] Dios [E] en el [D9] cielo
 [A/C#] Paz en la [Bm7] tierra a los [E4] hombres [E] amados.
