@@ -15467,6 +15467,7 @@ Todo es [C/E]tuyo Señor[A]
   autor: "Comunidade Católica Shalom - Um só Corpo",
   categoria: "gloria",
   tonoOriginal: "D",
+  linkYoutube: "https://www.youtube.com/watch?v=N176tCXDs2o",
   letra: `
 {Intro:} [C] [G/B] [D] [C] [G/B] [A]
 
@@ -15515,6 +15516,7 @@ Todo es [C/E]tuyo Señor[A]
   autor: "Comunidade Católica Shalom - Kyrios",
   categoria: "gloria",
   tonoOriginal: "E",
+  linkYoutube: "https://www.youtube.com/watch?v=qSL3dbremxM",
   letra: `
 {bold}
 [E]Gloria a Dios en el [F#/E]cielo [A/E]y paz en la [E]tierra
