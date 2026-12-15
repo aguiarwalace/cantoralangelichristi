@@ -577,3 +577,25 @@ function renderizarEventos(eventos, container, loadingElement) {
 }
 
 document.addEventListener('DOMContentLoaded', cargarEventosDinamicos);
+// Toque para avanzar/volver y pedal Bluetooth (PageDown/PageUp, flechas). Hecho por Muse.
+(function () {
+    const paso = () => window.innerHeight * 0.75;
+    const mover = d => window.scrollBy({ top: d * paso(), behavior: 'smooth' });
+    const zona = (id, top, texto, dir) => {
+        const el = document.createElement('div');
+        el.id = id; el.textContent = texto;
+        el.style.cssText = `position:fixed;left:0;right:0;${top};height:14vh;z-index:50;display:flex;align-items:center;justify-content:center;font-size:26px;color:rgba(26,58,107,.30);user-select:none;-webkit-tap-highlight-color:transparent;cursor:pointer`;
+        el.addEventListener('click', () => mover(dir));
+        document.body.appendChild(el);
+    };
+    document.addEventListener('DOMContentLoaded', () => {
+        zona('zona-avanzar', 'bottom:0', '▼', 1);
+        zona('zona-volver', 'top:0', '▲', -1);
+    });
+    document.addEventListener('keydown', e => {
+        const t = (e.target.tagName || '').toLowerCase();
+        if (t === 'input' || t === 'textarea' || t === 'select') return;
+        if (['PageDown', 'ArrowDown', 'ArrowRight'].includes(e.key)) { e.preventDefault(); mover(1); }
+        if (['PageUp', 'ArrowUp', 'ArrowLeft'].includes(e.key)) { e.preventDefault(); mover(-1); }
+    });
+})();
