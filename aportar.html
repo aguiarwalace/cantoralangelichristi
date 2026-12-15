@@ -49,6 +49,17 @@ pre{background:#1a202c;color:#38bdf8;padding:15px;border-radius:6px;overflow-x:a
 <div class="aviso" id="avisoImport"></div>
 </div>
 
+
+<div class="card import">
+<h3>🔖 Botón mágico para Cifra Club / LaCuerda</h3>
+<p class="hint">La importación por enlace suele ser bloqueada por esos sitios. Este botón funciona porque corre dentro de tu navegador:</p>
+<ol class="hint">
+<li>Guarda este enlace como favorito: <a href="javascript:(function(){var pre=document.querySelector('.cifra_body pre')||document.querySelector('#cuerpo')||document.querySelector('pre');if(!pre){alert('No se encontró la cifra en esta página.');return}var h1=document.querySelector('h1');var autor=document.querySelector('.cifra-artist')||document.querySelector('h2 a')||document.querySelector('h2');var datos={titulo:h1?h1.textContent.trim():'',autor:autor?autor.textContent.trim():'',letra:pre.innerText};window.open('https://aguiarwalace.github.io/cantoralangelichristi/aportar.html#import='+encodeURIComponent(JSON.stringify(datos)),'_blank');})()"><b>Enviar al Cantoral</b></a> (en computadora: arrástralo a la barra de favoritos; en celular: mantén presionado y elige guardar enlace, luego edita el favorito pegando el enlace como dirección).</li>
+<li>Abre la canción en Cifra Club o LaCuerda.</li>
+<li>Toca el favorito <b>Enviar al Cantoral</b>: se abre esta página con título, autor y letra ya llenos.</li>
+</ol>
+</div>
+
 <div class="card">
 <h2>Nuevo canto</h2>
 <p class="hint" id="estadoCatalogo">Consultando el catálogo actual para asignar el próximo id y revisar duplicados…</p>
@@ -122,6 +133,7 @@ async function cargarCatalogo(){
   }
 }
 cargarCatalogo();
+importarDesdeHash();
 
 function revisarDuplicado(){
   const t=norm(document.getElementById('titulo').value);
@@ -249,6 +261,20 @@ function insertarTag(tag){
 function tagPersonalizada(){
   const t=prompt('Indicación (ej. solo Melisa, Walace, Los de afuera):');
   if(t&&t.trim())insertarTag(t.trim().replace(/[{}]/g,''));
+}
+
+
+function importarDesdeHash(){
+  if(!location.hash.startsWith('#import='))return;
+  try{
+    const datos=JSON.parse(decodeURIComponent(location.hash.slice(8)));
+    if(datos.titulo)document.getElementById('titulo').value=datos.titulo;
+    if(datos.autor)document.getElementById('autor').value=datos.autor;
+    if(datos.letra){document.getElementById('letra').value=datos.letra;document.getElementById('arriba').checked=true;}
+    history.replaceState(null,'',location.pathname);
+    aviso('avisoImport','Canción traída con el botón mágico. Revisa categorías y tono, y genera.','ok');
+    revisarDuplicado();
+  }catch(e){}
 }
 
 async function importar(){
