@@ -15479,9 +15479,9 @@ Todo es [C/E]tuyo Señor[A]
 {/bold}
 
 [G]Señor Dios, Rey ce[Em]lestial, [F#m]Dios Padre todopo[Bm]deroso
-[G]te alabamos, [Em]te bendecimos, te ado[B4]ramos [B]
+[G]te alabamos, [Em]te bendecimos, te ado[B4]ramos[B]
 [Em]te glorificamos y te damos [D/F#]gracias
-[C]por tu inmensa [G/B]gloria. [Em]Por tu inmensa [A4]gloria
+por tu [C]inmensa [G/B]gloria. Por tu [Em]inmensa [A4]gloria
 
 {bold}
 [D]Gloria a Dios en el [A/C#]cie[A]lo
@@ -15490,11 +15490,11 @@ Todo es [C/E]tuyo Señor[A]
 [F#m]y paz en la [Bm7]tierra a los [G]hombres que ama el Se[A4]ñor
 {/bold}
 
-[G]Señor Jesu[Em]cristo, [F#m]Hijo [Bm]único
-[G]Señor Dios, Cor[Em]dero de Dios, [B4]Hijo del [B]Padre
-[Em]tú que quitas el pe[D/F#]cado del [G]mundo, ten piedad de no[Bm]sotros
-[Em]tú que quitas el pe[D/F#]cado del [G]mundo, atiende nuestra [Bm]sú[A]pli[Bm]ca
-[C]tú que estás a la de[G/B]recha del [A4]Padre, ten piedad de nosotros
+[G]Señor Jesu[Em]cristo, [F#m]Hijo [Bm]unigénito
+Señor [G]Dios, Cordero de [Em]Dios, [B4]Hijo del [B]Padre
+tú que qui[Em]tas el pecado del [D/F#]mundo, [G]ten piedad de no[Bm]sotros
+tú que qui[Em]tas el pecado del [D/F#]mundo, [G]atiende nuestra [Bm]sú[A]pli[Bm]ca
+tú que es[C]tás a la derecha del [G/B]Padre, ten pie[A4]dad de nosotros
 
 {bold}
 [D]Gloria a Dios en el [A/C#]cie[A]lo
@@ -15502,12 +15502,13 @@ Todo es [C/E]tuyo Señor[A]
 [D]Gloria a Dios en el [A/C#]cie[A]lo
 [F#m]y paz en la [Bm7]tierra a los [G]hombres que ama el Se[A4]ñor
 {/bold}
+{cambio de ritmo }
+[G/D]Sólo [D]tú [G/D]eres [D]el [F/C]San[C]to
+[F/C]Sólo [C]tú el Altísimo, Jesu[F/C]cris[C]to
+con el Espíritu Santo en la [G/B]gloria [C]de Dios [D]Pa---[B4]dre
 
-[G/D]Sólo [D]tú eres el [G/D]San[D]to
-[F/C]Sólo tú el Al[C]tísimo, [G/B]Jesu[F/C]cris[C]to
-[Am7]con el Espí[G/B]ritu [C]Santo en la [D]gloria de Dios [B4]Padre
-[E]Amén [B/D#] [B] [A] [E] [D] [A/C#] [B4]
-[E]Amén [B/D#] [B] [A] [E] [D] [A/C#] [E]
+[E]Amén! [B/D#]A---m[B]én! [A]Aaa---[E]aaa---a[D]aa---[A/C#]aaa---[B4]mén!
+[E]Amém! [B/D#]A---m[B]én! [A]Aaa---[E]aaa---a[D]aa---[A/C#]aaa---[E]mén!
 `
 },
 {
@@ -15531,7 +15532,7 @@ Todo es [C/E]tuyo Señor[A]
 [F#/A#]te adoramos, [B4]te glorifi[A9]camos [C#7(4/9)] [C#m]
 [D]te damos gracias [A/C#]por tu inmensa [B]gloria
 
-[G#m]Señor Jesu[A9]cristo, [E]Hijo [B]único
+[G#m]Señor Jesu[A9]cristo, [E]Hijo [B]unigénito
 [F#m]Señor Dios, Cor[E/G#]dero de Dios
 [F#/A#]Hijo del [B7(4/9)]Padre
 [C]tú que quitas el pe[D]cado del mundo
@@ -15553,7 +15554,7 @@ Todo es [C/E]tuyo Señor[A]
 [F#]a los [A9]hombres que ama el Se[B]ñor
 {/bold}
 
-[E]Amén [F#/E] [Am] [E] [F#] [A9] [E]
+[E]A---[F#/E]mén  [Am]A---[E]mén [F#]A---[A9]a---[E]mén.
 `
 },
 ]; 
