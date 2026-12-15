@@ -15458,38 +15458,38 @@ Todo es [C/E]tuyo Señor[A]
 
 {bold}
 [D]Gloria a Dios en el [A/C#]cie[A]lo
-[F#m]y en la [Bm7]tierra paz a los [G]hombres que ama el Se[A4]ñor
+[F#m]y paz en la [Bm7]tierra a los [G]hombres que ama el Se[A4]ñor
 [D]Gloria a Dios en el [A/C#]cie[A]lo
-[F#m]y en la [Bm7]tierra paz a los [G]hombres que ama el Se[A4]ñor
+[F#m]y paz en la [Bm7]tierra a los [G]hombres que ama el Se[A4]ñor
 {/bold}
 
 [G]Señor Dios, Rey ce[Em]lestial, [F#m]Dios Padre todopo[Bm]deroso
-Por tu in[G]mensa gloria [Em]te alabamos, te bende[B4]cimos [B]
-te ado[Em]ramos, te glorifi[D/F#]camos
-te damos [C]gracias, [G/B]te damos [Em]gracias [A4]
+[G]te alabamos, [Em]te bendecimos, te ado[B4]ramos [B]
+[Em]te glorificamos y te damos [D/F#]gracias
+[C]por tu inmensa [G/B]gloria. [Em]Por tu inmensa [A4]gloria
 
 {bold}
 [D]Gloria a Dios en el [A/C#]cie[A]lo
-[F#m]y en la [Bm7]tierra paz a los [G]hombres que ama el Se[A4]ñor
+[F#m]y paz en la [Bm7]tierra a los [G]hombres que ama el Se[A4]ñor
 [D]Gloria a Dios en el [A/C#]cie[A]lo
-[F#m]y en la [Bm7]tierra paz a los [G]hombres que ama el Se[A4]ñor
+[F#m]y paz en la [Bm7]tierra a los [G]hombres que ama el Se[A4]ñor
 {/bold}
 
-[G]Señor, Hijo [Em]único, [F#m]Jesu[Bm]cristo
+[G]Señor Jesu[Em]cristo, [F#m]Hijo [Bm]único
 [G]Señor Dios, Cor[Em]dero de Dios, [B4]Hijo del [B]Padre
 [Em]tú que quitas el pe[D/F#]cado del [G]mundo, ten piedad de no[Bm]sotros
 [Em]tú que quitas el pe[D/F#]cado del [G]mundo, atiende nuestra [Bm]sú[A]pli[Bm]ca
-[C]tú que estás sen[G/B]tado a la derecha del [A4]Padre, ten piedad de nosotros
+[C]tú que estás a la de[G/B]recha del [A4]Padre, ten piedad de nosotros
 
 {bold}
 [D]Gloria a Dios en el [A/C#]cie[A]lo
-[F#m]y en la [Bm7]tierra paz a los [G]hombres que ama el Se[A4]ñor
+[F#m]y paz en la [Bm7]tierra a los [G]hombres que ama el Se[A4]ñor
 [D]Gloria a Dios en el [A/C#]cie[A]lo
-[F#m]y en la [Bm7]tierra paz a los [G]hombres que ama el Se[A4]ñor
+[F#m]y paz en la [Bm7]tierra a los [G]hombres que ama el Se[A4]ñor
 {/bold}
 
-[G/D]porque [D]sólo tú eres [G/D]San[D]to
-[F/C]sólo tú Se[C]ñor, [G/B]sólo tú Al[F/C]tísimo, Jesu[C]cristo
+[G/D]Sólo [D]tú eres el [G/D]San[D]to
+[F/C]Sólo tú el Al[C]tísimo, [G/B]Jesu[F/C]cris[C]to
 [Am7]con el Espí[G/B]ritu [C]Santo en la [D]gloria de Dios [B4]Padre
 [E]Amén [B/D#] [B] [A] [E] [D] [A/C#] [B4]
 [E]Amén [B/D#] [B] [A] [E] [D] [A/C#] [E]
@@ -15503,38 +15503,38 @@ te damos [C]gracias, [G/B]te damos [Em]gracias [A4]
   tonoOriginal: "E",
   letra: `
 {bold}
-[E]Gloria a Dios en el [F#/E]cielo [A/E]y en la [E]tierra
-[F#]paz a los [A9]hombres que ama el Se[B]ñor
-[E]Gloria a Dios en el [F#/E]cielo [A/E]y en la [E]tierra
-[F#]paz a los [A9]hombres [B/A]que ama el Se[E]ñor
+[E]Gloria a Dios en el [F#/E]cielo [A/E]y paz en la [E]tierra
+[F#]a los [A9]hombres que ama el Se[B]ñor
+[E]Gloria a Dios en el [F#/E]cielo [A/E]y paz en la [E]tierra
+[F#]a los [A9]hombres [B/A]que ama el Se[E]ñor
 {/bold}
 
 [G#m]Señor Dios, Rey ce[A]lestial
 [E]Dios Padre todo[B]poderoso
-[F#m]Por tu inmensa [E/G#]gloria te alabamos
-[F#/A#]te bendecimos, [B4]te ado[A9]ramos [C#7(4/9)] [C#m]
-[D]te glorificamos, [A/C#]te damos [B]gracias
+[F#m]te alabamos, [E/G#]te bendecimos
+[F#/A#]te adoramos, [B4]te glorifi[A9]camos [C#7(4/9)] [C#m]
+[D]te damos gracias [A/C#]por tu inmensa [B]gloria
 
-[G#m]Señor, Hijo [A9]único, [E]Jesu[B]cristo
+[G#m]Señor Jesu[A9]cristo, [E]Hijo [B]único
 [F#m]Señor Dios, Cor[E/G#]dero de Dios
 [F#/A#]Hijo del [B7(4/9)]Padre
 [C]tú que quitas el pe[D]cado del mundo
 [E]ten piedad de no[B]sotros
 [C]tú que quitas el pe[D]cado del mundo
 [E]atiende nuestra [B]súplica
-[C]tú que estás [G/B]sentado [Am]a la [Am/G]derecha del [D/F#]Padre
+[C]tú que estás [G/B]a la [Am]derecha [Am/G]del [D/F#]Padre
 [C/E]ten piedad de no[C]sotros [B4] [B]
 
-[Em]porque sólo tú eres [D/F#]Santo, [C/G]sólo tú Se[G/B]ñor
-[Am]sólo tú Altísimo
+[Em]Sólo tú eres Santo, [D/F#]sólo tú el Se[C/G]ñor [G/B]
+[Am]Sólo tú el Altísimo
 [G/B]Jesucristo, con el Es[C]píritu Santo
 [F/A]en la gloria de [F/C]Dios Padre [B4] [B]
 
 {bold}
-[E]Gloria a Dios en el [F#/E]cielo [A/E]y en la [E]tierra
-[F#]paz a los [A9]hombres que ama el Se[B]ñor
-[E]Gloria a Dios en el [F#/E]cielo [A/E]y en la [E]tierra
-[F#]paz a los [A9]hombres que ama el Se[B]ñor
+[E]Gloria a Dios en el [F#/E]cielo [A/E]y paz en la [E]tierra
+[F#]a los [A9]hombres que ama el Se[B]ñor
+[E]Gloria a Dios en el [F#/E]cielo [A/E]y paz en la [E]tierra
+[F#]a los [A9]hombres que ama el Se[B]ñor
 {/bold}
 
 [E]Amén [F#/E] [Am] [E] [F#] [A9] [E]
