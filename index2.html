@@ -1,0 +1,56 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prototipo: toque para avanzar</title>
+<style>body{font-family:sans-serif;margin:0;background:#f4f6fb;color:#123}header{position:sticky;top:0;background:#1a3a6b;color:#fff;padding:12px;text-align:center}
+#letra{padding:20px 18px 60vh;font-size:22px;line-height:2.1;white-space:pre-wrap}
+.zona{position:fixed;left:0;right:0;height:18vh;z-index:5;display:flex;align-items:center;justify-content:center;font-size:28px;color:rgba(26,58,107,.35);user-select:none;-webkit-tap-highlight-color:transparent}
+#arriba{top:52px}#abajo{bottom:0}
+.zona:active{background:rgba(26,58,107,.12)}
+#aviso{position:fixed;bottom:19vh;left:50%;transform:translateX(-50%);background:#1a3a6b;color:#fff;padding:8px 14px;border-radius:20px;font-size:14px}
+</style></head><body>
+<header><b>Amados por Dios (Gloria)</b> — prototipo</header>
+<div class="zona" id="arriba">▲</div><div class="zona" id="abajo">▼</div>
+<div id="aviso">Toca abajo para avanzar · arriba para volver</div>
+<div id="letra">Gloria, oooh gloria a Dios en el cielo
+Paz en la tierra a los hombres amados
+Gloria, oooh gloria a Dios en el cielo
+Paz en la tierra a los hombres amados por Dios
+
+Señor Dios, Rey celestial,
+Dios Padre omnipotente.
+Te alabamos, te bendecimos,
+te adoramos, te glorificamos, te damos gracias
+Por tu inmensa gloria.
+
+Señor Jesucristo, Hijo unigénito,
+Señor Dios, cordero de Dios,
+Hijo de Dios Padre.
+
+Tú que quitas el pecado del mundo,
+¡ten piedad de nosotros!
+Tú que quitas el pecado del mundo,
+¡atiende nuestra súplica!
+Tú que estás a la derecha del Padre,
+¡ten piedad de nosotros!
+
+Sólo tú eres santo,
+sólo tú el señor,
+el Altísimo, Jesucristo
+con el Espíritu Santo
+en la gloria de Dios Padre. Amén.
+
+Gloria, oooh gloria a Dios en el cielo
+Paz en la tierra a los hombres amados
+Gloria, oooh gloria a Dios en el cielo
+Paz en la tierra a los hombres amados por Dios,
+a los hombres amados por Dios,
+a los hombres amados por Dios.</div>
+<script>
+const paso=()=>innerHeight*0.75;
+const mover=d=>scrollBy({top:d*paso(),behavior:'smooth'});
+abajo.onclick=()=>mover(1); arriba.onclick=()=>mover(-1);
+addEventListener('keydown',e=>{
+ if(['PageDown','ArrowDown','ArrowRight',' '].includes(e.key)){e.preventDefault();mover(1)}
+ if(['PageUp','ArrowUp','ArrowLeft'].includes(e.key)){e.preventDefault();mover(-1)}
+});
+setTimeout(()=>aviso.style.display='none',5000);
+</script></body></html>
