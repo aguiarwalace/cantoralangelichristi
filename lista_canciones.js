@@ -1321,7 +1321,7 @@ En la gloria de Dios Padre.
   {
     id: 112,
     titulo: "Rey del Cielo (Gloria)",
-    autor: "Comunidad Católica Shalom",
+    autor: "Comunidad Católica Shalom - Banquete Eterno",
     tonoOriginal: "E",
     categoria: "Gloria",
     letra: 
@@ -1972,7 +1972,7 @@ en el Señor confía
   {
     id: 451,
     titulo: "QUE A PAZ ESTEJA EM TI (Salmo 121)",
-    autor: "Comunidade Católica Shalom",
+    autor: "Comunidade Católica Shalom - Ressuscitou",
     categoria: "salmo",
     tonoOriginal: "E",
     linkYoutube: "https://www.youtube.com/watch?v=L1Pjsa2V8SU",
@@ -2326,7 +2326,7 @@ Su [E]santo braa[A]aazo.
   {
     id: 65,
     titulo: "20. ALELUYA (SHALOM)",
-    autor: "Comunidade Católica Shalom",
+    autor: "Comunidade Católica Shalom - Ressuscitou",
     categoria: "aleluya, boda",
     tonoOriginal: "G",
     letra: `
@@ -3775,7 +3775,7 @@ Y danos de tu paz. (x2)
   {
     id: 454,
     titulo: "AGNUS DEI",
-    autor: "Comunidade Católica Shalom",
+    autor: "Comunidade Católica Shalom - Ressuscitou",
     categoria: "cordero",
     tonoOriginal: "Gm",
     letra: `
@@ -4665,7 +4665,7 @@ Para caminar a la gran liberación.
   {
     id: 172,
     titulo: "Banquete Eterno",
-    autor: "Comunidad Católica Shalom",
+    autor: "Comunidad Católica Shalom - Banquete Eterno",
     tonoOriginal: "A",
     categoria: "comunion",
     letra: 
@@ -9879,7 +9879,7 @@ simple[G]mente [D] por no saber de [G]ti. [C] [D]
   {
     id: 155,
     titulo: "Resucitó",
-    autor: "Comunidad Católica Shalom",
+    autor: "Comunidad Católica Shalom - Ressuscitou",
     tonoOriginal: "G",
     categoria: "pascua, salida",
     letra: 
@@ -12400,7 +12400,7 @@ A la Virgen [A]María, una can[E]ción. (x2)
    {
     id: 1000,
     titulo: "Mi alma glorifica",
-    autor: "Misionario Shalom",
+    autor: "Misionario Shalom - Fuego",
     categoria: "marianos",
     tonoOriginal: "Am",
     letra: `
@@ -12839,16 +12839,16 @@ Que el Se[Cm]ñor [Dm]gratuita[Gm]mente le dará{/bold} (x2)
     categoria: "navidad",
     tonoOriginal: "D",
     letra: `
-{bold}[D]El Rey [A]vendrá al ama[G]ne[A]cer
+[D]El Rey [A]vendrá al ama[G]ne[A]cer
 y [Bm]luz tri[F#m]unfante bri[G]lla[A]rá,
 Su [Bm]glo[F#m]ria cubrirá [G]el [A]país [D]
-y el [G]gozo abun[A]dará [D].{/bold}
+y el [G]gozo abun[A]dará [D].
 
-[D]Ven, oh [A]ven, oh [G]Rey Je[A]sús.
+{bold}[D]Ven, oh [A]ven, oh [G]Rey Je[A]sús.
 [Bm]Ven Em[F#m]manu[G]el [A].
 La [Bm]Iglesia te es[F#m]pera, [G]pronto [A]ven [D].
 Oh [Bm]ven Emma[A]nuel, {("ven" ad fine)}
-[G]ven Emma[A]nu[D]el.
+[G]ven Emma[A]nu[D]el.{/bold}
 
 [D]No como un [A]niño como a[G]yer, [A]
 ya [Bm]no ven[F#m]drá a lu[G]char; [A]
@@ -15449,8 +15449,8 @@ Todo es [C/E]tuyo Señor[A]
 //realocar a partir de aquí
 {
   id: 464,
-  titulo: "PAZ EN LA TIERRA (GLORIA)",
-  autor: "Comunidade Católica Shalom",
+  titulo: "PAZ EN LA TIERRA (GLORIA - Paz na Terra)",
+  autor: "Comunidade Católica Shalom - Um só Corpo",
   categoria: "gloria",
   tonoOriginal: "D",
   letra: `
@@ -15497,8 +15497,8 @@ te damos [C]gracias, [G/B]te damos [Em]gracias [A4]
 },
 {
   id: 465,
-  titulo: "QUE AMA EL SEÑOR (GLORIA)",
-  autor: "Comunidade Católica Shalom",
+  titulo: "QUE AMA EL SEÑOR (GLORIA - Por Ele Amados)",
+  autor: "Comunidade Católica Shalom - Kyrios",
   categoria: "gloria",
   tonoOriginal: "E",
   letra: `
