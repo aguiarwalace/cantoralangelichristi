@@ -1368,46 +1368,46 @@ En la gloria de Dios Padre.
 [D9] [A9] [F#m] [E]
 
 {bold}
-[D]Gloria, [D9]oooh [A9]gloria [D/F#]a [F#m7]Dios [E4]en [E]el [D9]cielo
-[A/C#]Paz en la [Bm7]tierra a los [E4]hombres [E]amados
-[D]Gloria, [D9]oooh [A9]gloria [D/F#]a [F#m7]Dios [E4]en [E]el [D9]cielo
-[A/C#]Paz en la [Bm7]tierra a los [E4]hombres [E]amados [G9]por Dios
+[D]Glo--[D9]--[A9]ria, oooh [D/F#]gloria [F#m7]a [E4]Dios[E] en el [D9]cielo
+Paz en la [A/C#]tierra a los [Bm7]hombres [E4]ama[E]dos
+[D]Glo--[D9]--[A9]ria, oooh [D/F#]gloria [F#m7]a [E4]Dios[E] en el [D9]cielo
+Paz en la [A/C#]tierra a los [Bm7]hombres [E4]ama[E]dos por [G9]Dios
 {/bold}
 
 ([E4] [E] [F#m] [E/G#])
 
 [A9]Señor Dios, [D/A]Rey celestial,
-[E/G#]Dios [A4]Padre [A]omnipotente.
-[A]Te alabamos, [D/A]te [E/G#]bendecimos, [A4] [A]
-te [D9]adoramos, te [A/C#]glorificamos, te [Bm7]damos gracias
-[E4]Por tu inmensa [G9]gloria.
+Dios [E/G#]Padre omnipo[A4]te---[A]nte.
+[A]Te ala[D/A]bamos, [E/G#]te bende[A4]cimos[A],  
+te [D9]adoramos, te [A/C#]glorificamos, te damos [Bm7]gracias
+Por [E4]tu inmensa [G9]gloria.
 
 ([E4] [E] [F#m] [E/G#])
 
-[A9]Señor [D/A]Jesucristo, [E/G#]Hijo [A4]unigénito, [A/C#]
+[A9]Señor Jesu[D/A]cristo, [E/G#]Hijo uni[A4]gé---ni[A/C#]to, 
 Señor [D9]Dios, cordero de [A/C#]Dios,
-Hijo de [Bm7]Dios [E4]Padre. [E]
+[Bm7]Hijo [E4]de Dios [E]Padre. 
 
 [F#m7]Tú que quitas el [D]pecado del mundo,
-[A9]¡ten piedad de [E4]nosotros! [E]
+[A9]¡ten piedad de [E4]noso[E]tros! 
 [F#m]Tú que quitas el [D]pecado del mundo,
 [A]¡atiende nuestra [E4]súplica! [E]
 [D]Tú que estás a la [A/C#]derecha del Padre,
-[G9]¡ten piedad de [E4]nosotros! [E]
+[G9]¡ten piedad de [E4]noso[E]tros! 
 
 [A]Sólo tú eres [D/A]santo,
-[E/G#]sólo tú el [A4]señor, [A/C#]
+[E/G#]sólo tú el Señ[A4]o---[A/C#]or, 
 el [D]Altísimo, [A/C#]Jesucristo
 con el [Bm7]Espíritu Santo
-[E4]en la gloria de [E]Dios [G9]Padre. [E4]Amén. [E]
+en la [E4]gloria de Dios [E]Padre. [G9]Amén.[E4] [E]
 
 {bold}
-[D]Gloria, [D9]oooh [A]gloria [D/F#]a [F#m7]Dios [E4]en [E]el [D9]cielo
-[A/C#]Paz en la [Bm7]tierra a los [E4]hombres [E]amados
-[D]Gloria, [D9]oooh [A9]gloria [D/F#]a [F#m7]Dios [E4]en [E]el [D9]cielo
-[A/C#]Paz en la [Bm]tierra a los [E4]hombres [E]amados [G9]por [D/F#]Dios,
-a los [Bm7]hombres [E4]amados [E]por [G9]Dios, [D/F#]
-a los [Bm7]hombres [E4]amados [E]por [A]Dios.
+[D]Glo--[D9]--[A9]ria, oooh [D/F#]gloria [F#m7]a [E4]Dios[E] en el [D9]cielo
+Paz en la [A/C#]tierra a los [Bm7]hombres [E4]ama[E]dos
+[D]Glo--[D9]--[A9]ria, oooh [D/F#]gloria [F#m7]a [E4]Dios[E] en el [D9]cielo
+Paz en la [A/C#]tierra a los [Bm7]hombres [E4]ama[E]dos por [G9]Dios[D/F#]
+a los [Bm7]hombres [E4]ama[E]dos por [G9]Dios, [D/F#]
+a los [Bm7]hombres [E4]ama[E]dos por [A]Dios.
 {/bold}
 
 {Final:} [A9] [D9] [A9]
