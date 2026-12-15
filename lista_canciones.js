@@ -4662,7 +4662,7 @@ Para caminar a la gran liberación.
 [F#m] [E/G#] [Bm] [E4] [A] (Final)`
 },
 {
-    id: 173,
+    id: 463,
     titulo: "Al Partir el Pan (Ao partir o Pão)",
     autor: "Walmir Alencar (Comunidad Shalom)",
     tonoOriginal: "E",
@@ -15396,4 +15396,4 @@ Todo es [C/E]tuyo Señor[A]
 },
 //realocar a partir de aquí
 ]; 
-// último id:462
+// último id:463
