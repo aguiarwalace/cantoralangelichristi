@@ -1,540 +1,283 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="shortcut icon" href="img/angeli_christi_logo.ico" type="image/x-icon">
-    <title>Colaborar - Angeli Christi</title>
-    <link rel="stylesheet" href="style.css">
-    <style>
-        body {
-            background-color: #f4f6f9;
-            font-family: sans-serif;
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        *, *::before, *::after {
-            box-sizing: inherit;
-        }
-        .admin-container {
-            max-width: 700px;
-            margin: 40px auto;
-            padding: 20px;
-        }
-        .form-card {
-            background: white;
-            padding: 30px;
-            border-radius: 12px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-            margin-bottom: 25px;
-        }
-        .import-card {
-            background: #e0f2fe;
-            border: 2px solid #38bdf8;
-            padding: 20px;
-            border-radius: 12px;
-            margin-bottom: 25px;
-        }
-        h2, h3 {
-            color: #004488;
-            margin-top: 0;
-        }
-        h2 {
-            border-bottom: 2px solid #004488;
-            padding-bottom: 10px;
-        }
-        .form-group {
-            margin-bottom: 20px;
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-        }
-        .form-row-double {
-            display: flex;
-            gap: 15px;
-            margin-bottom: 20px;
-        }
-        .form-row-double .form-group {
-            flex: 1;
-            margin-bottom: 0;
-        }
-        .form-group-row {
-            display: flex;
-            flex-direction: row;
-            align-items: center;
-            gap: 12px;
-            background: #f8fafc;
-            padding: 12px;
-            border-radius: 8px;
-            border: 1px dashed #004488;
-            margin-bottom: 20px;
-        }
-        label {
-            font-weight: bold;
-            color: #333;
-        }
-        input[type="text"], input[type="url"], select, textarea {
-            padding: 10px;
-            border: 2px solid #dce4ec;
-            border-radius: 6px;
-            font-size: 16px;
-            width: 100%;
-        }
-        textarea {
-            resize: vertical;
-            font-family: monospace;
-        }
-
-        /* Categorías */
-        .categories-grid {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin-top: 5px;
-        }
-        .category-pill {
-            cursor: pointer;
-            display: inline-block;
-        }
-        .category-pill input {
-            display: none;
-        }
-        .category-pill span {
-            display: inline-block;
-            padding: 8px 14px;
-            background: #f1f5f9;
-            border: 1px solid #cbd5e1;
-            border-radius: 20px;
-            font-size: 0.85rem;
-            color: #475569;
-            font-weight: 500;
-            transition: all 0.2s ease;
-            user-select: none;
-        }
-        .category-pill:hover span {
-            background: #e2e8f0;
-        }
-        .category-pill input:checked + span {
-            background: #004488;
-            color: white;
-            border-color: #004488;
-            box-shadow: 0 2px 6px rgba(0, 68, 136, 0.3);
-        }
-
-        /* Botones */
-        .btn-group {
-            display: flex;
-            gap: 10px;
-            margin-top: 20px;
-        }
-        .btn-success {
-            background-color: #27ae60;
-            color: white;
-            border: none;
-            padding: 12px 20px;
-            border-radius: 6px;
-            cursor: pointer;
-            font-size: 16px;
-            font-weight: bold;
-            flex: 1;
-        }
-        .btn-success:hover { background-color: #219150; }
-        .btn-primary {
-            background-color: #0284c7;
-            color: white;
-            border: none;
-            padding: 10px 15px;
-            border-radius: 6px;
-            cursor: pointer;
-            font-weight: bold;
-        }
-        .btn-primary:hover { background-color: #0369a1; }
-        
-        .output-card {
-            background: #2d3748;
-            color: #a0aec0;
-            padding: 20px;
-            border-radius: 8px;
-            margin-top: 30px;
-            display: none;
-        }
-        .output-card h3 { color: #fff; margin-top: 0; }
-        pre {
-            background: #1a202c;
-            padding: 15px;
-            border-radius: 6px;
-            overflow-x: auto;
-            color: #38bdf8;
-            font-family: monospace;
-            white-space: pre-wrap;
-        }
-
-        @media (max-width: 500px) {
-            .form-row-double {
-                flex-direction: column;
-                gap: 20px;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Colaborar - Angeli Christi</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:sans-serif;background:#f4f6f9;color:#222}
+header{background:#004488;color:#fff;padding:18px;text-align:center}header h1{margin:0;font-size:1.4rem}
+main{max-width:760px;margin:24px auto;padding:0 16px 40px}
+.card{background:#fff;border-radius:12px;box-shadow:0 4px 15px rgba(0,0,0,.08);padding:24px;margin-bottom:20px}
+.import{background:#e0f2fe;border:2px solid #38bdf8}
+h2{color:#004488;border-bottom:2px solid #004488;padding-bottom:8px;margin-top:0}
+h3{color:#004488;margin-top:0}.hint{color:#475569;font-size:.92rem}
+label{font-weight:bold;display:block;margin:14px 0 6px}
+input,select,textarea{width:100%;padding:10px;border:2px solid #dce4ec;border-radius:6px;font-size:16px}
+textarea{font-family:monospace;resize:vertical}
+.row{display:flex;gap:14px}.row>div{flex:1}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pill input{display:none}.pill span{display:inline-block;padding:8px 14px;background:#f1f5f9;border:1px solid #cbd5e1;border-radius:20px;font-size:.88rem;cursor:pointer}
+.pill input:checked+span{background:#004488;color:#fff}
+.btn{border:none;border-radius:6px;padding:12px 18px;font-size:16px;font-weight:bold;cursor:pointer;color:#fff;background:#27ae60;flex:1}
+.btn.blue{background:#0284c7}.btn.wa{background:#25d366}.btns{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.aviso{border-radius:8px;padding:12px;margin-top:14px;display:none}
+.aviso.warn{background:#fef9c3;border:1px solid #eab308}
+.aviso.err{background:#fee2e2;border:1px solid #ef4444}
+.aviso.ok{background:#dcfce7;border:1px solid #22c55e}
+#preview{line-height:2.1;font-size:1.05rem;white-space:pre-wrap}
+.palabra{display:inline-block;vertical-align:top;margin-right:.28em}
+.acorde{display:block;color:#b45309;font-weight:bold;font-size:.82em;line-height:1.1;min-height:1em}
+.indic{display:block;color:#004488;font-style:italic;line-height:1.4}
+.bold{font-weight:bold}
+pre{background:#1a202c;color:#38bdf8;padding:15px;border-radius:6px;overflow-x:auto;white-space:pre-wrap}
+.dark{background:#2d3748;color:#e2e8f0}.dark h3{color:#fff}
+.toolbar{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.tool{border:1px solid #004488;background:#eff6ff;color:#004488;border-radius:16px;padding:6px 12px;font-size:.88rem;cursor:pointer}
+.tool:active{background:#004488;color:#fff}
+@media(max-width:560px){.row{flex-direction:column}}
+</style>
 </head>
 <body>
-    <header style="background-color: #004488; color: white; padding: 15px 20px; text-align: center;">
-        <h1>Creador de Cantos Colaborativo - Angeli Christi</h1>
-    </header>
+<header><h1>Colaborar con un canto — Angeli Christi</h1></header>
+<main>
+<div class="card import">
+<h3>⚡ Traer la letra de Cifra Club / LaCuerda</h3>
+<p class="hint">Pega el enlace e intentamos traerla. Si el sitio lo bloquea (pasa seguido), abre el enlace, copia la letra con los acordes y pégala abajo marcando la casilla de acordes arriba: se convierte sola.</p>
+<div class="row"><div><input type="url" id="link" placeholder="https://www.cifraclub.com.br/..."></div>
+<div style="flex:0 0 150px"><button class="btn blue" id="btnImport" onclick="importar()">Importar</button></div></div>
+<div class="aviso" id="avisoImport"></div>
+</div>
 
-    <main class="admin-container">
-        
-        <!-- IMPORTADOR -->
-        <div class="import-card">
-            <h3>⚡ Importador Rápido</h3>
-            <p style="color: #0369a1; font-size: 0.9rem; margin-top: 0;">Insira um link do LaCuerda ou CifraClub para tentar preencher os dados automaticamente.</p>
-            <div style="display: flex; gap: 10px;">
-                <input type="url" id="link-importar" placeholder="Ej: https://lacuerda.net/char/cancion_ejemplo">
-                <button class="btn-primary" id="btn-importar" onclick="importarDesdeEnlace()">Importar</button>
-            </div>
-        </div>
+<div class="card">
+<h2>Nuevo canto</h2>
+<p class="hint" id="estadoCatalogo">Consultando el catálogo actual para asignar el próximo id y revisar duplicados…</p>
+<label>Título</label><input id="titulo" placeholder="Ej. Pescador de hombres" oninput="revisarDuplicado()">
+<div class="aviso warn" id="avisoDup"></div>
+<label>Autor / ministerio</label><input id="autor" placeholder="Ej. Cesáreo Gabaráin">
+<label>Categorías</label><div class="pills" id="cats"></div>
+<div class="row">
+<div><label>Tono original</label><select id="tono"></select></div>
+<div><label>Capo</label><select id="capo"><option value="0">Sin capo</option></select></div>
+</div>
+<div class="row">
+<div><label>YouTube (opcional)</label><input type="url" id="yt" placeholder="https://www.youtube.com/watch?v=..."></div>
+<div><label>Partitura / Drive (opcional)</label><input type="url" id="part" placeholder="https://drive.google.com/..."></div>
+</div>
+<label style="font-weight:normal"><input type="checkbox" id="arriba" style="width:auto;transform:scale(1.3)"> La letra viene con los acordes en la línea de arriba (Cifra Club / LaCuerda)</label>
+<label>Letra</label>
+<p class="hint">Selecciona las líneas del coro y toca <b>Marcar como coro</b>, o inserta una indicación donde esté el cursor:</p>
+<div class="toolbar">
+<button type="button" class="tool" onclick="marcarCoro()">🎵 Marcar como coro</button>
+<button type="button" class="tool" onclick="envolverBold()"><b>Negrita</b> {bold}</button>
+<button type="button" class="tool" onclick="insertarTag('Intro:')">{Intro:}</button>
+<button type="button" class="tool" onclick="insertarTag('estrofa')">{estrofa}</button>
+<button type="button" class="tool" onclick="insertarTag('coro')">{coro}</button>
+<button type="button" class="tool" onclick="insertarTag('da capo')">{da capo}</button>
+<button type="button" class="tool" onclick="insertarTag('final:')">{final:}</button>
+<button type="button" class="tool" onclick="insertarTag('2x')">{2x}</button>
+<button type="button" class="tool" onclick="tagPersonalizada()">✏️ Otra indicación…</button>
+</div>
+<textarea id="letra" rows="14" placeholder="Pega aquí la letra. Con acordes arriba, o ya con [acordes] entre corchetes."></textarea>
+<div class="aviso" id="avisoVal"></div>
+<div class="btns"><button class="btn" onclick="generar()">Generar y ver cómo queda ✨</button></div>
+</div>
 
-        <div class="form-card">
-            <h2>Agregar Nuevo Canto</h2>
-            
-            <div class="form-group">
-                <label for="titulo">Título del Canto:</label>
-                <input type="text" id="titulo" placeholder="Ej. Pescador de Hombres" required>
-            </div>
+<div class="card" id="cardPreview" style="display:none">
+<h2>Así se verá en el Cantoral</h2>
+<div id="preview"></div>
+</div>
 
-            <div class="form-group">
-                <label for="autor">Autor / Ministerio:</label>
-                <input type="text" id="autor" placeholder="Ej. Cesáreo Gabaráin (o Tradicional)" required>
-            </div>
+<div class="card dark" id="cardCodigo" style="display:none">
+<h3>Código listo para el administrador</h3>
+<p class="hint" style="color:#cbd5e0">Envíalo por WhatsApp o cópialo. El administrador lo revisa y lo publica.</p>
+<pre id="codigo"></pre>
+<div class="btns">
+<button class="btn blue" onclick="copiar()">📋 Copiar código</button>
+<button class="btn wa" onclick="whatsapp()">💬 Enviar al administrador</button>
+</div>
+</div>
+</main>
+<script>
+const TELEFONO="5219999944550";
+const CATEGORIAS=["entrada","piedad","aspersion","gloria","aleluya","ofrendas","ofertorio","santo","doxologia","padrenuestro","cordero","comunion","reflexion","salida","adoracion","espiritusanto","marianos","navidad","alabanza","pasion","salmo","boda","jmj","angelichristi"];
+const TONOS=["C","Am","Db","Bbm","D","Bm","Eb","Cm","E","C#m","F","Dm","F#","D#m","G","Em","Ab","Fm","A","F#m","Bb","Gm","B","G#m"];
+let catalogo=[],proximoId=null,codigoGenerado="";
+document.getElementById('cats').innerHTML=CATEGORIAS.map(c=>`<label class="pill"><input type="checkbox" name="cat" value="${c}"><span>${c}</span></label>`).join('');
+document.getElementById('tono').innerHTML=TONOS.map(t=>`<option>${t}</option>`).join('');
+for(let i=1;i<=7;i++)document.getElementById('capo').innerHTML+=`<option value="${i}">Capo ${i}</option>`;
 
-            <!-- Categorías -->
-            <div class="form-group">
-                <label>Categorías (Selecciona todas las que apliquen):</label>
-                <div class="categories-grid">
-                    <label class="category-pill"><input type="checkbox" name="categorias" value="entrada"><span>Entrada</span></label>
-                    <label class="category-pill"><input type="checkbox" name="categorias" value="piedad"><span>Piedad</span></label>
-                    <label class="category-pill"><input type="checkbox" name="categorias" value="aspersion"><span>Aspersión</span></label>
-                    <label class="category-pill"><input type="checkbox" name="categorias" value="gloria"><span>Gloria</span></label>
-                    <label class="category-pill"><input type="checkbox" name="categorias" value="aleluya"><span>Aleluya</span></label>
-                    <label class="category-pill"><input type="checkbox" name="categorias" value="ofrendas"><span>Ofrendas</span></label>
-                    <label class="category-pill"><input type="checkbox" name="categorias" value="ofertorio"><span>Ofertorio</span></label>
-                    <label class="category-pill"><input type="checkbox" name="categorias" value="santo"><span>Santo</span></label>
-                    <label class="category-pill"><input type="checkbox" name="categorias" value="doxologia"><span>Doxología</span></label>
-                    <label class="category-pill"><input type="checkbox" name="categorias" value="padrenuestro"><span>Padre Nuestro</span></label>
-                    <label class="category-pill"><input type="checkbox" name="categorias" value="cordero"><span>Cordero</span></label>
-                    <label class="category-pill"><input type="checkbox" name="categorias" value="comunion"><span>Comunión</span></label>
-                    <label class="category-pill"><input type="checkbox" name="categorias" value="reflexion"><span>Reflexión</span></label>
-                    <label class="category-pill"><input type="checkbox" name="categorias" value="salida"><span>Salida</span></label>
-                    <label class="category-pill"><input type="checkbox" name="categorias" value="adoracion"><span>Adoración</span></label>
-                    <label class="category-pill"><input type="checkbox" name="categorias" value="espiritusanto"><span>Espíritu Santo</span></label>
-                    <label class="category-pill"><input type="checkbox" name="categorias" value="mariano"><span>Mariano</span></label>
-                    <label class="category-pill"><input type="checkbox" name="categorias" value="navidad"><span>Navidad</span></label>
-                    <label class="category-pill"><input type="checkbox" name="categorias" value="alabanza"><span>Alabanza</span></label>
-                    <label class="category-pill"><input type="checkbox" name="categorias" value="pasion"><span>Pasión</span></label>
-                    <label class="category-pill"><input type="checkbox" name="categorias" value="jmj"><span>Himno JMJ</span></label>
-                    <label class="category-pill"><input type="checkbox" name="categorias" value="angelichristi"><span>Angeli Christi</span></label>
-                </div>
-            </div>
+function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim()}
+async function cargarCatalogo(){
+  try{
+    const r=await fetch('lista_canciones.js?nocache='+Date.now());
+    if(!r.ok)throw 0;
+    const txt=await r.text();
+    const m=txt.match(/\/\/\s*último id:\s*(\d+)/);
+    proximoId=m?parseInt(m[1])+1:null;
+    catalogo=[...txt.matchAll(/id:\s*(\d+),\s*\n\s*titulo:\s*"([^"]+)"/g)].map(x=>({id:x[1],titulo:x[2]}));
+    document.getElementById('estadoCatalogo').textContent=`Catálogo consultado: ${catalogo.length} cantos. El nuevo canto recibirá el id ${proximoId}.`;
+  }catch(e){
+    document.getElementById('estadoCatalogo').textContent='No se pudo consultar el catálogo; el administrador asignará el id al publicar.';
+  }
+}
+cargarCatalogo();
 
-            <!-- Tono y Capo -->
-            <div class="form-row-double">
-                <div class="form-group">
-                    <label for="tono">Tono Original:</label>
-                    <select id="tono">
-                        <option value="C">Do (C)</option>
-                        <option value="Am">La menor (Am)</option>
-                        <option value="Db">Reb (Db)</option>
-                        <option value="Bbm">Si bemol menor (Bbm)</option>
-                        <option value="D">Re (D)</option>
-                        <option value="Bm">Si menor (Bm)</option>
-                        <option value="Eb">Mib (Eb)</option>
-                        <option value="Cm">Do menor (Cm)</option>
-                        <option value="E">Mi (E)</option>
-                        <option value="C#m">Do# menor (C#m)</option>
-                        <option value="F">Fa (F)</option>
-                        <option value="Dm">Re menor (Dm)</option>
-                        <option value="F#">Fa# (F#)</option>
-                        <option value="D#m">Re# menor (D#m)</option>
-                        <option value="G">Sol (G)</option>
-                        <option value="Em">Mi menor (Em)</option>
-                        <option value="Ab">Lab (Ab)</option>
-                        <option value="Fm">Fa menor (Fm)</option>
-                        <option value="A">La (A)</option>
-                        <option value="F#m">Fa# menor (F#m)</option>
-                        <option value="Bb">Sib (Bb)</option>
-                        <option value="Gm">Sol menor (Gm)</option>
-                        <option value="B">Si (B)</option>
-                        <option value="G#m">Sol# menor (G#m)</option>
-                    </select>
-                </div>
+function revisarDuplicado(){
+  const t=norm(document.getElementById('titulo').value);
+  const box=document.getElementById('avisoDup');
+  if(t.length<4){box.style.display='none';return}
+  const hits=catalogo.filter(c=>{const n=norm(c.titulo);return n===t||n.includes(t)||t.includes(n)});
+  if(hits.length){
+    box.innerHTML='⚠️ Puede que ya exista: '+hits.slice(0,4).map(h=>`<b>${h.titulo}</b> (id ${h.id})`).join(', ')+'. Revisa antes de enviar para no duplicarlo.';
+    box.style.display='block';
+  }else box.style.display='none';
+}
 
-                <div class="form-group">
-                    <label for="capo">Capo (Cejilla):</label>
-                    <select id="capo">
-                        <option value="0">Sin Capo</option>
-                        <option value="1">Capo 1</option>
-                        <option value="2">Capo 2</option>
-                        <option value="3">Capo 3</option>
-                        <option value="4">Capo 4</option>
-                        <option value="5">Capo 5</option>
-                        <option value="6">Capo 6</option>
-                        <option value="7">Capo 7</option>
-                    </select>
-                </div>
-            </div>
+const patronAcorde=/^[A-G][b#]?(m|maj|min|sus|dim|aug|add|\d)*(\([^)]+\))?(\/[A-G][b#]?m?)?$/;
+function esLineaAcordes(l){const p=l.trim().split(/\s+/);return l.trim()&&p.every(x=>patronAcorde.test(x))}
+function convertir(texto){
+  const lineas=texto.split('\n'),out=[];
+  for(let i=0;i<lineas.length;i++){
+    const l=lineas[i];
+    if(esLineaAcordes(l)){
+      const sig=lineas[i+1];
+      if(sig!==undefined&&sig.trim()&&!esLineaAcordes(sig)){
+        const acs=[...l.matchAll(/\S+/g)].map(m=>({a:m[0],p:m.index})).sort((x,y)=>y.p-x.p);
+        let s=sig;
+        for(const {a,p} of acs){s=p>=s.length?s.padEnd(p)+`[${a}]`:s.slice(0,p)+`[${a}]`+s.slice(p)}
+        out.push(s.trimEnd());i++;
+      }else out.push(l.trim().split(/\s+/).map(a=>`[${a}]`).join(' '));
+    }else out.push(l);
+  }
+  return out.join('\n').trim();
+}
 
-            <!-- Links Opcionales -->
-            <div class="form-row-double">
-                <div class="form-group">
-                    <label for="linkYoutube">Link de YouTube (Opcional):</label>
-                    <input type="url" id="linkYoutube" placeholder="https://www.youtube.com/watch?v=...">
-                </div>
-                <div class="form-group">
-                    <label for="linkPartitura">Link de Partitura/Drive (Opcional):</label>
-                    <input type="url" id="linkPartitura" placeholder="https://drive.google.com/file/d/...">
-                </div>
-            </div>
+function renderPreview(letra){
+  let bold=false,html='';
+  for(const linea of letra.split('\n')){
+    const t=linea.trim();
+    if(t==='{bold}'){bold=true;continue}
+    if(t==='{/bold}'){bold=false;continue}
+    if(/^\{[^}]+\}$/.test(t)){html+=`<span class="indic">${t.slice(1,-1)}</span>`;continue}
+    if(!t){html+='<br>';continue}
+    const partes=linea.split(/(\[[^\]]+\])/g);
+    let inner='',acordePendiente='';
+    for(const parte of partes){
+      if(/^\[[^\]]+\]$/.test(parte)){acordePendiente+=(acordePendiente?' ':'')+parte.slice(1,-1);continue}
+      const palabras=parte.split(/(\s+)/);
+      for(const p of palabras){
+        if(!p)continue;
+        if(/^\s+$/.test(p)){inner+=' ';continue}
+        inner+=`<span class="palabra"><span class="acorde">${acordePendiente}</span>${p}</span>`;
+        acordePendiente='';
+      }
+    }
+    if(acordePendiente)inner+=`<span class="palabra"><span class="acorde">${acordePendiente}</span>&nbsp;</span>`;
+    html+='<div'+(bold?' class="bold"':'')+'>'+inner+'</div>';
+  }
+  return html;
+}
 
-            <!-- Checkbox Alineación -->
-            <div class="form-group-row">
-                <input type="checkbox" id="acordes-arriba" style="width: auto; transform: scale(1.3); cursor: pointer;">
-                <label for="acordes-arriba" style="margin: 0; cursor: pointer; font-size: 0.95rem; color: #004488;">
-                    Pegar con acordes en la línea de arriba (ej. LaCuerda / CifraClub)
-                </label>
-            </div>
+function aviso(id,msg,tipo){const b=document.getElementById(id);b.textContent=msg;b.className='aviso '+tipo;b.style.display=msg?'block':'none'}
 
-            <div class="form-group">
-                <label for="letra">Letra del Canto:</label>
-                <textarea id="letra" rows="12" placeholder="Pega aquí la letra..." required></textarea>
-            </div>
+function generar(){
+  const titulo=document.getElementById('titulo').value.trim();
+  const autor=document.getElementById('autor').value.trim();
+  const cats=[...document.querySelectorAll('input[name=cat]:checked')].map(c=>c.value);
+  let letra=document.getElementById('letra').value;
+  const errores=[];
+  if(!titulo)errores.push('falta el título');
+  if(!autor)errores.push('falta el autor');
+  if(!cats.length)errores.push('elige al menos una categoría');
+  if(!letra.trim())errores.push('falta la letra');
+  if(errores.length){aviso('avisoVal','Revisa: '+errores.join(', ')+'.','err');return}
+  aviso('avisoVal','','ok');
+  if(document.getElementById('arriba').checked)letra=convertir(letra);else letra=letra.trim();
+  letra=letra.replace(/(\[[^\]]+\])(\[)/g,'$1 $2').replace(/`/g,"'");
+  const capo=document.getElementById('capo').value;
+  const tono=document.getElementById('tono').value+(capo!=='0'?` (capo ${capo})`:'');
+  const yt=document.getElementById('yt').value.trim(),part=document.getElementById('part').value.trim();
+  codigoGenerado=`{\n  id: ${proximoId??'POR_ASIGNAR'},\n  titulo: "${titulo.toUpperCase()}",\n  autor: "${autor}",\n  categoria: "${cats.join(', ')}",\n  tonoOriginal: "${tono}",`
+    +(yt?`\n  linkYoutube: "${yt}",`:'')+(part?`\n  linkPartitura: "${part}",`:'')
+    +`\n  letra: \`\n${letra}\n\`\n},`;
+  document.getElementById('preview').innerHTML=renderPreview(letra);
+  document.getElementById('codigo').textContent=codigoGenerado;
+  document.getElementById('cardPreview').style.display='block';
+  document.getElementById('cardCodigo').style.display='block';
+  document.getElementById('cardPreview').scrollIntoView({behavior:'smooth'});
+}
+function copiar(){navigator.clipboard.writeText(codigoGenerado);alert('Código copiado.')}
+function whatsapp(){
+  const t=document.getElementById('titulo').value.trim();
+  window.open(`https://wa.me/${TELEFONO}?text=${encodeURIComponent(`¡Hola! Nuevo canto para el Cantoral:\n\n*${t}*\n\n\`\`\`${codigoGenerado}\`\`\``)}`,'_blank');
+}
 
-            <div class="btn-group">
-                <button class="btn-success" onclick="generarCodigoCanto()">Generar Canto ✨</button>
-            </div>
-        </div>
 
-        <!-- Salida -->
-        <div id="output-area" class="output-card">
-            <h3>¡Canto Procesado con Éxito!</h3>
-            <p style="color: #cbd5e0; font-size: 0.9rem;">Pídele al administrador que copie este bloque de código y lo pegue dentro de su archivo <code>lista_canciones.js</code>.</p>
-            
-            <pre id="codigo-resultado"></pre>
-            
-            <div class="btn-group">
-                <button class="btn-success" style="background-color: #3182ce;" onclick="copiarCodigo()">📋 Copiar Código</button>
-                <button class="btn-success" style="background-color: #25d366;" id="btn-whatsapp" onclick="enviarPorWhatsApp()">💬 Enviar al Administrador</button>
-            </div>
-        </div>
-    </main>
+function lineasSeleccionadas(){
+  const ta=document.getElementById('letra');
+  const ini=ta.value.lastIndexOf('\n',ta.selectionStart-1)+1;
+  let fin=ta.value.indexOf('\n',ta.selectionEnd);
+  if(fin===-1)fin=ta.value.length;
+  return {ta,ini,fin};
+}
+function aplicar(ini,fin,texto){
+  const ta=document.getElementById('letra');
+  ta.value=ta.value.slice(0,ini)+texto+ta.value.slice(fin);
+  ta.focus();ta.setSelectionRange(ini,ini+texto.length);
+}
+function marcarCoro(){
+  const {ta,ini,fin}=lineasSeleccionadas();
+  const sel=ta.value.slice(ini,fin);
+  if(!sel.trim()){alert('Primero selecciona las líneas del coro en la letra.');return}
+  aplicar(ini,fin,'{coro}\n{bold}\n'+sel+'\n{/bold}');
+}
+function envolverBold(){
+  const {ta,ini,fin}=lineasSeleccionadas();
+  const sel=ta.value.slice(ini,fin);
+  if(!sel.trim()){alert('Primero selecciona las líneas que van en negrita.');return}
+  aplicar(ini,fin,'{bold}\n'+sel+'\n{/bold}');
+}
+function insertarTag(tag){
+  const ta=document.getElementById('letra');
+  const pos=ta.selectionStart;
+  const antes=ta.value.slice(0,pos),despues=ta.value.slice(pos);
+  const pre=antes&&!antes.endsWith('\n')?'\n':'';
+  const post=despues&&!despues.startsWith('\n')?'\n':'';
+  aplicar(pos,pos,pre+'{'+tag+'}'+post);
+}
+function tagPersonalizada(){
+  const t=prompt('Indicación (ej. solo Melisa, Walace, Los de afuera):');
+  if(t&&t.trim())insertarTag(t.trim().replace(/[{}]/g,''));
+}
 
-    <script>
-        const TELEFONO_ADMINISTRADOR = "5219999944550"; 
-        let bloqueCodigoGenerado = "";
-
-        // FUNÇÃO DE IMPORTAÇÃO OTIMIZADA
-        async function importarDesdeEnlace() {
-            const url = document.getElementById('link-importar').value.trim();
-            const btn = document.getElementById('btn-importar');
-
-            if (!url) {
-                alert("Por favor, ingresa un enlace de LaCuerda o CifraClub.");
-                return;
-            }
-
-            btn.textContent = "Cargando... ⏳";
-            btn.disabled = true;
-
-            try {
-                // Proxy AllOrigins para contornar o CORS
-                const proxyUrl = `https://api.allorigins.win/get?url=${encodeURIComponent(url)}`;
-                const response = await fetch(proxyUrl);
-                
-                if (!response.ok) throw new Error("No se pudo conectar al servidor proxy.");
-                
-                const data = await response.json();
-                const htmlText = data.contents;
-
-                // Verificação de segurança da Cloudflare
-                if (htmlText.includes("cloudflare") || htmlText.includes("Cloudflare") || htmlText.includes("Attention Required")) {
-                    throw new Error("El sitio web de origen bloqueó la importación automática por seguridad (Cloudflare).");
-                }
-
-                const parser = new DOMParser();
-                const doc = parser.parseFromString(htmlText, "text/html");
-
-                let titulo = "";
-                let autor = "";
-                let letraConAcordes = "";
-
-                // Parsing flexível para LaCuerda (inclui acordes.lacuerda.net)
-                if (url.includes("lacuerda.net")) {
-                    const h1Element = doc.querySelector("h1") || doc.querySelector("#cx_title") || doc.querySelector("title");
-                    const h2Element = doc.querySelector("h2") || doc.querySelector("#cx_artist") || doc.querySelector(".artist");
-                    const preElement = doc.querySelector("#cuerpo") || doc.querySelector("pre");
-
-                    titulo = h1Element ? h1Element.textContent.replace(/Acordes de/i, "").replace(/\(.*?\)/g, "").trim() : "";
-                    autor = h2Element ? h2Element.textContent.trim() : "";
-                    letraConAcordes = preElement ? preElement.textContent : "";
-
-                // Parsing flexível para CifraClub
-                } else if (url.includes("cifraclub.com")) {
-                    const h1Element = doc.querySelector(".t1") || doc.querySelector(".t3") || doc.querySelector("h1") || doc.querySelector("title");
-                    const artistElement = doc.querySelector(".cifra-artist") || doc.querySelector("h2") || doc.querySelector(".artist-name");
-                    const preElement = doc.querySelector(".cifra_body pre") || doc.querySelector("pre") || doc.querySelector(".cifra-container");
-
-                    titulo = h1Element ? h1Element.textContent.replace(/Cifra Club/i, "").replace(/-\s*Reik/i, "").trim() : "";
-                    autor = artistElement ? artistElement.textContent.trim() : "";
-                    letraConAcordes = preElement ? preElement.textContent : "";
-                } else {
-                    throw new Error("Por ahora solo se soportan enlaces de lacuerda.net o cifraclub.com.");
-                }
-
-                // Se o HTML veio vazio ou sem letra detetada
-                if (!letraConAcordes || letraConAcordes.trim() === "") {
-                    throw new Error("No se pudo extraer el texto de la canción. El sitio web de origen puede estar bloqueando la solicitud.");
-                }
-
-                // Atualizar o formulário
-                document.getElementById('titulo').value = titulo;
-                document.getElementById('autor').value = autor;
-                document.getElementById('letra').value = letraConAcordes;
-                document.getElementById('acordes-arriba').checked = true;
-
-                alert("¡Datos importados con éxito! Por favor revisa que todo esté correcto.");
-
-            } catch (error) {
-                console.error("Error al importar:", error);
-                
-                // Mensagem amigável explicando o bloqueio e oferecendo o plano de contingência
-                alert(`No se pudo importar automáticamente debido a: \n"${error.message}"\n\n💡 SOLUCIÓN:\n1. Abre el enlace en tu navegador.\n2. Copia la letra con los acordes manualmente.\n3. Pégala directamente en el cuadro de texto abajo.\n4. Asegúrate de activar la casilla "Pegar con acordes en la línea de arriba".\n¡El programa hará el formato automáticamente!`);
-            } finally {
-                btn.textContent = "Importar";
-                btn.disabled = false;
-            }
-        }
-
-        // Conversor automático de acordes superiores
-        function procesarAcordesSuperiores(textoOriginal) {
-            const lineas = textoOriginal.split('\n');
-            const lineasProcesadas = [];
-            const patronAcorde = /^[A-G][b#]?(m|maj|min|sus|dim|aug|add|alt|\d)*(\([^)]+\))?(\/[A-G][b#]?(m)?)?$/i;
-            
-            function esLineaDeAcordes(linea) {
-                const l = linea.trim();
-                if (!l) return false;
-                const palabras = l.split(/\s+/);
-                return palabras.every(palabra => patronAcorde.test(palabra));
-            }
-            
-            for (let i = 0; i < lineas.length; i++) {
-                const lineaActual = lineas[i];
-                
-                if (esLineaDeAcordes(lineaActual)) {
-                    const lineaSiguiente = lineas[i + 1];
-                    
-                    if (lineaSiguiente !== undefined && !esLineaDeAcordes(lineaSiguiente) && lineaSiguiente.trim() !== "") {
-                        const acordesEncontrados = [];
-                        let indiceBusqueda = 0;
-                        const palabrasDeAcordes = lineaActual.match(/\S+/g) || [];
-                        
-                        palabrasDeAcordes.forEach(acorde => {
-                            const posicionChar = lineaActual.indexOf(acorde, indiceBusqueda);
-                            acordesEncontrados.push({ acorde, posicion: posicionChar });
-                            indiceBusqueda = posicionChar + acorde.length;
-                        });
-                        
-                        acordesEncontrados.sort((a, b) => b.posicion - a.posicion);
-                        
-                        let letraConAcordes = lineaSiguiente;
-                        
-                        acordesEncontrados.forEach(item => {
-                            const pos = item.posicion;
-                            const bloqueAcorde = `[${item.acorde}]`;
-                            
-                            if (pos >= letraConAcordes.length) {
-                                letraConAcordes = letraConAcordes.padEnd(pos) + bloqueAcorde;
-                            } else {
-                                letraConAcordes = letraConAcordes.slice(0, pos) + bloqueAcorde + letraConAcordes.slice(pos);
-                            }
-                        });
-                        
-                        lineasProcesadas.push(letraConAcordes);
-                        i++; 
-                    } else {
-                        const acordesSolos = lineaActual.split(/\s+/).filter(a => a.trim() !== "");
-                        const introFormateada = acordesSolos.map(a => `[${a}]`).join(' ');
-                        lineasProcesadas.push(introFormateada);
-                    }
-                } else {
-                    lineasProcesadas.push(lineaActual);
-                }
-            }
-            return lineasProcesadas.join('\n');
-        }
-
-        function generarCodigoCanto() {
-            const tituloVal = document.getElementById('titulo').value.trim();
-            const autorVal = document.getElementById('autor').value.trim();
-            const tonoVal = document.getElementById('tono').value;
-            const capoVal = document.getElementById('capo').value;
-            let letraVal = document.getElementById('letra').value;
-
-            const linkYoutubeVal = document.getElementById('linkYoutube').value.trim();
-            const linkPartituraVal = document.getElementById('linkPartitura').value.trim();
-
-            if (!tituloVal || !autorVal || !letraVal.trim()) {
-                alert("Por favor, rellena todos los campos antes de generar el canto.");
-                return;
-            }
-
-            const checkboxes = document.querySelectorAll('input[name="categorias"]:checked');
-            const listaCategorias = [];
-            checkboxes.forEach(cb => {
-                listaCategorias.push(cb.value);
-            });
-            const categoriasSeleccionadas = listaCategorias.join(", ");
-
-            let tonoFinal = tonoVal;
-            if (capoVal !== "0") {
-                tonoFinal += ` (capo ${capoVal})`;
-            }
-
-            const usarAcordesArriba = document.getElementById('acordes-arriba').checked;
-            if (usarAcordesArriba) {
-                letraVal = procesarAcordesSuperiores(letraVal);
-            } else {
-                letraVal = letraVal.trim();
-            }
-
-            const nuevoId = Date.now();
-
-            let lineasOpcionales = "";
-            if (linkYoutubeVal !== "") {
-                lineasOpcionales += `\n  linkYoutube: "${linkYoutubeVal}",`;
-            }
-            if (linkPartituraVal !== "") {
-                lineasOpcionales += `\n  linkPartitura: "${linkPartituraVal}",`;
-            }
-
-            bloqueCodigoGenerado = `{\n  id: ${nuevoId},\n  titulo: "${tituloVal}",\n  autor: "${autorVal}",\n  categoria: "${categoriasSeleccionadas}",\n  tonoOriginal: "${tonoFinal}",${lineasOpcionales}\n  letra: \`${letraVal}\`\n},`;
-
-            document.getElementById('codigo-resultado').textContent = bloqueCodigoGenerado;
-            document.getElementById('output-area').style.display = "block";
-            document.getElementById('output-area').scrollIntoView({ behavior: 'smooth' });
-        }
-
-        function copiarCodigo() {
-            navigator.clipboard.writeText(bloqueCodigoGenerado);
-            alert("¡Código copiado al portapapeles!");
-        }
-
-        function enviarPorWhatsApp() {
-            const tituloVal = document.getElementById('titulo').value.trim();
-            const mensaje = `¡Hola! Aquí tienes un nuevo canto para el repertorio de Angeli Christi:\n\n*${tituloVal}*\n\n\`\`\`${bloqueCodigoGenerado}\`\`\``;
-            const mensajeCodificado = encodeURIComponent(mensaje);
-            window.open(`https://wa.me/${TELEFONO_ADMINISTRADOR}?text=${mensajeCodificado}`, '_blank');
-        }
-    </script>
+async function importar(){
+  const url=document.getElementById('link').value.trim(),btn=document.getElementById('btnImport');
+  if(!url){aviso('avisoImport','Pega primero el enlace.','warn');return}
+  btn.textContent='Cargando…';btn.disabled=true;
+  const proxies=[
+    u=>`https://api.allorigins.win/raw?url=${encodeURIComponent(u)}`,
+    u=>`https://api.codetabs.com/v1/proxy?quest=${encodeURIComponent(u)}`
+  ];
+  let html=null;
+  for(const p of proxies){
+    try{const r=await fetch(p(url));if(r.ok){const t=await r.text();if(t.length>2000&&!t.includes('Attention Required')){html=t;break}}}catch(e){}
+  }
+  btn.textContent='Importar';btn.disabled=false;
+  if(!html){
+    aviso('avisoImport','El sitio bloqueó la importación automática (pasa seguido con Cifra Club). Plan B: abre el enlace, copia la letra con los acordes, pégala abajo y marca la casilla de acordes arriba.','warn');
+    return;
+  }
+  const doc=new DOMParser().parseFromString(html,'text/html');
+  const pre=doc.querySelector('.cifra_body pre')||doc.querySelector('#cuerpo')||doc.querySelector('pre');
+  const h1=doc.querySelector('h1');
+  if(!pre){aviso('avisoImport','Se trajo la página pero no se encontró la letra. Usa el plan B: copiar y pegar.','warn');return}
+  if(h1)document.getElementById('titulo').value=h1.textContent.trim();
+  document.getElementById('letra').value=pre.textContent;
+  document.getElementById('arriba').checked=true;
+  aviso('avisoImport','Letra importada. Revisa título, autor y categorías antes de generar.','ok');
+  revisarDuplicado();
+}
+</script>
 </body>
 </html>
