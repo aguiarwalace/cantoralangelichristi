@@ -1775,5 +1775,984 @@ Grandes cosas has hecho por nosotros, Señor.
 
   // SOLEMNIDADES
 
+  // Inmaculada Concepción
+  {
+    id: "ssol_inmaculada",
+    titulo: "Salmo 97",
+    autor: "",
+    categoria: "solemnidades",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Cantemos al Señor un canto nuevo, pues ha hecho maravillas.
+{/bold}
+
+Cantemos al Señor un canto nuevo,
+pues ha hecho maravillas.
+Su diestra y su santo brazo
+le han dado la victoria.
+
+{bold}
+Cantemos al Señor un canto nuevo, pues ha hecho maravillas.
+{/bold}
+
+El Señor ha dado a conocer su victoria
+y ha revelado a las naciones su justicia.
+Una vez más ha demostrado Dios
+su amor y su lealtad hacia Israel.
+
+{bold}
+Cantemos al Señor un canto nuevo, pues ha hecho maravillas.
+{/bold}
+
+La tierra entera ha contemplado
+la victoria de nuestro Dios.
+Que todos los pueblos y naciones
+aclamen con júbilo al Señor.
+
+{bold}
+Cantemos al Señor un canto nuevo, pues ha hecho maravillas.
+{/bold}
+`
+  },
+
+  // Nuestra Señora de Guadalupe
+  {
+    id: "ssol_guadalupe",
+    titulo: "Salmo 66",
+    autor: "",
+    categoria: "solemnidades",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Que te alaben, Señor, todos los pueblos.
+{/bold}
+
+Ten piedad de nosotros y bendícenos;
+vuelve, Señor, tus ojos a nosotros.
+Que conozca la tierra tu bondad
+y los pueblos tu obra salvadora.
+
+{bold}
+Que te alaben, Señor, todos los pueblos.
+{/bold}
+
+Las naciones con júbilo te canten,
+porque juzgas al mundo con justicia;
+con equidad tú juzgas a los pueblos
+y riges en la tierra a las naciones.
+
+{bold}
+Que te alaben, Señor, todos los pueblos.
+{/bold}
+
+Que te alaben, Señor, todos los pueblos,
+que los pueblos te aclamen todos juntos.
+Que nos bendiga Dios
+y que le rinda honor el mundo entero.
+
+{bold}
+Que te alaben, Señor, todos los pueblos.
+{/bold}
+`
+  },
+
+  // Navidad del Señor, Misa de la noche
+  {
+    id: "ssol_navid_noche",
+    titulo: "Salmo 95",
+    autor: "",
+    categoria: "solemnidades",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Hoy nos ha nacido el Salvador.
+{/bold}
+
+Cantemos al Señor un canto nuevo,
+que le cante al Señor toda la tierra;
+cantemos al Señor y bendigámoslo.
+
+{bold}
+Hoy nos ha nacido el Salvador.
+{/bold}
+
+Proclamemos su amor día tras día,
+su grandeza anunciemos a los pueblos;
+de nación en nación, sus maravillas.
+
+{bold}
+Hoy nos ha nacido el Salvador.
+{/bold}
+
+Alégrense los cielos y la tierra,
+retumbe el mar y el mundo submarino.
+Salten de gozo el campo y cuanto encierra,
+manifiesten los bosques regocijo.
+
+{bold}
+Hoy nos ha nacido el Salvador.
+{/bold}
+
+Regocíjese todo ante el Señor,
+porque ya viene a gobernar el orbe.
+Justicia y rectitud serán las normas
+con las que rija a todas las naciones.
+
+{bold}
+Hoy nos ha nacido el Salvador.
+{/bold}
+`
+  },
+
+  // Navidad del Señor, Misa del día
+  {
+    id: "ssol_navid_dia",
+    titulo: "Salmo 97",
+    autor: "",
+    categoria: "solemnidades",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Toda la tierra ha visto al Salvador.
+{/bold}
+
+Cantemos al Señor un canto nuevo, pues ha hecho maravillas.
+Su diestra y su santo brazo le han dado la victoria.
+
+{bold}
+Toda la tierra ha visto al Salvador.
+{/bold}
+
+El Señor ha dado a conocer su victoria
+y ha revelado a las naciones su justicia.
+Una vez más ha demostrado Dios
+su amor y su lealtad hacia Israel.
+
+{bold}
+Toda la tierra ha visto al Salvador.
+{/bold}
+
+La tierra entera ha contemplado la victoria de nuestro Dios.
+Que todos los pueblos y naciones
+aclamen con júbilo al Señor.
+
+{bold}
+Toda la tierra ha visto al Salvador.
+{/bold}
+
+Cantemos al Señor al son del arpa,
+suenen los instrumentos.
+Aclamemos al son de los clarines
+al Señor, nuestro rey.
+
+{bold}
+Toda la tierra ha visto al Salvador.
+{/bold}
+`
+  },
+
+  // Santa María Madre de Dios
+  {
+    id: "ssol_maria_madre",
+    titulo: "Salmo 66",
+    autor: "",
+    categoria: "solemnidades",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Ten piedad de nosotros, Señor, y bendícenos.
+{/bold}
+
+Ten piedad de nosotros y bendícenos;
+vuelve, Señor, tus ojos a nosotros.
+Que conozca la tierra tu bondad
+y los pueblos tu obra salvadora.
+
+{bold}
+Ten piedad de nosotros, Señor, y bendícenos.
+{/bold}
+
+Las naciones con júbilo te canten,
+porque juzgas al mundo con justicia;
+con equidad tú juzgas a los pueblos
+y riges en la tierra a las naciones.
+
+{bold}
+Ten piedad de nosotros, Señor, y bendícenos.
+{/bold}
+
+Que te alaben, Señor, todos los pueblos,
+que los pueblos te aclamen todos juntos.
+Que nos bendiga Dios
+y que le rinda honor el mundo entero.
+
+{bold}
+Ten piedad de nosotros, Señor, y bendícenos.
+{/bold}
+`
+  },
+
+  // Epifanía del Señor
+  {
+    id: "ssol_epifania",
+    titulo: "Salmo 71",
+    autor: "",
+    categoria: "solemnidades",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Que te adoren, Señor, todos los pueblos.
+{/bold}
+
+Comunica, Señor, al rey tu juicio
+y tu justicia, al que es hijo de reyes;
+así tu siervo saldrá en defensa de tus pobres
+y regirá a tu pueblo justamente.
+
+{bold}
+Que te adoren, Señor, todos los pueblos.
+{/bold}
+
+Florecerá en sus días la justicia
+y reinará la paz, era tras era.
+De mar a mar se extenderá su reino
+y de un extremo al otro de la tierra.
+
+{bold}
+Que te adoren, Señor, todos los pueblos.
+{/bold}
+
+Los reyes de occidente y de las islas
+le ofrecerán sus dones.
+Ante él se postrarán todos los reyes
+y todas las naciones.
+
+{bold}
+Que te adoren, Señor, todos los pueblos.
+{/bold}
+
+Al débil librará del poderoso
+y ayudará al que se encuentra sin amparo;
+se apiadará del desvalido y pobre
+y salvará la vida al desdichado.
+
+{bold}
+Que te adoren, Señor, todos los pueblos.
+{/bold}
+`
+  },
+
+  // San José
+  {
+    id: "ssol_san_jose",
+    titulo: "Salmo 88",
+    autor: "",
+    categoria: "solemnidades",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Su descendencia perdurará eternamente.
+{/bold}
+
+Proclamaré sin cesar la misericordia del Señor
+y daré a conocer que su fidelidad es eterna,
+pues el Señor ha dicho: “Mi amor es para siempre
+y mi lealtad, más firme que los cielos.
+
+{bold}
+Su descendencia perdurará eternamente.
+{/bold}
+
+Un juramento hice a David, mi servidor,
+una alianza pacté con mi elegido:
+‘Consolidaré tu dinastía para siempre
+y afianzaré tu trono eternamente’.
+
+{bold}
+Su descendencia perdurará eternamente.
+{/bold}
+
+Él me podrá decir: ‘Tú eres mi padre,
+el Dios que me protege y que me salva’.
+Yo jamás le retiraré mi amor
+ni violaré el juramento que le hice”.
+
+{bold}
+Su descendencia perdurará eternamente.
+{/bold}
+`
+  },
+
+  // Anunciación del Señor
+  {
+    id: "ssol_anunciacion",
+    titulo: "Salmo 39",
+    autor: "",
+    categoria: "solemnidades",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Aquí estoy, Señor, para hacer tu voluntad.
+{/bold}
+
+Sacrificios, Señor, tú no quisiste,
+abriste, en cambio, mis oídos a tu voz.
+No exigiste holocaustos por la culpa,
+así que dije: «Aquí estoy».
+
+{bold}
+Aquí estoy, Señor, para hacer tu voluntad.
+{/bold}
+
+En tus libros se me ordena hacer tu voluntad;
+esto es, Señor, lo que deseo:
+tu ley en medio de mi corazón.
+
+{bold}
+Aquí estoy, Señor, para hacer tu voluntad.
+{/bold}
+
+He anunciado tu justicia en la gran asamblea;
+no he cerrado mis labios,
+tú lo sabes, Señor.
+
+{bold}
+Aquí estoy, Señor, para hacer tu voluntad.
+{/bold}
+
+No callé tu justicia, antes bien,
+proclamé tu lealtad y tu auxilio.
+Tu amor y tu lealtad no los he ocultado
+a la gran asamblea.
+
+{bold}
+Aquí estoy, Señor, para hacer tu voluntad.
+{/bold}
+`
+  },
+
+  // Santísima Trinidad, ciclo A
+  {
+    id: "ssol_sstrinidadA",
+    titulo: "Daniel 3",
+    autor: "",
+    categoria: "solemnidades",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Bendito seas, para siempre, Señor.
+{/bold}
+
+Bendito seas, Señor, Dios de nuestros padres.
+Bendito sea tu nombre santo y glorioso.
+
+{bold}
+Bendito seas, para siempre, Señor.
+{/bold}
+
+Bendito seas en el templo santo y glorioso.
+Bendito seas en el trono de tu reino.
+
+{bold}
+Bendito seas, para siempre, Señor.
+{/bold}
+
+Bendito eres tú, Señor, que penetras con tu mirada los abismos
+y te sientas en un trono rodeado de querubines.
+Bendito seas, Señor, en la bóveda del cielo.
+
+{bold}
+Bendito seas, para siempre, Señor.
+{/bold}
+`
+  },
+
+  // Santísima Trinidad, ciclo B
+  {
+    id: "ssol_sstrinidadB",
+    titulo: "Salmo 32",
+    autor: "",
+    categoria: "solemnidades",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Dichoso el pueblo escogido por Dios.
+{/bold}
+
+Sincera es la palabra del Señor
+y todas sus acciones son leales.
+Él ama la justicia y el derecho,
+la tierra llena está de sus bondades.
+
+{bold}
+Dichoso el pueblo escogido por Dios.
+{/bold}
+
+La palabra del Señor hizo los cielos
+y su aliento, los astros;
+pues el Señor habló y fue hecho todo;
+lo mandó con su voz y surgió el orbe.
+
+{bold}
+Dichoso el pueblo escogido por Dios.
+{/bold}
+
+Cuida el Señor de aquellos que lo temen
+y en su bondad confían;
+los salva de la muerte
+y en épocas de hambre les da vida.
+
+{bold}
+Dichoso el pueblo escogido por Dios.
+{/bold}
+
+En el Señor está nuestra esperanza,
+pues él es nuestra ayuda y nuestro amparo.
+Muéstrate bondadoso con nosotros,
+puesto que en ti, Señor, hemos confiado.
+
+{bold}
+Dichoso el pueblo escogido por Dios.
+{/bold}
+`
+  },
+
+  // Santísima Trinidad, ciclo C
+  {
+    id: "ssol_sstrinidadC",
+    titulo: "Salmo 8",
+    autor: "",
+    categoria: "solemnidades",
+    tonoOriginal: "",
+    letra: `
+{bold}
+¡Qué admirable, Señor, es tu poder!
+{/bold}
+
+Cuando contemplo el cielo, obra de tus manos,
+la luna y las estrellas, que has creado, me pregunto:
+¿Qué es el hombre para que de él te acuerdes,
+ese pobre ser humano, para que de él te preocupes?
+
+{bold}
+¡Qué admirable, Señor, es tu poder!
+{/bold}
+
+Sin embargo, lo hiciste un poquito inferior a los ángeles,
+lo coronaste de gloria y dignidad;
+le diste el mando sobre las obras de tus manos
+y todo lo sometiste bajo sus pies.
+
+{bold}
+¡Qué admirable, Señor, es tu poder!
+{/bold}
+
+Pusiste a su servicio los rebaños y las manadas,
+todos los animales salvajes,
+las aves del cielo y los peces del mar,
+que recorren los caminos de las aguas.
+
+{bold}
+¡Qué admirable, Señor, es tu poder!
+{/bold}
+`
+  },
+
+  // Corpus Christi, ciclo A
+  {
+    id: "ssol_corpusA",
+    titulo: "Salmo 147",
+    autor: "",
+    categoria: "solemnidades",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Bendito sea el Señor.
+{/bold}
+
+Glorifica al Señor, Jerusalén,
+a Dios ríndele honores, Israel.
+Él refuerza el cerrojo de tus puertas
+y bendice a tus hijos en tu casa.
+
+{bold}
+Bendito sea el Señor.
+{/bold}
+
+Él mantiene la paz en tus fronteras,
+con su trigo mejor sacia tu hambre.
+Él envía a la tierra su mensaje
+y su palabra corre velozmente.
+
+{bold}
+Bendito sea el Señor.
+{/bold}
+
+Le muestra a Jacob sus pensamientos,
+sus normas y designios a Israel.
+No ha hecho nada igual con ningún pueblo
+ni le ha confiado a otro sus proyectos.
+
+{bold}
+Bendito sea el Señor.
+{/bold}
+`
+  },
+
+  // Corpus Christi, ciclo B
+  {
+    id: "ssol_corpusB",
+    titulo: "Salmo 115",
+    autor: "",
+    categoria: "solemnidades",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Levantaré el cáliz de la salvación.
+{/bold}
+
+¿Cómo le pagaré al Señor
+todo el bien que me ha hecho?
+Levantaré el cáliz de salvación
+e invocaré el nombre del Señor.
+
+{bold}
+Levantaré el cáliz de la salvación.
+{/bold}
+
+A los ojos del Señor es muy penoso
+que mueran sus amigos.
+De la muerte, Señor, me has librado,
+a mí, tu esclavo e hijo de tu esclava.
+
+{bold}
+Levantaré el cáliz de la salvación.
+{/bold}
+
+Te ofreceré con gratitud un sacrificio
+e invocaré tu nombre.
+Cumpliré mis promesas al Señor
+ante todo su pueblo.
+
+{bold}
+Levantaré el cáliz de la salvación.
+{/bold}
+`
+  },
+
+  // Corpus Christi, ciclo C
+  {
+    id: "ssol_corpusC",
+    titulo: "Salmo 109",
+    autor: "",
+    categoria: "solemnidades",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Tú eres sacerdote para siempre.
+{/bold}
+
+Esto ha dicho el Señor a mi Señor:
+“Siéntate a mi derecha;
+yo haré de tus contrarios el estrado
+donde pongas los pies”.
+
+{bold}
+Tú eres sacerdote para siempre.
+{/bold}
+
+Extenderá el Señor desde Sión
+tu cetro poderoso
+y tú dominarás al enemigo.
+
+{bold}
+Tú eres sacerdote para siempre.
+{/bold}
+
+Es tuyo el señorío;
+el día en que naciste
+en los montes sagrados,
+te consagró el Señor antes del alba.
+
+{bold}
+Tú eres sacerdote para siempre.
+{/bold}
+
+Juró el Señor y no ha de retractarse:
+“Tú eres sacerdote para siempre,
+como Melquisedec”.
+
+{bold}
+Tú eres sacerdote para siempre.
+{/bold}
+`
+  },
+
+  // Sagrado Corazón de Jesús, ciclo A
+  {
+    id: "ssol_sagrado_corazonA",
+    titulo: "Salmo 102",
+    autor: "",
+    categoria: "solemnidades",
+    tonoOriginal: "",
+    letra: `
+{bold}
+El Señor es compasivo y misericordioso.
+{/bold}
+
+Bendice al Señor, alma mía,
+que todo mi ser bendiga su santo nombre.
+Bendice al Señor, alma mía,
+y no te olvides de sus beneficios.
+
+{bold}
+El Señor es compasivo y misericordioso.
+{/bold}
+
+El Señor perdona tus pecados
+y cura tus enfermedades;
+él rescata tu vida del sepulcro
+y te colma de amor y de ternura.
+
+{bold}
+El Señor es compasivo y misericordioso.
+{/bold}
+
+El Señor hace justicia
+y le da la razón al oprimido.
+A Moisés le mostró su bondad
+y sus prodigios al pueblo de Israel.
+
+{bold}
+El Señor es compasivo y misericordioso.
+{/bold}
+
+El Señor es compasivo y misericordioso,
+lento para enojarse y generoso para perdonar.
+No nos trata como merecen nuestras culpas,
+ni nos paga según nuestros pecados.
+
+{bold}
+El Señor es compasivo y misericordioso.
+{/bold}
+`
+  },
+
+  // Sagrado Corazón de Jesús, ciclo B
+  {
+    id: "ssol_sagrado_corazonB",
+    titulo: "Isaías 12",
+    autor: "",
+    categoria: "solemnidades",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Sacarán agua con gozo de la fuente de la salvación.
+{/bold}
+
+El Señor es mi Dios y salvador,
+con él estoy seguro y nada temo.
+El Señor es mi protección y mi fuerza,
+y ha sido mi salvación.
+Sacarán agua con gozo de la fuente de la salvación.
+
+{bold}
+Sacarán agua con gozo de la fuente de la salvación.
+{/bold}
+
+Den gracias al Señor, invoquen su nombre,
+cuenten a los pueblos sus hazañas,
+proclamen que su nombre es sublime.
+
+{bold}
+Sacarán agua con gozo de la fuente de la salvación.
+{/bold}
+
+Alaben al Señor por sus proezas,
+anúncienlas a toda la tierra.
+Griten jubilosos, habitantes de Sión,
+porque el Dios de Israel ha sido grande con ustedes.
+
+{bold}
+Sacarán agua con gozo de la fuente de la salvación.
+{/bold}
+`
+  },
+
+  // Sagrado Corazón de Jesús, ciclo C
+  {
+    id: "ssol_sagrado_corazonC",
+    titulo: "Salmo 22",
+    autor: "",
+    categoria: "solemnidades",
+    tonoOriginal: "",
+    letra: `
+{bold}
+El Señor es mi pastor, nada me faltará.
+{/bold}
+
+El Señor es mi pastor, nada me falta;
+en verdes praderas me hace reposar
+y hacia fuentes tranquilas me conduce
+para reparar mis fuerzas.
+
+{bold}
+El Señor es mi pastor, nada me faltará.
+{/bold}
+
+Por ser un Dios fiel a sus promesas,
+me guía por el sendero recto;
+así, aunque camine por cañadas oscuras,
+nada temo, porque tú estás conmigo.
+Tu vara y tu cayado me dan seguridad.
+
+{bold}
+El Señor es mi pastor, nada me faltará.
+{/bold}
+
+Tú mismo me preparas la mesa,
+a despecho de mis adversarios;
+me unges la cabeza con perfume
+y llenas mi copa hasta los bordes.
+
+{bold}
+El Señor es mi pastor, nada me faltará.
+{/bold}
+
+Tu bondad y tu misericordia me acompañarán
+todos los días de mi vida;
+y viviré en la casa del Señor
+por años sin término.
+
+{bold}
+El Señor es mi pastor, nada me faltará.
+{/bold}
+`
+  },
+
+  // Nacimiento de San Juan Bautista
+  {
+    id: "ssol_nacim_juanbautista",
+    titulo: "Salmo 138",
+    autor: "",
+    categoria: "solemnidades",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Te doy gracias, Señor, porque me has formado maravillosamente.
+{/bold}
+
+Tú me conoces, Señor, profundamente:
+tú conoces cuándo me siento y me levanto,
+desde lejos sabes mis pensamientos,
+tú observas mi camino y mi descanso,
+todas mis sendas te son familiares.
+
+{bold}
+Te doy gracias, Señor, porque me has formado maravillosamente.
+{/bold}
+
+Tú formaste mis entrañas,
+me tejiste en el seno materno.
+Te doy gracias por tan grandes maravillas;
+soy un prodigio y tus obras son prodigiosas.
+
+{bold}
+Te doy gracias, Señor, porque me has formado maravillosamente.
+{/bold}
+
+Conocías plenamente mi alma;
+no se te escondía mi organismo,
+cuando en lo oculto me iba formando
+y entretejiendo en lo profundo de la tierra.
+
+{bold}
+Te doy gracias, Señor, porque me has formado maravillosamente.
+{/bold}
+`
+  },
+
+  // San Pedro y San Pablo
+  {
+    id: "ssol_pedro_pablo",
+    titulo: "Salmo 33",
+    autor: "",
+    categoria: "solemnidades",
+    tonoOriginal: "",
+    letra: `
+{bold}
+El Señor me libró de todos mis temores.
+{/bold}
+
+Bendeciré al Señor a todas horas,
+no cesará mi boca de alabarlo.
+Yo me siento orgulloso del Señor,
+que se alegre su pueblo al escucharlo.
+
+{bold}
+El Señor me libró de todos mis temores.
+{/bold}
+
+Proclamemos la grandeza del Señor
+y alabemos todos juntos su poder.
+Cuando acudí al Señor, me hizo caso
+y me libró de todos mis temores.
+
+{bold}
+El Señor me libró de todos mis temores.
+{/bold}
+
+Confía en el Señor y saltarás de gusto,
+jamás te sentirás decepcionado,
+porque el Señor escucha el clamor de los pobres
+y los libra de todas sus angustias.
+
+{bold}
+El Señor me libró de todos mis temores.
+{/bold}
+
+Junto a aquellos que temen al Señor
+el ángel del Señor acampa y los protege.
+Haz la prueba y verás qué bueno es el Señor.
+Dichoso el hombre que se refugia en él.
+
+{bold}
+El Señor me libró de todos mis temores.
+{/bold}
+`
+  },
+
+  // Asunción de la Virgen María
+  {
+    id: "ssol_asuncion",
+    titulo: "Salmo 44",
+    autor: "",
+    categoria: "solemnidades",
+    tonoOriginal: "",
+    letra: `
+{bold}
+De pie, a tu derecha, está la reina.
+{/bold}
+
+Hijas de reyes salen a tu encuentro.
+De pie, a tu derecha, está la reina,
+enjoyada con oro de Ofir.
+
+{bold}
+De pie, a tu derecha, está la reina.
+{/bold}
+
+Escucha, hija, mira y pon atención:
+olvida a tu pueblo y la casa paterna;
+el rey está prendado de tu belleza;
+ríndele homenaje, porque él es tu Señor.
+
+{bold}
+De pie, a tu derecha, está la reina.
+{/bold}
+
+Entre alegría y regocijo
+van entrando en el palacio real.
+A cambio de tus padres, tendrás hijos,
+que nombrarás príncipes por toda la tierra.
+
+{bold}
+De pie, a tu derecha, está la reina.
+{/bold}
+`
+  },
+
+  // Todos los Santos
+  {
+    id: "ssol_todos_santos",
+    titulo: "Salmo 23",
+    autor: "",
+    categoria: "solemnidades",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Ésta es la clase de hombres que te buscan, Señor.
+{/bold}
+
+Del Señor es la tierra y lo que ella tiene,
+el orbe todo y los que en él habitan,
+pues él lo edificó sobre los mares,
+él fue quien lo asentó sobre los ríos.
+
+{bold}
+Ésta es la clase de hombres que te buscan, Señor.
+{/bold}
+
+¿Quién subirá hasta el monte del Señor?
+¿Quién podrá entrar en su recinto santo?
+El de corazón limpio y manos puras
+y que no jura en falso.
+
+{bold}
+Ésta es la clase de hombres que te buscan, Señor.
+{/bold}
+
+Ése obtendrá la bendición de Dios,
+y Dios, su salvador, le hará justicia.
+Esta es la clase de hombres que te buscan
+y vienen ante ti, Dios de Jacob.
+
+{bold}
+Ésta es la clase de hombres que te buscan, Señor.
+{/bold}
+`
+  },
+
+  // Conmemoración de los Fieles Difuntos
+  {
+    id: "ssol_fieles_difuntos",
+    titulo: "Salmo 26",
+    autor: "",
+    categoria: "solemnidades",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Espero ver la bondad del Señor.
+{/bold}
+
+El Señor es mi luz y mi salvación,
+¿a quién voy a tenerle miedo?
+El Señor es la defensa de mi vida,
+¿quién podrá hacerme temblar?
+
+{bold}
+Espero ver la bondad del Señor.
+{/bold}
+
+Lo único que pido, lo único que busco
+es vivir en la casa del Señor toda mi vida,
+para disfrutar las bondades del Señor
+y estar continuamente en su presencia.
+
+{bold}
+Espero ver la bondad del Señor.
+{/bold}
+
+Oye, Señor, mi voz y mis clamores
+y tenme compasión.
+El corazón me dice que te busque
+y buscándote estoy.
+No rechaces con cólera a tu siervo.
+
+{bold}
+Espero ver la bondad del Señor.
+{/bold}
+
+La bondad del Señor espero ver en esta vida.
+Ármate de valor y fortaleza
+y en el Señor confía.
+
+{bold}
+Espero ver la bondad del Señor.
+{/bold}
+`
+  },
+
 ];
-// último id: scua5C
+// último id: ssol_fieles_difuntos
