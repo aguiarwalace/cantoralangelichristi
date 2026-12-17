@@ -1367,7 +1367,7 @@ En la gloria de Dios Padre.
 {Intro:} [D9] [A9] [D9] [E]
 [D9] [A9] [F#m] [E]
 
-{bold}
+{bold}{todos}
 [D]Glo--[D9]--[A9]ria, oooh [D/F#]gloria [F#m7]a [E4]Dios[E] en el [D9]cielo
 Paz en la [A/C#]tierra a los [Bm7]hombres [E4]ama[E]dos
 [D]Glo--[D9]--[A9]ria, oooh [D/F#]gloria [F#m7]a [E4]Dios[E] en el [D9]cielo
@@ -1376,28 +1376,28 @@ Paz en la [A/C#]tierra a los [Bm7]hombres [E4]ama[E]dos por [G9]Dios
 
 ([E4] [E] [F#m] [E/G#])
 
-[A9]Señor Dios, [D/A]Rey celestial,
+{H}[A9]Señor Dios, [D/A]Rey celestial,
 Dios [E/G#]Padre omnipo[A4]te---[A]nte.
-[A]Te ala[D/A]bamos, [E/G#]te bende[A4]cimos[A],  
-te [D9]adoramos, te [A/C#]glorificamos, te damos [Bm7]gracias
+{M}[A]Te ala[D/A]bamos, [E/G#]te bende[A4]cimos[A],  
+{todos}te [D9]adoramos, te [A/C#]glorificamos, te damos [Bm7]gracias
 Por [E4]tu inmensa [G9]gloria.
 
 ([E4] [E] [F#m] [E/G#])
 
-[A9]Señor Jesu[D/A]cristo, [E/G#]Hijo uni[A4]gé---ni[A/C#]to, 
-Señor [D9]Dios, cordero de [A/C#]Dios,
+{H}[A9]Señor Jesu[D/A]cristo, [E/G#]Hijo uni[A4]gé---ni[A/C#]to, 
+{M}Señor [D9]Dios ({M}Señor Dios) cordero de [A/C#]Dios,
 [Bm7]Hijo [E4]de Dios [E]Padre. 
 
-[F#m7]Tú que quitas el [D]pecado del mundo,
-[A9]¡ten piedad de [E4]noso[E]tros! 
-[F#m]Tú que quitas el [D]pecado del mundo,
-[A]¡atiende nuestra [E4]súplica! [E]
-[D]Tú que estás a la [A/C#]derecha del Padre,
+{H}[F#m7]Tú que quitas el [D]pecado del mundo,({H} Ooooo}
+{M}[A9]¡ten piedad de [E4]noso[E]tros! ({H}Ten piedad de nosotros!)
+{M}[F#m]Tú que quitas el [D]pecado del mundo,
+{H}[A]¡atiende nuestra [E4]súplica! [E] ({Oooo
+{todos}[D]Tú que estás a la [A/C#]derecha del Padre,
 [G9]¡ten piedad de [E4]noso[E]tros! 
 
-[A]Sólo tú eres [D/A]santo,
-[E/G#]sólo tú el Señ[A4]o---[A/C#]or, 
-el [D]Altísimo, [A/C#]Jesucristo
+{M}[A]Sólo tú eres [D/A]santo,
+{H}[E/G#]sólo tú el Señ[A4]o---[A/C#]or, 
+{todos}el [D]Altísimo, [A/C#]Jesucristo
 con el [Bm7]Espíritu Santo
 en la [E4]gloria de Dios [E]Padre. [G9]Amén.[E4] [E]
 
