@@ -383,7 +383,7 @@ const datosLiturgicos = {
                     cantos: [
                     { momento: "Entrada", id: 393 },
                     { momento: "Piedad", id: 25 },
-                    { momento: "Gloria", id: 112 },
+                    { momento: "Gloria", id: 242 },
                     { momento: "Salmo", id: "ssol_navid_noche" },
                     { momento: "Aleluya", id: 65 },
                     { momento: "Ofertorio", id: 322 },
