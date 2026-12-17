@@ -15557,5 +15557,86 @@ con el Espíritu Santo en la [G/B]gloria [C]de Dios [D]Pa---[B4]dre
 [E]A---[F#/E]mén  [Am]A---[E]mén [F#]A---[A9]a---[E]mén.
 `
 },
+{
+  id: 466,
+  titulo: "DEL CIELO",
+  autor: "Hakuna Group Music",
+  categoria: "navidad",
+  tonoOriginal: "C (capo 3)",
+  letra: `
+{Intro:} [C] [G7] (x8)
+
+{Estrofa I}
+[C]Se viste de música y [G]luces [F]la [C]ciudad.
+[F]Ya vuelven los [G]hijos al [C]calor [C/B]del ho[Am]gar.
+[Dm]¿Qué se celebra en Navi[G]dad?
+Que una [C]noche de entre [G]tantas
+una es[F]trella brilló [C]más;
+Que de una [F]virgen nació un [G]niño
+que al [C]mundo [C/B]viene sal[Am]var.
+[Dm]Es [G]esto y nada [C]más.
+
+[Am]Muchos hablaban de su [Em]llegada, [F]
+[Dm]esperando con ansia [Em]verle apare[F]cer.
+[G]No pensaban que fuera un [F]bebé
+el [G]Mesías de Is[F]rael.
+[Dm]Tanto tiempo aguardando
+[F]y no le vieron en [G]Él. [G7]
+
+{coro}
+{bold}
+[C]¡Creo que [G]este [C]niño
+[G]viene del [C]Cielo! [G] [C] [G]
+[C]Vemos en el [G]pese[C]bre
+de quién es su [G]Rei[C]no: [G] [C] [G]
+de los pe[F]queños
+que quieran en[C]trar.
+Allí los [F]pobres encuentran
+su ho[C]gar,
+en la [F]cuna hay un Dios que,
+a la es[G]pera, les quiere mi[C]rar.
+{/bold}
+
+{Interludio:} [C] [G7] (x4)
+
+{Estrofa II}
+Pastores y reyes magos,
+caen a sus pies.
+Dios reina desde un establo
+en una cuna de Belén.
+Viva su sencillez.
+Cabalgando a carcajadas,
+en las rodillas de José.
+Devuelve la inocencia
+al corazón que se fue.
+Buscando una triste madurez.
+
+Y tantos que abandonamos
+nuestras ilusiones.
+Por proyectos y planes
+de futuro mayores.
+Hoy viendo el rostro del niño Jesús,
+reconocemos nuestra esclavitud,
+y le pedimos que nos libere con su luz
+
+{coro}
+{bold}
+[C]¡Creo que [G]este [C]niño
+[G]viene del [C]Cielo! [G] [C] [G]
+[C]Vemos en el [G]pese[C]bre
+de quién es su [G]Rei[C]no: [G] [C] [G]
+de los pe[F]queños
+que quieran en[C]trar.
+Allí los [F]pobres encuentran
+su ho[C]gar,
+en la [F]cuna hay un Dios que,
+a la es[G]pera, les quiere mi[C]rar.
+{/bold}
+
+{final:} [C] [G7] (x8)
+¡Creo que este niño
+viene del Cielo!
+`
+},
 ]; 
-// último id:465
+// último id:466
