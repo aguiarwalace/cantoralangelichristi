@@ -384,7 +384,7 @@ const datosLiturgicos = {
                     { momento: "Entrada", id: 393 },
                     { momento: "Piedad", id: 25 },
                     { momento: "Gloria", id: 112 },
-                    { momento: "Salmo", id: "snav" },
+                    { momento: "Salmo", id: "ssol_navid_noche" },
                     { momento: "Aleluya", id: 65 },
                     { momento: "Ofertorio", id: 322 },
                     { momento: "Santo", id: 97 },
