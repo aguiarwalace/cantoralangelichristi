@@ -581,21 +581,43 @@ document.addEventListener('DOMContentLoaded', cargarEventosDinamicos);
 (function () {
     const paso = () => window.innerHeight * 0.75;
     const mover = d => window.scrollBy({ top: d * paso(), behavior: 'smooth' });
-    const zona = (id, top, texto, dir) => {
+    const flecha = (id, pos, texto, align) => {
         const el = document.createElement('div');
         el.id = id; el.textContent = texto;
-        el.style.cssText = `position:fixed;left:0;right:0;${top};height:14vh;z-index:50;display:flex;align-items:center;justify-content:center;font-size:26px;color:rgba(26,58,107,.30);user-select:none;-webkit-tap-highlight-color:transparent;cursor:pointer`;
-        el.addEventListener('click', () => mover(dir));
+        el.style.cssText = `position:fixed;left:0;right:0;${pos};height:40vh;z-index:50;display:flex;align-items:${align};justify-content:center;font-size:26px;color:rgba(26,58,107,.30);user-select:none;-webkit-tap-highlight-color:transparent;pointer-events:none`;
         document.body.appendChild(el);
     };
     document.addEventListener('DOMContentLoaded', () => {
-        zona('zona-avanzar', 'bottom:0', '▼', 1);
-        zona('zona-volver', 'top:0', '▲', -1);
+        flecha('zona-avanzar', 'bottom:0;padding-bottom:8px', '▼', 'flex-end');
+        flecha('zona-volver', 'top:0;padding-top:8px', '▲', 'flex-start');
+    });
+    // Área de toque: 40% inferior avanza, 40% superior vuelve; botones y enlaces siguen funcionando.
+    document.addEventListener('click', e => {
+        if (e.target.closest('button, a, input, textarea, select, label')) return;
+        const y = e.clientY / window.innerHeight;
+        if (y > 0.6) mover(1);
+        else if (y < 0.4) mover(-1);
     });
     document.addEventListener('keydown', e => {
         const t = (e.target.tagName || '').toLowerCase();
         if (t === 'input' || t === 'textarea' || t === 'select') return;
         if (['PageDown', 'ArrowDown', 'ArrowRight'].includes(e.key)) { e.preventDefault(); mover(1); }
         if (['PageUp', 'ArrowUp', 'ArrowLeft'].includes(e.key)) { e.preventDefault(); mover(-1); }
+    });
+})();
+
+// Encabezado que se oculta al bajar en las vistas de canciones y reaparece al subir. Hecho por Muse.
+(function () {
+    if (!/(repertorio|celebraciones)\.html$/.test(location.pathname)) return;
+    let ultimoY = 0;
+    document.addEventListener('DOMContentLoaded', () => {
+        const h = document.querySelector('header');
+        if (!h) return;
+        h.style.transition = 'transform 0.3s ease';
+        window.addEventListener('scroll', () => {
+            const y = window.scrollY;
+            h.style.transform = (y > 80 && y > ultimoY) ? 'translateY(-100%)' : '';
+            ultimoY = y;
+        }, { passive: true });
     });
 })();
