@@ -1326,11 +1326,11 @@ En la gloria de Dios Padre.
     categoria: "Gloria",
     letra: 
 `[E] [E/G#] [A] [E/G#] [A] [C#m] [B] (Intro)
-
+{bold}
 [C#m]Glo[A]_____ria a [E]Dios en el [B]cielo!
 [C#m]Glo[A]_____ria y [E]paz en la [B]tierra a los [A] [D]hombres por [A]Él a[E]mados!
 [C#m]Glo[A]_____ria a [E]Dios en el [B]cielo!
-[C#m]Glo[A]_____ria y [E]paz en la [B]tierra a los [A] [D]hombres por [A]Él a[E]mados!
+[C#m]Glo[A]_____ria y [E]paz en la [B]tierra a los [A] [D]hombres por [A]Él a[E]mados!{/bold}
 
 [C#m]Señor Dios, [A]Rey del cielo, [E]Dios Padre todo[B]poderoso 
 [C#m]Te alabamos, [A]te bendecimos, [E]te ado[B]ramos
@@ -1349,11 +1349,11 @@ En la gloria de Dios Padre.
 
 [F#m]En la gloria de Dios [A]Padre 
 ¡Am[B]én!
-
+{bold}
 [C#m]Glo[A]_____ria a [E]Dios en el [B]cielo!
 [C#m]Glo[A]_____ria y [E]paz en la [B]tierra a los [D]hombres por [A]Él a[E]mados!
 [C#m]Glo[A]_____ria a [E]Dios en el [B]cielo!
-[C#m]Glo[A]_____ria y [E]paz en la [B]tierra a los [D]hombres por [A]Él a[E]mados!`
+[C#m]Glo[A]_____ria y [E]paz en la [B]tierra a los [D]hombres por [A]Él a[E]mados!{/bold}`
 },
 {
   id: 242,
@@ -2345,7 +2345,10 @@ Su [E]santo braa[A]aazo.
     tonoOriginal: "G",
     letra: `
 Intro: [G] [F] [C] [D]
-[G]A-[F]le-lu-[C]ya-[D]a [G]A-[F]le-lu-[C]ya-[D]a. (x2)
+{bold}
+[G]A-[F]le-lu-[C]ya-[D]a 
+[G]A-[F]le-lu-[C]ya-[D]a. {(x2)}
+[D] [D#dim] [Em]{/bold}
 
 Al [Em]oír tu [C]voz, nuestro [G]cora[D]zón [Eb]
 Se [Em]llenó de alegría
@@ -2353,7 +2356,9 @@ Y [C]con júbilo sin fin
 Can[D]taremos
 A [C]tu paz
 
-A-le-lu-ya-a A-le-lu-ya-a. (x2)
+[G]A-[F]le-lu-[C]ya-[D]a 
+[G]A-[F]le-lu-[C]ya-[D]a. {(x2)}
+[D] [D#dim] [Em]{/bold}
 `
   },
    {
@@ -3254,10 +3259,10 @@ El Se[D]ñor, Dios del uni[E]verso.
 El [D]cie[C#m]lo y la [Bm]tie[F#m]rra
 Están [D]llenos [Bm7]de su [E]gloria.
 
-Ho[A]sa[E]nna, ho[A]sa[E]nna,
+{bold}Ho[A]sa[E]nna, ho[A]sa[E]nna,
 Ho[D]sanna en lo [E7]alto del [A4]cie[A]lo [E]
 Ho[A]sa[E]nna, ho[A]sa[E]nna,
-Ho[D]sanna en lo [E7]alto del [A4]cie[A]lo. [D] [A]
+Ho[D]sanna en lo [E7]alto del [A4]cie[A]lo. [D] [A]{/bold}
 
 Ben[A]di[E]to el que [D]viene
 En el [E]nombre del Se[A]ñor. [E]
@@ -12491,14 +12496,14 @@ clamor que [A]tanto anhelo.
   tonoOriginal: "A",
   categoria: "entrada, navidad",
   letra: `
-[A]Vamos a ver al [C#m]rey
+{bold}[A]Vamos a ver al [C#m]rey
 [D]Vamos a ver al [E]rey
 [A]Vamos a ver al [C#m]rey
 [D]Vamos a ver al [E]rey
 [Bm]Tanto tiempo esperamos llegar este [C#m]dia
 [D]Ver la esperanza na[C#m]cer
 [Bm]Tanto tiempo esperamos llegar este [C#m]dia
-[G]Vamos a ver al [E]rey
+[G]Vamos a ver al [E]rey{/bold}
 
 [A]Ya podemos sen[C#m]tir
 [D]Una nueva mañana lle[E]gando
@@ -12509,28 +12514,30 @@ clamor que [A]tanto anhelo.
 [D]el niñito rey con nosotros vino a
 [E]Habitar
 
-  [A]Vamos a ver al [C#m]rey
+  {bold}[A]Vamos a ver al [C#m]rey
   [D]Vamos a ver al [E]rey
   [A]Vamos a ver al [C#m]rey
   [D]Vamos a ver al [E]rey
   [Bm]Tanto tiempo esperamos llegar este [C#m]dia
   [D]Ver la esperanza na[C#m]cer
   [Bm]Tanto tiempo esperamos llegar este [C#m]dia
-  [G]Vamos a ver al [E]rey
+  [G]Vamos a ver al [E]rey{/bold}
 
+  {voz y piano}
 [D]¿Como puede haber tanta gran[C#]deza
 [F#]en tan pequeñito y frágil be[D#]bé?
+{todos los instrumentos}
 [Bm]Paradoja de amor, nuestro [C#m]Dios se encarnó
 [D]Vamos a ver al [E]rey
 
-[A]Vamos a ver al [C#m]rey
+{bold}[A]Vamos a ver al [C#m]rey
 [D]Vamos a ver al [E]rey
 [A]Vamos a ver al [C#m]rey
 [D]Vamos a ver al [E]rey
 [Bm]Tanto tiempo esperamos llegar este [C#m]dia
 [D]Ver la esperanza na[C#m]cer
 [Bm]Tanto tiempo esperamos llegar este [C#m]dia
-[G]Vamos a ver al [E]rey`
+[G]Vamos a ver al [E]rey{/bold}`
 },
     {
     id: 107,
@@ -12611,14 +12618,27 @@ Venid, Venid pastores…
   },
   {
     id: 318,
-    titulo: "ALEGRES DE CORAZÓN",
+    titulo: "ALEGRES DE CORAZÓN (Adeste Fideles)",
     autor: "Anónimo",
     categoria: "navidad",
     tonoOriginal: "G",
     letra: `
+A[G]deste fi[D]deles,
+[G]laeti trium[D]phantes,
+Ve[Em]nite, ve[D]nite 
+in [A7]Bethle[D]hem.
+
+[G]Natum vi[D7]dete 
+[G]Regem [Em]ange[A]lor[D]um.
+Ve[G]nite ado[D7]remus, 
+Ve[G]nite ado[D7]remus,
+Ve[C]nite ado[D]remus
+[C]Do---[D]omin[G]um.
+
 A[G]legres de [D]corazón,
 [G]Llenos de espe[D]ranza,
-Ve[Em]nimos has[D]ta Belén para [A7]ver a Je[D]sús.
+Ve[Em]nimos has[D]ta Belén 
+para [A7]ver a Je[D]sús.
 
 [G]Sue[D7]nen [G]cam[D7]pa[G]nas,
 [D]Que [G]ya es[Em]tá aquí el [A]niño [D]Dios,
@@ -12734,37 +12754,41 @@ Verás al Niño [D]Dios.
     categoria: "navidad",
     tonoOriginal: "D",
     letra: `
-[D]Chocolate con [A]pan bueno le [Bm]vengo a [F#m]traer
+{bold}[D]Chocolate con [A]pan bueno le [Bm]vengo a [F#m]traer
 Al [G]portal [Em]donde ha na[A]cido
 [D]Vengo de un [A]pueblo lejano y le [Bm]quiero o[F#m]frecer
 Mi ca[G]riño y mi [A]canción [D]
 
 [D]Ciricote para [A]dulces y arepas [Bm]con [F#m]miel
 Arepas a mi [G]niño que ha na[A]cido [D]
-[D]Él es muy [A]chiquito y tal vez no [Bm]pueda co[F#m]mer,
-A su [G]madre le i[A]rá [D]bien
+[D]Él es muy chiquito y [A]tal vez no [Bm]pueda co[F#m]mer,
+A su [G]madre le i[A]rá [D]bien{/bold}
 
 [D]Una es[Bm]trella guió
-[G]A ese gran [A]Moloch de gente
+[G]A ese gran Moloch de [A]gente
 Que al [D]niño [Bm]llevó
-Rega[G]los del [A]mundo que [F#m]no ima[Bm]ginó
+Rega[G]los del [A]mundo 
+que [F#m]no ima[Bm]ginó
 [G]Unos dieron cosas [Em]raras
-Otros solo a[A]mor (x2)
+Otros solo a[A]mor {(x2)}
 
-[D]Chocolate con [A]pan bueno le [Bm]vengo a [F#m]traer
+{bold}[D]Chocolate con [A]pan bueno le [Bm]vengo a [F#m]traer
 Al [G]portal [Em]donde ha na[A]cido
 [D]Vengo de un [A]pueblo lejano y le [Bm]quiero o[F#m]frecer
 Mi ca[G]riño y mi [A]canción [D]
+
 [D]Ciricote para [A]dulces y arepas [Bm]con [F#m]miel
 Arepas a mi [G]niño que ha na[A]cido [D]
-[D]Él es muy [A]chiquito y tal vez no [Bm]pueda co[F#m]mer,
-A su [G]madre le i[A]rá [D]bien
+[D]Él es muy chiquito y [A]tal vez no [Bm]pueda co[F#m]mer,
+A su [G]madre le i[A]rá [D]bien{/bold}
 
-[D]Mi chiquillo,
-[G]Oro, incienso y [Em]mirra te han ofre[A]cido,
-[D]Y tu corazón [A]lleno de amor es[Bm]tá, [F#m]
-[G]Pero tu linda ba[A]rriga como chilla[D]rá (x2)
-`
+Mi chi[D]qui[Bm]llo,
+[G]Oro, incienso y mirra te [A]han
+ofre[D]ci---[Bm]do,
+Y [G]tu cora[A]zón 
+lleno [F#m]de amor es[Bm]tá,
+[G]Pero tu linda ba[Em]rriga 
+como chilla[A]rá {(x2)}`
   },
   {
     id: 323,
@@ -13278,11 +13302,11 @@ Intro: [A] [D] [A] [D]
 [F#m]El anhelo fervoroso
 [E]De encontrarte con el rey.
 
-[D]Ven y adoremos, él nos trae [A]la paz
+{bold}[D]Ven y adoremos, él nos trae [A]la paz
 [D]Dios con nosotros, para siem[A]pre estará
 [F#m]Que resuene la tierra, este canto de [E]amor
 [D]Ha nacido el mesías, [E]la promesa cumplió.
-[A](La prome[D]sa cumplió)
+[A](La prome[D]sa cumplió){/bold}
 
 [A]Si esta noche preguntaras
 [D]¿Qué regalo puedes dar?
@@ -13293,21 +13317,21 @@ Intro: [A] [D] [A] [D]
 [F#m]El prefiere lo pequeño
 [E]Para derramar su amor.
 
-[D]Ven y adoremos, él nos trae [A]la paz
+{bold}[D]Ven y adoremos, él nos trae [A]la paz
 [D]Dios con nosotros, para siem[A]pre estará
 [F#m]Que resuene la tierra, este canto de [E]amor
 [D]Ha nacido el mesías, [E]la promesa cumplió.
-[A](La prome[D]sa cumplió)
+[A](La prome[D]sa cumplió){/bold}
 
 [F#m](Glo[E]ria) Los ángeles cantan
 [D](Glo[E]ria) Y la tierra proclama
 [F#m](Glo[E]ria) Ha nacido el rey
 [D](Glo[E]ria) Dios con nosotros Emmanuel (x2)
 
-[D]Ven y adoremos, él nos trae [A]la paz
+{bold}[D]Ven y adoremos, él nos trae [A]la paz
 [D]Dios con nosotros, para siem[A]pre estará
 [F#m]Que resuene la tierra, este canto de [E]amor
-[D]Ha nacido el mesías, [E]la promesa cumplió. (x2)
+[D]Ha nacido el mesías, [E]la promesa cumplió. (x2){/bold}
 
 [A]La prome[D]sa cumplió (la promesa cumplió)
 Ha nacido el salvador (Ha nacido el mesías)
@@ -13318,9 +13342,9 @@ La promesa cumplió
   id: 394,
   titulo: "Emmanuel",
   autor: "Verónica Sanfilippo",
-  tonoOriginal: "G",
+  tonoOriginal: "G (capo 6)",
   categoria: "Reflexión",
-  letra: `(Capo 6)
+  letra: `{Se puede usar C (capo1)}
 [G]Cuando miro al [D]cielo [Em]
 [C]Siento que [G]puedo imagi[D]nar
 [G]Esos ojitos [D]tier[Em]nos
@@ -13331,13 +13355,13 @@ La promesa cumplió
 [G]Aquí te [D]espero, aquí te [Em]sueño
 [C]Mientras pre[G]paro tu lu[D]gar
 
-[Em]Mi Niño Jesús
+{/bold}[Em]Mi Niño Jesús
 [G]Pequeño Emmanuel
 [C]Eres la promesa [G]de un Dios que es [D]fiel
 
 [Em]Mi Niño Jesús
 [G]Que pronto vendrá
-[C]A sanar corazones y al [D]mundo traer la [G]paz
+[C]A sanar corazones y al [D]mundo traer la [G]paz{/bold}
 
 [G]Quiero contarte [D]mil his[Em]torias
 [C]De tu [G]mano cami[D]nar
@@ -13349,13 +13373,13 @@ La promesa cumplió
 [G]Tu voz procla[D]mará gran[Em]dezas
 [C]Tu nombre a [G]Dios nos lleva[D]rá
 
-[Em]Mi Niño Jesús
+{bold}[Em]Mi Niño Jesús
 [G]Pequeño Emmanuel
 [C]Eres la promesa [G]de un Dios que es [D]fiel
 
 [Em]Mi Niño Jesús
 [G]Que pronto vendrá
-[C]A sanar corazones y al [D]mundo traer la [G]paz
+[C]A sanar corazones y al [D]mundo traer la [G]paz{/bold}
 Traerás la paz
 
 [G]EMMANU[D]EL, Dios con no[Em]sotros
@@ -13367,13 +13391,13 @@ Traerás la paz
 [G]EMMANU[D]EL, la promesa [Em]que se vuelve vida
 [C]EMMANU[G]EL, reinarás, sana[D]rás toda herida
 
-[Em]Mi Niño Jesús
+{bold}[Em]Mi Niño Jesús
 [G]Pequeño Emmanuel
 [C]Eres la promesa [G]de un Dios que es [D]fiel
 
 [Em]Mi Niño Jesús
 [G]Que pronto vendrá
-[C]A sanar corazones y al [D]mundo traer la [G]paz
+[C]A sanar corazones y al [D]mundo traer la [G]paz{/bold}
 
 Traerás la paz
 Vendrás y reinarás
@@ -15561,7 +15585,7 @@ con el Espíritu Santo en la [G/B]gloria [C]de Dios [D]Pa---[B4]dre
   id: 466,
   titulo: "DEL CIELO",
   autor: "Hakuna Group Music",
-  categoria: "navidad",
+  categoria: "salida, navidad",
   tonoOriginal: "C (capo 3)",
   letra: `
 {Intro:} [C] [G7] (x8)

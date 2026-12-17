@@ -265,7 +265,7 @@ const datosLiturgicos = {
                     { momento: "Entrada", id: 325 },
                     { momento: "Corona de Adviento", id: 435 },
                     { momento: "Piedad", id: 32 },
-                    { momento: "Acordes-Salmo", id: 451 },
+                    //{ momento: "Acordes-Salmo", id: 451 },
                     { momento: "Salmo", id: "sadv2B" },
                     { momento: "Aleluya", id: 433 },
                     { momento: "Ofertorio", id: 85 },
@@ -280,7 +280,7 @@ const datosLiturgicos = {
                     { momento: "Entrada", id: 325 },
                     { momento: "Corona de Adviento", id: 435 },
                     { momento: "Piedad", id: 32 },
-                    { momento: "Acordes-Salmo", id: 441 },
+                    //{ momento: "Acordes-Salmo", id: 441 },
                     { momento: "Salmo", id: "sadv3B" },
                     { momento: "Aleluya", id: 433 },
                     { momento: "Ofertorio", id: 85 },
@@ -378,7 +378,23 @@ const datosLiturgicos = {
                     { momento: "Comunión", id: 280 },
                     { momento: "Final", id: 292 }
             ] },
-        { id: "sol_navid_noche", nombre: "Navidad del Señor - Noche", cantos: [393,25,112,65,322,97,128,318,394,336,395,107] },
+        //{ id: "sol_navid_noche", nombre: "Navidad del Señor - Noche", cantos: [393,25,112,65,322,97,128,318,394,336,395,107] },
+        { id: "sol_navid_noche", nombre: "Navidad del Señor - Noche", 
+                    cantos: [
+                    { momento: "Entrada", id: 393 },
+                    { momento: "Piedad", id: 25 },
+                    { momento: "Gloria", id: 112 },
+                    { momento: "Salmo", id: "snav" },
+                    { momento: "Aleluya", id: 65 },
+                    { momento: "Ofertorio", id: 322 },
+                    { momento: "Santo", id: 97 },
+                    { momento: "Padre Nuestro", id: 114},
+                    { momento: "Cordero", id: 128 },
+                    { momento: "Comunión", id: 318 },
+                    { momento: "Reflexión", id: 394 },
+                    { momento: "Adoración al Niño Dios", id: 336 },
+                    { momento: "Final", id: 466 },
+                ] },
         { id: "sol_navid_dia", nombre: "Navidad del Señor - Día", cantos: [393,25,112,65,322,97,128,318,394,336,395,107] },
         { id: "sol_maria_madre", nombre: "Santa María Madre de Dios", cantos: [0] },
         /*{ id: "sol_epifania", nombre: "Epifanía del Señor", cantos: [0] },
@@ -553,7 +569,7 @@ const datosLiturgicos = {
                 { momento: "Reflexión 2", id: 133 },
                 { momento: "Final", id: 209 },
                 { momento: "Final 2", id: 135 }
-            ] },*/
+            ] },
         { id: "vcr_fest_concierto", nombre: "VCR Fest - Concierto (21/11/2026)",
             cantos: [
                 { momento: "1. Ger - puente: Jess", id: 416 },
@@ -570,7 +586,7 @@ const datosLiturgicos = {
                 { momento: "12. Jess", id: 411 },
                 { momento: "13. Walace", id: 109 },
                 { momento: "14. Jess", id: 386 },
-            ] },
+            ] },*/
         { id: "boda_28_11_2026", nombre: "Boda (28/11/2026)",
             cantos: [
                 { momento: "Entrada", id: 430 },
