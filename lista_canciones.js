@@ -13486,6 +13486,17 @@ en un pobre [D]pesebre nacerá el re[E]dentor
 Cantemos con [D]júbi[E]lo y [F#m]honor
 en un pobre [D]pesebre nace[E]rá el re[A]dentor{/bold}
 
+{IV vela}
+[A]En este gozo de Adviento
+[D]cuatro llamas ya se ven [E]ardiendo
+[D]Anuncian que [E]nuestro [F#m]Señor cerca está
+[D]Dios hecho [E]hombre [D]nos trae su [A]paz
+{bold}
+Cantemos con [D]júbi[E]lo y [F#m]honor
+en un pobre [D]pesebre nacerá el re[E]dentor
+Cantemos con [D]júbi[E]lo y [F#m]honor
+en un pobre [D]pesebre nace[E]rá el re[A]dentor{/bold}
+
 `
   },
   {
