@@ -382,6 +382,7 @@ const datosLiturgicos = {
         { id: "sol_navid_noche", nombre: "Navidad del Señor - Noche", 
                     cantos: [
                     { momento: "Entrada", id: 393 },
+                    { momento: "Calendas", id: 467 },
                     { momento: "Piedad", id: 25 },
                     { momento: "Gloria", id: 242 },
                     { momento: "Salmo", id: "ssol_navid_noche" },

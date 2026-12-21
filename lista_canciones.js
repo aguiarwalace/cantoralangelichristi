@@ -711,6 +711,20 @@ Ho[C]sanna
   linkPartitura: "https://partitions-piano.fr/images/stories/partitions/piano_classique/Bach/cantate-147/jesus-que-ma-joie-demeure.pdf",
   letra: "(Música instrumental)"
 },
+{
+  id: 467,
+  titulo: "Calenda",
+  autor: "litúrgico",
+  categoria: "entrada, navidad",
+  tonoOriginal: "C",
+  linkPartitura: "https://share.google/fzWkZkiGAPvX4ndac",
+  letra: `
+{versión completa}
+Octava calenda de enero. Luna xxxxx.
+Habiendo transcurrido innumerables años desde la creación del mundo, cuando en el principio Dios creó el cielo y la tierra y formó al hombre a su imagen; pasados siglos y siglos desde que, tras el diluvio, el Altísimo puso en las nubes su arco como signo de alianza y paz; en el siglo veintiuno desde que Abraham, nuestro padre en la fe, salió de Ur de los Caldeos; transcurridos trece siglos desde que el Pueblo de Israel fue guiado por Moisés para salir de Egipto; cerca del año mil desde que David fue ungido rey; en la sexagésima quinta semana de la profecía de Daniel; en la centésima nonagésima cuarta Olimpiada; en el año setecientos cincuenta y dos desde la fundación de Roma; en el año cuadragésimo segundo del imperio del César Octaviano Augusto, estando todo el mundo en paz, Jesucristo, eterno Dios e Hijo del Eterno Padre, queriendo santificar el mundo por su advenimiento, fue concebido por obra del Espíritu Santo, y transcurridos nueve meses después de ser engendrado, en Belén de Judea nació de la Virgen María hecho hombre. La Natividad de Nuestro Señor Jesucristo según la carne.
+{o bien la versión sencilla}
+Les anunciamos, hermanos, una buena noticia, una gran alegría para todo el pueblo; escúchenla con el corazón lleno de gozo:Habían pasado miles de años desde que, al principio, Dios creó el cielo y la tierra e hizo al hombre a su imagen y semejanza, y miles de años desde que cesó el diluvio y el Altísimo hizo resplandecer el arco iris, signo de alianza y de paz.En el año 752 de la fundación de Roma, en el año 42 del imperio de Octavio Augusto, mientras en toda la tierra reinaba la paz, en la sexta edad del mundo, hace 2026 años, en Belén de Judá, pueblo humilde de Israel, ocupado entonces por los romanos, en un pesebre, porque no había sitio para ellos en la posada, de María Virgen, esposa de José, de la casa y familia de David, nació Jesús, Dios eterno, Hijo del eterno Padre y hombre verdadero, llamado Mesías, es decir, Cristo, que es el Salvador que todos los hombres esperaban.`
+},
 
   // --- SECCIÓN: CANTOS DE PIEDAD (status: verificar los no litúrgicos y comentarlos). Revisado por Muse en 08/12/2026 ---
   {
