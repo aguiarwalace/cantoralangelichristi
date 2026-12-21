@@ -11658,7 +11658,7 @@ Dame la [Bb]fe Se[C]ñor, la [F]fe de [C]Ma[Dm]ría
 Para re[Bb]nunciar a [Cadd2]mí, a mí y entre[F]garte mi [C] [Bb] [F]vida.
 `
   },
-  {
+  /*{
     id: 297,
     titulo: "LETANÍAS A LA VIRGEN",
     autor: "Anónimo",
@@ -11718,8 +11718,8 @@ Cosas bonitas te digo [Dm]hoy, [D7]
 [Gm]Y del Espíritu Es[Dm]posa,
 [A7]Virgencita Hermosa, eres mi can[Dm]tar.
 `
-  },
-  /*{
+  },*/
+  {
     id: 297,
     titulo: "LETANÍAS A LA VIRGEN",
     autor: "Anónimo",
@@ -11785,7 +11785,7 @@ Que vino a sal[D]var, [D7]
 Virgencita Hermosa
 [A7]Eres mi can[D]tar.
 `
-  },*/
+  },
   {
     id: 298,
     titulo: "LLENA DE GRACIA",
@@ -12850,17 +12850,17 @@ Si me [A]ven, si me [E]ven, voy ca[B7]mino de Be[E]lén.
 y a [Cm]cada lado del [Gm]río
 crecen [Eb]árboles llenos de [D7]vida
 
-{bold}[Gm]//Ven Señor, [Eb]ven Señor
+{bold}[Gm]//Ven Señor, [Bb]ven Señor
 [Cm]ven [D7]Señor [Gm]Jesús.//
 [Gm]//Ven pronto, ven Señor
 [Eb]ven Señor, ven Se[F]ñor [Bb]Jesús//
-[D]//Ven [Eb]pronto//
+[D]//Ven [Bb]pronto//
 //Ven [D]pronto[Gm]//
 
-El [Eb]Espíritu y la [F]Novia dicen [Bb]ven
+El [Bb]Espíritu y la [F]Novia dicen [Bb]ven
 [Eb]Y que [F]todo el que escuche [Gm]diga ven
 y si [Cm]alguno tiene sed que [Gm]beba
-[F]del agua de [Bb]la vida
+[F]del agua de [Eb]la vida
 Que el Se[Cm]ñor [Dm]gratuita[Gm]mente le dará{/bold}
 
 [Gm]Yo soy el alfa y [Cm]soy la omega
@@ -12870,17 +12870,17 @@ di[F]ce el Se[Bb]ñor
 Di[Cm]chosos todos aque[Gm]llos
 que gu[Eb]ardan mis pala[D7]bras
 
-{bold}[Gm]//Ven Señor, [Eb]ven Señor
+{bold}[Gm]//Ven Señor, [Bb]ven Señor
 [Cm]ven [D7]Señor [Gm]Jesús.//
 [Gm]//Ven pronto, ven Señor
 [Eb]ven Señor, ven Se[F]ñor [Bb]Jesús//
-[D]//Ven [Eb]pronto//
+[D]//Ven [Bb]pronto//
 //Ven [D]pronto[Gm]//
 
-El [Eb]Espíritu y la [F]Novia dicen [Bb]ven
+El [Bb]Espíritu y la [F]Novia dicen [Bb]ven
 [Eb]Y que [F]todo el que escuche [Gm]diga ven
 y si [Cm]alguno tiene sed que [Gm]beba
-[F]del agua de [Bb]la vida
+[F]del agua de [Eb]la vida
 Que el Se[Cm]ñor [Dm]gratuita[Gm]mente le dará{/bold} (x2)
 `
   },
@@ -13213,18 +13213,18 @@ Si a[A#]caso ya lle[A7]gó
     letra: `
 {bold}[F]Ven Se[C]ñor, tu [Bb]pueblo te es[F]pera!
 [F]Ven Se[C]ñor, de [Bb]vida y ver[C]dad!
-[Dm]Llegará tu [Am]paz [Bb]a la tie[F/A]rra
-[Bb]por siempre tú [C]reinarás! [F] {(x2)} {/bold}
+[Dm]Llegará tu [Am]paz [Bb]a la [F]tie[A]rra
+por [G#m]siempre tú [C]reinarás! [F] {(x2)} {/bold}
 {I estrofa}
-[Dm]Una voz clama en el de[G]sierto: [Bb]¡preparen la [A]senda al Se[Dm]ñor!
-[Dm]Tracen caminos claros y [G]rectos [Bb]que va a pa[A]sar nuestro [Dm]Dios!
+[Dm]Una voz clama en el de[G]sierto: ¡pre[G#m]paren la [A]senda al Se[Dm]ñor!
+[Dm]Tracen caminos claros y [G]rectos que [C#m]va a pa[A]sar nuestro [Dm]Dios!
 [Bb]Que se allanen colinas y [F]montes, [Bb]se rellenen valles y ba[C]rrancas
-[Bb]que se anuncie al [F]Señor y su [Gm]nombre que los hombres su [Bb]gloria ve[C]rán!
+[Bb]que se anuncie al [F]Señor y su [Gm]nombre que los [G#m]hombres su [Bb]gloria ve[C]rán!
 
 {bold}[F]Ven Se[C]ñor, tu [Bb]pueblo te es[F]pera!
 [F]Ven Se[C]ñor, de [Bb]vida y ver[C]dad!
-[Dm]Llegará tu [Am]paz [Bb]a la tie[F/A]rra
-[Bb]por siempre tú [C]reinarás! [F] {(x2)} {/bold}
+[Dm]Llegará tu [Am]paz [Bb]a la [F]tie[A]rra
+por [G#m]siempre tú [C]reinarás! [F] {(x2)} {/bold}
 {II estrofa}
 [Dm]Con brazo firme y [G]poderoso, a su [Bb]pueblo a[A]compaña el Se[Dm]ñor.
 [Dm]Den la noticia con [G]fuerza y [Bb]gozo, a las [A]tribus del monte de [Dm]Sión.
@@ -13233,8 +13233,8 @@ Si a[A#]caso ya lle[A7]gó
 
 {bold}[F]Ven Se[C]ñor, tu [Bb]pueblo te es[F]pera!
 [F]Ven Se[C]ñor, de [Bb]vida y ver[C]dad!
-[Dm]Llegará tu [Am]paz [Bb]a la tie[F/A]rra
-[Bb]por siempre tú [C]reinarás! [F] {(x2)} {/bold}
+[Dm]Llegará tu [Am]paz [Bb]a la [F]tie[A]rra
+por [G#m]siempre tú [C]reinarás! [F] {(x2)} {/bold}
 {III estrofa}
 [Dm]Se había anunciado por los [G]profetas: "[Bb]Vendrá de [A]Belén de Ju[Dm]dá,
 [Dm]y de la casa de [G]David [Bb]reina, el [A]Niño que pronto ven[Dm]drá"
@@ -13243,8 +13243,8 @@ Si a[A#]caso ya lle[A7]gó
 
 {bold}[F]Ven Se[C]ñor, tu [Bb]pueblo te es[F]pera!
 [F]Ven Se[C]ñor, de [Bb]vida y ver[C]dad!
-[Dm]Llegará tu [Am]paz [Bb]a la tie[F/A]rra
-[Bb]por siempre tú [C]reinarás! [F] {(x2)} {/bold}
+[Dm]Llegará tu [Am]paz [Bb]a la [F]tie[A]rra
+por [G#m]siempre tú [C]reinarás! [F] {(x2)} {/bold}
 `
   },
   {
@@ -13559,52 +13559,54 @@ en un pobre [D]pesebre nace[E]rá el re[A]dentor{/bold}
 [F]YA SE A[G]CERCA EL SE[C]ÑOR,
 [F]YA SE A[G]CERCA EL SE[C]ÑOR.{/bold}`
   },
-    // --- SECCIÓN: CANTOS DE Alabanza status:terminado---
-    {
+    // --- SECCIÓN: CANTOS DE Alabanza status:terminado. Revisado por Muse en 21/12/2026 ---
+  {
     id: 246,
     titulo: "ALABARÉ",
     autor: "Anónimo",
     categoria: "alabanza",
     tonoOriginal: "E",
     letra: `
-[E]Alabare, [C#m]alabare, [F#m]alabare, [B7]alabare,
-[E]Alabare a mi Señor. (x2)
+Alaba[E]ré, alabaré, alaba[C#m]ré, alabaré,
+A[F#m]laba[B7]ré a mi Se[E]ñor. (x2)
 
 [E]Juan vio el número de los redimidos,
-[B7]Y todos alababan al Señor,
-[F#m]Unos cantaban [B7]otros oraban,
-[F#m]Y todos ala[B7]baban al Seño[E]r.
+Y todos alababan al Se[B7]ñor,
+[F#m]Unos canta[B7]ban [F#m]otros ora[B7]ban,
+Y [F#m]todos alaba[B7]ban al Se[E]ñor_ [B] [E].
 
 [E]Todos unidos, alegres cantamos.
-[B7]Glorias y alabanzas al Señor,
-[F#m]Gloria al Padre, [B7]Gloria al hijo,
-[F#m]Y Gloria al Es[B7]píritu de amo[E]r.
+Glorias y alabanzas al Se[B7]ñor,
+[F#m]Gloria al Pa[B7]dre, [F#m]Gloria al hi[B7]jo,
+Y [F#m]Gloria al Es[B7]píritu de a[E]mor_ [B] [E]
 
 [E]Somos Tus hijos Dios Padre eterno,
-[B7]Tú nos has creado con amor.
-[F#m]Te bendecimos, [B7]te adoramos,
-[F#m]Y todos te ala[B7]bamos con a[E]mor.
+Tú nos has creado con a[B7]mor.
+[F#m]Te bendeci[B7]mos, [F#m]te adora[B7]mos,
+Y [F#m]todos te alaba[B7]mos con a[E]mor.
 `
   },
   {
     id: 247,
-    titulo: "BAJA EL RIO",
+    titulo: "BAJA EL RÍO",
     autor: "Anónimo",
     categoria: "alabanza",
     tonoOriginal: "G",
     letra: `
-[G]Baja al rio, oooh, [C]baja al rio, oooh,
-[G]Baja al rio, oooh, [D7]Baja al Jor[G]dán. (x2)
+[G]Baja al río, oooh,
+[C]Baja al río, oooh,
+[G]Baja al río, oooh,
+[D7]Baja al Jor[G]dán_ [D7] [G] (x2)
 
-[G]Te voy a decir lo que va a pasar,
+Te [G]voy a decir lo que va a pasar,
 Si tú y tu hermano bajan al Jordán,
-[C]Está Jesús y también está Juan,
+Está Jesús y también está [C]Juan,
 [G]Y uno de ellos te va a salvar,
 [D7]Y uno de ellos te va a sal[G]var.
 
-[G]Si estas abajo y estas ahí,
+[G]Si estás abajo y estás ahí,
 Y uno de ellos te va a redimir,
-[C]Está Jesús y también está Juan,
+Está Jesús y también está [C]Juan,
 [G]Y uno de ellos te va a salvar,
 [D7]Y uno de ellos te va a sal[G]var.
 `
@@ -13616,11 +13618,11 @@ Y uno de ellos te va a redimir,
     categoria: "alabanza",
     tonoOriginal: "E",
     letra: `
-[E]Cuando un cristiano baila, baila, baila, baila. (x2)
-[A]Así baila el cris[B7]tiano, [E]Así baila el cris[B7]tiano.
+Cuan[E]do un cristiano baila, baila, baila, baila. (x2)
+[A]Así bai[B7]la el cris[E]tiano, [A]así bai[B7]la el cris[E]tiano.
 
 [E]Dedo, dedo, dedo, dedo, dedo, dedo... (x2)
-[A]Así baila el cris[B7]tiano, [E]Así baila el cris[B7]tiano.
+[A]Así bai[B7]la el cris[E]tiano, [A]así bai[B7]la el cris[E]tiano.
 
 [E]Mano... [A]Codo... [B7]Hombro... [E]Cabeza...
 `
@@ -13632,15 +13634,15 @@ Y uno de ellos te va a redimir,
     categoria: "alabanza",
     tonoOriginal: "Am",
     letra: `
-[Am]David, David, David, David, David, oraba,
-David, David, David, David, David, o[E7]raba. (x2)
+Da[Am]vid, David, David, David, David, o[E7]raba,
+David, David, David, David, David, o[Am]raba. (x2)
 
-[A7]Y su esposa se eno[Dm]jaba... ¿Porque?
-[Am]Porque, porque, porque, porque, porque, oraba,
-[E7]Porque, porque, porque, porque, porque, o[Am]raba.
+[A7]_Y su es[Dm]posa se eno[Am]jaba... ¿Por qué?
+Por[E7]que, porque, porque, porque, porque, o[Am]raba,
+Por[E7]que, porque, porque, porque, porque, o[Am]raba.
 
 [Am]David, David, David, David, David, BAILABA.
-[Am]David, David, David, David, David, APLAUDIA.
+[Am]David, David, David, David, David, APLAUDÍA.
 `
   },
   {
@@ -13650,51 +13652,52 @@ David, David, David, David, David, o[E7]raba. (x2)
     categoria: "alabanza",
     tonoOriginal: "A",
     letra: `
-[A]Demos gracias al Señor, [D]demos gra[A]cias;
-[D]Demos [E]gracias al Se[A]ñor. (x2)
+Demos [A]gracias al Señor, [D]demos [A]gracias;
+Demos [D]gracias [E]al Se[A]ñor. (x2)
 
-[D]Por las mañanas las [A]aves cantan,
-[E]Las alabanzas a [A]Cristo Salvador;
-[D]Y tú, hermano, ¿por [A]qué no cantas
-[E]Las alabanzas a [A]Cristo Salvador?
+Por las ma[D]ñanas las aves can[A]tan,
+Las ala[E]banzas a Cristo Salva[A]dor;
+Y tú, her[D]mano, ¿por qué no [A]cantas
+Las ala[E]banzas a Cristo Salva[A]dor?
 
-[D]Y por las tardes las [A]flores cantan,
-[E]Las alabanzas a [A]Cristo Salvador:
-[D]Y tú, hermano, ¿por [A]qué no cantas
-[E]Las alabanzas a [A]Cristo Salvador?
+Y por las [D]tardes las flores can[A]tan,
+Las ala[E]banzas a Cristo Salva[A]dor:
+Y tú, her[D]mano, ¿por qué no [A]cantas
+Las ala[E]banzas a Cristo Salva[A]dor?
 
-[D]Y por las noches los [A]cielos cantan,
-[E]Las alabanzas a [A]Cristo Salvador;
-[D]Y tú, hermano, ¿por [A]qué no cantas
-[E]Las alabanzas a [A]Cristo Salvador?
+Y por las [D]noches los cielos can[A]tan,
+Las ala[E]banzas a Cristo Salva[A]dor;
+Y tú, her[D]mano, ¿por qué no [A]cantas
+Las ala[E]banzas a Cristo Salva[A]dor?
 `
   },
   {
     id: 251,
-    titulo: "DIOS ESTÁ AQUÍ (Que hermoso es)",
+    titulo: "DIOS ESTÁ AQUÍ (Qué hermoso es)",
     autor: "Anónimo",
     categoria: "alabanza",
     tonoOriginal: "G",
     letra: `
-[G]Dios está aquí, que her[C]moso es,
-[D7]Él lo prometió, donde hay [G]dos o tres.
+[G]Dios está aquí, [C]qué hermoso es,
+[D7]Él lo prometió, donde hay dos o [G]tres.
+[G]Quédate Señor, [C]quédate Señor,
+[D7]Quédate Señor, en [G]cada corazón.
+[G]Quédate Señor, [C]quédate Señor,
+[D7]Quédate Señor en [G]mí.
 
-[C]Quédate Señor, [G]quédate Señor,
-[D7]Quédate Señor, en cada cora[G]zón. (x2)
-
-[D7]Oh! Cristo mío haz de mi [G]alma un altar,
-[D7]Para adorarte con devo[G]ción,
-[D7]Para beber el agua [G]de la vida,
-[C]Y así cal[D7]mar mi pobre Cora[G]zón.
+¡Oh! Cristo [D7]mío haz de mi alma un al[G]tar,
+Para ado[D7]rarte con devo[G]ción,
+Para be[D7]ber el agua de la [G]vida,
+Y así cal[C]mar mi [D7]pobre Cora[G]zón.
 
 [G]El Espíritu de [D7]Dios se mueve,
 Se mueve, se [G]mueve,
-[G]El espíritu de [D7]Dios se mueve,
+[G]El Espíritu de [D7]Dios se mueve,
 Dentro de mi Cora[G]zón.
 
-[G]Oh! hermano deja [D7]que se mueva,
+[G]¡Oh! hermano deja [D7]que se mueva,
 Se mueva, se [G]mueve,
-[G]Oh! hermano deja [D7]que se mueva,
+[G]¡Oh! hermano deja [D7]que se mueva,
 Dentro de tu cora[G]zón.
 `
   },
@@ -13705,32 +13708,35 @@ Dentro de tu cora[G]zón.
     categoria: "alabanza",
     tonoOriginal: "E",
     letra: `
-[E]El amor de Dios es maravi[B7]lloso.
-[E]El amor de Dios es maravi[B7]lloso.
-[E7]El amor de Dios es maravi[A]lloso.
-[B7]¡Grande es el amor de [E]Dios!
+El a[E]mor de Dios es maravi[B7]lloso.
+El amor de Dios es maravi[E]lloso.
+El amor de Dios es ma[E7]ravi[A]lloso.
+¡[B7]Grande es el amor de [E]Dios!
 
-[E]Tan alto que no puedo estar más [B7]alto que El.
-[E]Tan bajo que no puedo estar más [B7]bajo que El.
-[E7]Tan ancho que no puedo estar a[A]fuera de Él.
-[B7]¡Grande es el amor de [E]Dios!
+Tan [E]alto que no puedo estar más [B7]alto que Él.
+Tan bajo que no puedo estar más [E]bajo que Él.
+Tan ancho que no [E7]puedo estar a[A]fuera de Él.
+¡[B7]Grande es el amor de [E]Dios!
 `
   },
   {
     id: 253,
-    titulo: "EL DIABLO ESTA ENOJADO",
+    titulo: "EL DIABLO ESTÁ ENOJADO",
     autor: "Anónimo",
     categoria: "alabanza",
     tonoOriginal: "D",
     letra: `
-[D]El diablo está enojado, hay una razón,
-[A7]El diablo está enojado, hay una ra[D]zón. (x2)
+El diablo está [D]enojado, hay una razón,
+El diablo está [A7]enojado, hay una ra[D]zón. (x2)
 
-[D7]El diablo está eno[G]jado, [Gm]hay una razón,
-[D]Cristo [Bm]vive en mi corazón
-[A]Y mis pe[G]cados, [A]son perdo[D]nados.
+[D7]_El diablo está [G]enojado, hay una ra[Gm]zón,
+Cristo [D]vive en mi cora[Bm]zón
+Y mis pe[A]cados,_ [G]
+Son [A]per[D]donados.
 
-[D]Yo amo a mi hermano... [A7]Yo amo a maría... [D]Yo amo a la iglesia...
+[D]Yo amo a mi hermano...
+[A7]Yo amo a María...
+[D]Yo amo a la iglesia...
 `
   },
   {
@@ -13740,10 +13746,10 @@ Dentro de tu cora[G]zón.
     categoria: "alabanza",
     tonoOriginal: "E",
     letra: `
-[E]Padre Abraham tenía muchos hijos,
-[B7]Muchos hijos tenía Padre Abraham,
-Yo soy uno, tu tam[E]bién
-Por eso vamos a alabar a nuestro Dios.
+Padre A[E]braham tenía muchos hijos,
+Muchos hijos tenía Padre Abra[B7]ham,
+Yo soy uno, tú también
+Por eso vamos a alabar a nuestro [E]Dios.
 
 [E]Mano derecha... [B7]Mano izquierda...
 Pie derecho... Pie izquierdo...
@@ -13758,22 +13764,22 @@ Dando vueltas... [E]SE ACABÓ.
     categoria: "alabanza",
     tonoOriginal: "C",
     letra: `
-[C]Estamos de fiesta con [G7]Jesús.
-[C]Al cielo queremos [F]ir. [G]
-[G]Estamos reunidos en la [G7]mesa
-Y es Cristo quien va a ser[C]vir.
+Es[C]tamos de [G7]fiesta con [C]Jesús.
+Al cielo que[F]remos [G]ir.
+Es[G]tamos reunidos en la mesa
+Y es [G7]Cristo quien va a ser[C]vir.
 
-[G]Poderoso es nuestro [C]Dios,
-[G]Poderoso es nuestro [C]Dios. (x2)
+Po[G]deroso es nuestro [C]Dios,
+Po[G]deroso es nuestro [C]Dios. (x2)
 
-[C]Él sana, Él salva: [F]pode[G]roso es nuestro [C]Dios.
-[C]Bautiza y limpia: [F]pode[G]roso es nuestro [C]Dios.
+Él [C]sana, Él [F]salva: po[G]deroso es nuestro [C]Dios.
+Bau[C]tiza y lim[F]pia: po[G]deroso es nuestro [C]Dios.
 
-[G]Poderoso es nuestro [C]Dios,
-[G]Poderoso es nuestro [C]Dios. (x2)
+Poderoso es nuestro [G]Dios,
+Poderoso es nuestro [C]Dios. (x2)
 
-[C]El padre, el hijo, pode[G]roso es nuestro [C]Dios,
-[C]Espíritu Santo, pode[G]roso es nuestro [C]Dios.
+[C]El padre, el hijo, po[G]deroso es nuestro [C]Dios,
+[C]Espíritu Santo, po[G]deroso es nuestro [C]Dios.
 `
   },
   {
@@ -13783,34 +13789,37 @@ Y es Cristo quien va a ser[C]vir.
     categoria: "alabanza",
     tonoOriginal: "Am",
     letra: `
-[Am]Si tuvieras Fe como un granito de mos[E7]taza,
-¿Quién Dice? [Am]Esto dice el Señor, (x2)
+Si tuvieras [Am]Fe como un granito de mos[E7]taza,
+¿Quién Dice?
+Esto dice el Se[Am]ñor, (x2)
 
-[A7]Tú le di[Dm]rías a las mon[Am]tañas,
-[E7]Muévanse, Muévanse, Mu[Am]évanse. (x2)
+[A7]_ Tú le di[Dm]rías a las mon[Am]tañas,
+Mué[E7]vanse, Muévanse, Mué[Am]vanse. (x2)
 
-[E7]Y las montañas se moverán, (uh uh)
-Se Moverán (Uh Uh) [Am]Se Moverán. (x2)
+Y las montañas se move[E7]rán, (uh uh)
+Se Moverán (Uh Uh)
+Se Move[Am]rán, (x2)
 
-[Am]Y los enfermos sanaran... [Am]Y los hermanos se amarán...
+[Am]Y los enfermos sanarán...
+[Am]Y los hermanos se amarán...
 `
   },
   {
     id: 258,
-    titulo: "HABIA UN SAPO",
+    titulo: "HABÍA UN SAPO",
     autor: "Anónimo",
     categoria: "alabanza",
     tonoOriginal: "E",
     letra: `
-[E]Había un sapo, sapo, sapo,
-[F#m]Que nadaba en el río, río, río,
-[B7]Con su traje verde, verde, verde,
-[E]Que se moría de frío, frío, frío.
+Había un [E]sapo, sapo, sapo,
+Que nadaba en el [F#m]río, río, río,
+Con su traje [B7]verde, verde, verde,
+Que se moría de [E]frío, frío, frío.
 
-[E]La señora sapa, sapa, sapa,
-[F#m]Me conto, contó, Contó, contó,
-[B7]Que tenía un amigo, amigo, amigo.
-[E]Que se [B7]llama Je[E]sús.
+La señora [E]sapa, sapa, sapa,
+Me contó, con[F#m]tó, Contó, contó,
+Que tenía un a[B7]migo, amigo, amigo.
+Que se llama [E]Jesús, [B7] [E]Jesús.
 `
   },
   {
@@ -13821,20 +13830,20 @@ Se Moverán (Uh Uh) [Am]Se Moverán. (x2)
     tonoOriginal: "A",
     letra: `
 [A]Hay una promesa en la [E7]biblia,
-[A]Que es para ti y para mí, (x2)
-[E7]Cielo nuevo y tierra nueva,
-[A]Donde vamos a vivir. (x2)
+Que es para ti y para [A]mí, (x2)
 
-[E7]Saltando hermano saltando,
-[A]Saltando hermano saltando,
-[E7]Saltando hermano saltando,
-[A]Como cordero en la manada.
+Cielo nuevo y tierra [E7]nueva,
+Donde vamos a vi[A]vir. (x2)
 
-[E7]Así, así, así, así se alaba a [A]Dios,
-[E7]Pero que lindo se ve el pueblo de [A]Dios,
-[E7]Maravilloso se ve, el pueblo de [A]Dios,
-[E7]Pero que chévere se ve, el pueblo de [A]Dios.
+Saltando hermano [E7]saltando,
+Saltando hermano [A]saltando,
+Saltando hermano [E7]saltando,
+Como cordero en la [A]manada.
 
+Así, así, [E7]así, así se alaba a [A]Dios,
+Pero qué lindo se [E7]ve el pueblo de [A]Dios,
+Maravilloso se [E7]ve, el pueblo de [A]Dios,
+Pero qué chévere se [E7]ve, el pueblo de [A]Dios.
 Y dando media vueltita... la vuelta de la victoria.
 Y dando una vuelta entera... la vuelta de la victoria.
 `
@@ -13846,67 +13855,87 @@ Y dando una vuelta entera... la vuelta de la victoria.
     categoria: "alabanza",
     tonoOriginal: "G",
     letra: `
-[G]Hoy soy feliz (hoy soy feliz)
-[C]Porque sé (porque sé)
-[D]Que alguien me ama (que alguien me ama)
-[G]Y ese es Jesús (x2)
+Hoy soy fe[G]liz (hoy soy feliz)
+Porque [C]sé (porque sé)
+Que alguien me [D]ama (que alguien me ama)
+Y ese es Je[G]sús (x2)
+
+Como alaba el pato...
 
 [G]Cua, cua, cua ushucu, ushucu, ushucu shu
 [C]Cua, cua, cua ushucu, ushucu, ushucu shu
 [G]Cua, cua, cua ushucu, ushucu, ushucu shu
-[D]Cua, cua, [C]cua, cua, [D]cua, cua. (x2)
+[D]Cua, [C]cua, cua, [D]cua, cua, cua. (x2)
 
-[G]Puedo cantar (puedo cantar)
-[C]Puedo reír (puedo reír)
-[D]Pues por sus llagas (pues por sus llagas)
-[G]Soy libre al fin (x2)
+Puedo can[G]tar (puedo cantar)
+Puedo [C]reír (puedo reír)
+Pues por sus [D]llagas (pues por sus llagas)
+Soy libre al [G]fin (x2)
+
+Como alaba el pato...
 `
   },
   {
     id: 261,
-    titulo: "MI MANO ESTA LLENA",
+    titulo: "MI MANO ESTÁ LLENA",
     autor: "Anónimo",
     categoria: "alabanza",
     tonoOriginal: "D",
     letra: `
-[D]Mi mano está llena [A7]De su bendición.
-Mi mano está llena [D]De su [D7]bendición.
+Mi mano está [D]llena
+De su ben[A7]dición.
+Mi mano está [A7]llena
+De su ben[D]dición. _ [D7]
 
-[G]Al hermano que toque bendito será,
-[D]Al hermano que toque bendito será,
-[A7]Mi mano está llena [D]De su bendición.
+Al hermano que [G]toque bendito será,
+Al hermano que [D]toque bendito será,
+Mi mano está [A7]llena
+De su ben[D]dición.
 
-[D]Mi brazo esta lleno... [D]Mi pie está lleno...
+[D]Mi brazo está lleno… [D]Mi pie está lleno…
 
-[D]Porque Cristo ha tomado mi vida,
-[A7]Y no la quiere soltar, (x2)
-[D7]Estaba yo muy [G]triste, mas [Gm]ahora soy feliz,
-[D]Porque Cristo ha to[A7]mado mi vida, [D]Y no la quiere soltar.
+Porque [D]Cristo ha tomado mi vida,
+Y no la quiere sol[A7]tar,
+Porque [A7]Cristo ha tomado mi vida,
+Y no la quiere sol[D]tar,
+Estaba yo muy [D7]triste, mas [G]ahora soy fe[Gm]liz,
+Porque [D]Cristo ha tomado mi [A7]vida,
+Y no la quiere sol[D]tar.
 
-[D]Yo me sigo enamorando, me sigo enamorando,
-[A7]Me sigo enamorando de Dios. (x2)
-[A7]Que viva Cristo, que viva que viva [D]Cristo,
-[A7]Que viva, que viva Cristo, que viva el [D]Rey.
+Yo me [D]sigo enamorando, me sigo enamorando,
+Me sigo enamorando de [A7]Dios.
+Yo me [A7]sigo enamorando, me sigo enamorando,
+Me sigo enamorando de [D]Dios.
+Estaba yo muy [D7]triste, mas [G]ahora soy fe[Gm]liz,
+Porque [D]Cristo ha tomado mi [A7]vida,
+Y no la quiere sol[D]tar.
+
+Que viva [A7]Cristo, que viva que viva [D]Cristo,
+Que viva, que viva [A7]Cristo, que viva el [D]Rey.
+
+Viva Ma[A7]ría… madre de [D]Dios.
+Viva la i[A7]glesia… pueblo de [D]Dios.
 `
   },
   {
     id: 262,
-    titulo: "NO HAY DIOS TAN GRANDE COMO TU",
+    titulo: "NO HAY DIOS TAN GRANDE COMO TÚ",
     autor: "Anónimo",
     categoria: "alabanza",
     tonoOriginal: "G",
     letra: `
-[G]No hay Dios tan grande como tú,
-[D7]No lo hay, no lo [G]hay. (x2)
-[G7]No hay Dios que [C]haga maravi[G]llas,
-[D7]Como las que haces [G]tú. (x2)
+No hay [G]Dios tan grande como tú,
+No lo [D7]hay, no lo [G]hay. (x2)
 
-[G]No con espadas, ni con ejércitos,
-[Am]Más con tu [D7]santo Espíri[G]tu. (x2)
-[G7]Y esos [C]montes se move[G]rán,
-[D7]Y esos montes se move[G]rán,
-[G7]Y esos [C]montes se move[G]rán,
-[Am]Más con tu [D7]santo Espíri[G]tu.
+[G7]_ No hay [C]Dios que haga maravi[G]llas,
+Como [D7]las que haces [G]tú. (x2)
+
+No con es[G]padas, ni con ejércitos,
+Más con tu [Am]santo [D7]Espíri[G]tu. (x2)
+[G7]_ Y esos [C]montes se move[G]rán,
+Y esos [D7]montes se move[G]rán,
+[G7]_ Y esos [C]montes se move[G]rán,
+Más con tu [Am]santo [D7]Espíri[G]tu.
 `
   },
   {
@@ -13916,12 +13945,13 @@ Mi mano está llena [D]De su [D7]bendición.
     categoria: "alabanza",
     tonoOriginal: "G",
     letra: `
-[G]Si En Verdad Eres Salvo di A[D]mén, -Amén-
-Si En Verdad Eres Salvo di A[G]mén, -Amén-
-[C]Si En Verdad Eres Salvo, [G]Testifica Con Tu Vida,
-[D7]Si En Verdad Eres Salvo di A[G]mén.
-
-[G]Gloria a Dios... [G]Aplaudir... [G]Con los pies... [G]Con los cuatro... [G]Al revés...
+Si En Ver[G]dad Eres Salvo di [D]Amén, -Amén-
+Si En Ver[D]dad Eres Salvo di [G]Amén, -Amén-
+Si En Ver[C]dad Eres Salvo,
+Testi[G]fica Con Tu Vida,
+Si En Ver[D7]dad Eres Salvo di [G]Amén,
+[G]Gloria a Dios… [G]Aplaudir… [G]Con los pies…
+[G]Con los cuatro… [G]Al revés…
 `
   },
   {
@@ -13931,13 +13961,20 @@ Si En Verdad Eres Salvo di A[G]mén, -Amén-
     categoria: "alabanza",
     tonoOriginal: "E",
     letra: `
-[E]Por aquí va pasando un joven de gali[B7]lea. (x4)
-[A]Y me dijo [E]como ala[B7]bar a [E]Dios. (x2)
+Por [E]aquí va pasando un joven de gali[B7]lea,
+Por aquí va pasando un joven de gali[E]lea,
+Por aquí va pasando un joven de gali[B7]lea,
+Por aquí va pasando un joven de gali[E]lea,
+[A]Y me [E]dijo [B7]como alabar a [E]Dios,
+[A]Y me [E]dijo [B7]como alabar a [E]Dios.
 
-[B7]Las manos arriba, las manos a[E]bajo,
-[B7]Las manos arriba, las manos a[E]bajo, Y alabando a Dios.
+Las manos a[B7]rriba, las manos a[E]bajo,
+Las manos a[B7]rriba, las manos abajo,
+Y alabando a [E]Dios.
 
-[E]La cabeza a un lado... [E]La cadera a un lado...
+[E]Por aquí…
+[E]La cabeza a un lado…
+[E]La cadera a un lado…
 `
   },
   {
@@ -13947,13 +13984,13 @@ Si En Verdad Eres Salvo di A[G]mén, -Amén-
     categoria: "alabanza, marianos",
     tonoOriginal: "A",
     letra: `
-[A]YO LE QUIERO CAN[D]TAR,
-[A]A LA VIRGEN MA[E]RÍA, UNA CANCIÓN. (x2)
+[A]Yo le quiero can[D]tar,
+A la Virgen Ma[A]ría, una can[E]ción. (x2)
 
-[D]CANTA, CANTA, CANTA, [A]CANTA,
-[E]CÁNTALE UNA CANCIÓN, A MA[A]RÍA. (x2) [A7]
+[D]Canta, canta, [A]canta, canta,
+[E]Cántale una can[A]ción, a Ma[A7]ría. (x2)
 
-[A]Tú le quieres cantar... [A]Todos le quieren cantar...
+[A]Tú le quieres cantar… [A]Todos le quieren cantar…
 `
   },
   {
@@ -13963,15 +14000,17 @@ Si En Verdad Eres Salvo di A[G]mén, -Amén-
     categoria: "alabanza",
     tonoOriginal: "D",
     letra: `
-[D]Yo tengo un amigo que me ama,
-[A]Me ama, [D]me ama,
-Yo tengo un amigo que me ama,
-[G]Su nom[A]bre es Je[D]sús. [D7]
+Yo [D]tengo un amigo que me ama,
+Me [A]ama, me [D]ama,
+Yo [D]tengo un amigo que me ama,
+Su [G]nombre [A]es [D]Jesús. _ [D7]
 
-[G]Que me ama, que me [D]ama,
-[A]Que me ama, con su tierno a[D]mor. (x2) [D7]
+Que me [G]ama, que me [D]ama,
+Que me [A]ama, con su tierno a[D]mor. _ [D7]
+Que me [G]ama, que me [D]ama,
+Que me [A]ama, con su tierno a[D]mor.
 
-[D]Tú tienes un amigo... [D]Tenemos un amigo...
+[D]Tú tienes un amigo… [D]Tenemos un amigo…
 `
   },
   {
@@ -13981,17 +14020,22 @@ Yo tengo un amigo que me ama,
     categoria: "alabanza",
     tonoOriginal: "G",
     letra: `
-[G]Yo tengo un gozo en el alma, gozo en el alma,
-[D]Gozo en el alma y en mi ser. ¡Aleluya! iGloria a Dios!
-[G]Es como ríos de agua viva, Ríos de agua viva.
+Yo tengo un [G]gozo en el alma,
+Gozo en el alma,
+Gozo en el alma y en mi [D]ser.
+¡Aleluya! ¡Gloria a Dios!
+
+Es como [G]ríos de agua viva, Ríos de agua viva.
 [Am]Ríos de agua [D7]viva en mí [G]ser.
 
-[G]No te avergüences y alaba a tu Se[D]ñor,
+No te aver[G]güences y alaba a tu Se[D]ñor,
 No te avergüences y alaba a tu Se[G]ñor,
 [G7]Da gloria a [C]Dios, gloria [Cm]Dios, gloria a [D]Él,
-[G]No te avergüences y alaba a tu Señor.
+No te aver[G]güences y a[D]laba a tu Se[G]ñor.
 
-[G]Alza tus brazos... [G]Cierra los ojos... [G]Abre la boca...
+[G]Alza tus brazos y alaba a tu Señor…
+[G]Cierra los ojos y alaba a tu Señor…
+[G]Abre la boca y alaba a tu Señor…
 `
   },
   {
