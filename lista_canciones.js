@@ -11644,7 +11644,7 @@ Dame la [Bb]fe Se[C]ñor, la [F]fe de [C]Ma[Dm]ría
 Para re[Bb]nunciar a [Cadd2]mí, a mí y entre[F]garte mi [C] [Bb] [F]vida.
 `
   },
-  {
+  /*{
     id: 297,
     titulo: "LETANÍAS A LA VIRGEN",
     autor: "Anónimo",
@@ -11704,8 +11704,8 @@ Cosas bonitas te digo [Dm]hoy, [D7]
 [Gm]Y del Espíritu Es[Dm]posa,
 [A7]Virgencita Hermosa, eres mi can[Dm]tar.
 `
-  },
-  /*{
+  },*/
+  {
     id: 297,
     titulo: "LETANÍAS A LA VIRGEN",
     autor: "Anónimo",
@@ -11771,7 +11771,7 @@ Que vino a sal[D]var, [D7]
 Virgencita Hermosa
 [A7]Eres mi can[D]tar.
 `
-  },*/
+  },
   {
     id: 298,
     titulo: "LLENA DE GRACIA",
@@ -12836,17 +12836,17 @@ Si me [A]ven, si me [E]ven, voy ca[B7]mino de Be[E]lén.
 y a [Cm]cada lado del [Gm]río
 crecen [Eb]árboles llenos de [D7]vida
 
-{bold}[Gm]//Ven Señor, [Eb]ven Señor
+{bold}[Gm]//Ven Señor, [Bb]ven Señor
 [Cm]ven [D7]Señor [Gm]Jesús.//
 [Gm]//Ven pronto, ven Señor
 [Eb]ven Señor, ven Se[F]ñor [Bb]Jesús//
-[D]//Ven [Eb]pronto//
+[D]//Ven [Bb]pronto//
 //Ven [D]pronto[Gm]//
 
-El [Eb]Espíritu y la [F]Novia dicen [Bb]ven
+El [Bb]Espíritu y la [F]Novia dicen [Bb]ven
 [Eb]Y que [F]todo el que escuche [Gm]diga ven
 y si [Cm]alguno tiene sed que [Gm]beba
-[F]del agua de [Bb]la vida
+[F]del agua de [Eb]la vida
 Que el Se[Cm]ñor [Dm]gratuita[Gm]mente le dará{/bold}
 
 [Gm]Yo soy el alfa y [Cm]soy la omega
@@ -12856,17 +12856,17 @@ di[F]ce el Se[Bb]ñor
 Di[Cm]chosos todos aque[Gm]llos
 que gu[Eb]ardan mis pala[D7]bras
 
-{bold}[Gm]//Ven Señor, [Eb]ven Señor
+{bold}[Gm]//Ven Señor, [Bb]ven Señor
 [Cm]ven [D7]Señor [Gm]Jesús.//
 [Gm]//Ven pronto, ven Señor
 [Eb]ven Señor, ven Se[F]ñor [Bb]Jesús//
-[D]//Ven [Eb]pronto//
+[D]//Ven [Bb]pronto//
 //Ven [D]pronto[Gm]//
 
-El [Eb]Espíritu y la [F]Novia dicen [Bb]ven
+El [Bb]Espíritu y la [F]Novia dicen [Bb]ven
 [Eb]Y que [F]todo el que escuche [Gm]diga ven
 y si [Cm]alguno tiene sed que [Gm]beba
-[F]del agua de [Bb]la vida
+[F]del agua de [Eb]la vida
 Que el Se[Cm]ñor [Dm]gratuita[Gm]mente le dará{/bold} (x2)
 `
   },
@@ -13199,18 +13199,18 @@ Si a[A#]caso ya lle[A7]gó
     letra: `
 {bold}[F]Ven Se[C]ñor, tu [Bb]pueblo te es[F]pera!
 [F]Ven Se[C]ñor, de [Bb]vida y ver[C]dad!
-[Dm]Llegará tu [Am]paz [Bb]a la tie[F/A]rra
-[Bb]por siempre tú [C]reinarás! [F] {(x2)} {/bold}
+[Dm]Llegará tu [Am]paz [Bb]a la [F]tie[A]rra
+por [G#m]siempre tú [C]reinarás! [F] {(x2)} {/bold}
 {I estrofa}
-[Dm]Una voz clama en el de[G]sierto: [Bb]¡preparen la [A]senda al Se[Dm]ñor!
-[Dm]Tracen caminos claros y [G]rectos [Bb]que va a pa[A]sar nuestro [Dm]Dios!
+[Dm]Una voz clama en el de[G]sierto: ¡pre[G#m]paren la [A]senda al Se[Dm]ñor!
+[Dm]Tracen caminos claros y [G]rectos que [C#m]va a pa[A]sar nuestro [Dm]Dios!
 [Bb]Que se allanen colinas y [F]montes, [Bb]se rellenen valles y ba[C]rrancas
-[Bb]que se anuncie al [F]Señor y su [Gm]nombre que los hombres su [Bb]gloria ve[C]rán!
+[Bb]que se anuncie al [F]Señor y su [Gm]nombre que los [G#m]hombres su [Bb]gloria ve[C]rán!
 
 {bold}[F]Ven Se[C]ñor, tu [Bb]pueblo te es[F]pera!
 [F]Ven Se[C]ñor, de [Bb]vida y ver[C]dad!
-[Dm]Llegará tu [Am]paz [Bb]a la tie[F/A]rra
-[Bb]por siempre tú [C]reinarás! [F] {(x2)} {/bold}
+[Dm]Llegará tu [Am]paz [Bb]a la [F]tie[A]rra
+por [G#m]siempre tú [C]reinarás! [F] {(x2)} {/bold}
 {II estrofa}
 [Dm]Con brazo firme y [G]poderoso, a su [Bb]pueblo a[A]compaña el Se[Dm]ñor.
 [Dm]Den la noticia con [G]fuerza y [Bb]gozo, a las [A]tribus del monte de [Dm]Sión.
@@ -13219,8 +13219,8 @@ Si a[A#]caso ya lle[A7]gó
 
 {bold}[F]Ven Se[C]ñor, tu [Bb]pueblo te es[F]pera!
 [F]Ven Se[C]ñor, de [Bb]vida y ver[C]dad!
-[Dm]Llegará tu [Am]paz [Bb]a la tie[F/A]rra
-[Bb]por siempre tú [C]reinarás! [F] {(x2)} {/bold}
+[Dm]Llegará tu [Am]paz [Bb]a la [F]tie[A]rra
+por [G#m]siempre tú [C]reinarás! [F] {(x2)} {/bold}
 {III estrofa}
 [Dm]Se había anunciado por los [G]profetas: "[Bb]Vendrá de [A]Belén de Ju[Dm]dá,
 [Dm]y de la casa de [G]David [Bb]reina, el [A]Niño que pronto ven[Dm]drá"
@@ -13229,8 +13229,8 @@ Si a[A#]caso ya lle[A7]gó
 
 {bold}[F]Ven Se[C]ñor, tu [Bb]pueblo te es[F]pera!
 [F]Ven Se[C]ñor, de [Bb]vida y ver[C]dad!
-[Dm]Llegará tu [Am]paz [Bb]a la tie[F/A]rra
-[Bb]por siempre tú [C]reinarás! [F] {(x2)} {/bold}
+[Dm]Llegará tu [Am]paz [Bb]a la [F]tie[A]rra
+por [G#m]siempre tú [C]reinarás! [F] {(x2)} {/bold}
 `
   },
   {
