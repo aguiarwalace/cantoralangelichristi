@@ -389,6 +389,7 @@ const datosLiturgicos = {
                     { momento: "Aleluya", id: 65 },
                     { momento: "Ofertorio", id: 322 },
                     { momento: "Santo", id: 97 },
+                    { momento: "Doxología", id: 101 },
                     { momento: "Padre Nuestro", id: 114},
                     { momento: "Cordero", id: 128 },
                     { momento: "Comunión", id: 318 },
