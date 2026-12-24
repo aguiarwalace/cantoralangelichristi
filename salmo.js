@@ -1863,15 +1863,16 @@ Que te alaben, Señor, todos los pueblos.
     titulo: "Salmo 95",
     autor: "",
     categoria: "solemnidades",
-    tonoOriginal: "",
+    tonoOriginal: "C",
     letra: `
 {bold}
-Hoy nos ha nacido el Salvador.
+[C]Hoy nos ha na[Am]cido el [F]Salva[G]do---[C]or.
 {/bold}
 
-Cantemos al Señor un canto nuevo,
-que le cante al Señor toda la tierra;
-cantemos al Señor y bendigámoslo.
+[C]Cantemos al [Am]Señor un canto [C]nuevo,
+que le [Am]cante al Señor toda la [G]tierra;
+can[F]temos al [G]Señor y 
+bendi[F]gá--[G]mos--[C]lo.
 
 {bold}
 Hoy nos ha nacido el Salvador.

@@ -12774,8 +12774,8 @@ Al [G]portal [Em]donde ha na[A]cido
 Mi ca[G]riño y mi [A]canción [D]
 
 [D]Ciricote para [A]dulces y arepas [Bm]con [F#m]miel
-Arepas a mi [G]niño que ha na[A]cido [D]
-[D]Él es muy chiquito y [A]tal vez no [Bm]pueda co[F#m]mer,
+Arepas a mi [G]niño que ha ve[Em]nido [A]
+[D]Él es muy chiquito [A]tal vez no [Bm]pueda co[F#m]mer,
 A su [G]madre le i[A]rá [D]bien{/bold}
 
 [D]Una es[Bm]trella guió
@@ -12792,8 +12792,8 @@ Al [G]portal [Em]donde ha na[A]cido
 Mi ca[G]riño y mi [A]canción [D]
 
 [D]Ciricote para [A]dulces y arepas [Bm]con [F#m]miel
-Arepas a mi [G]niño que ha na[A]cido [D]
-[D]Él es muy chiquito y [A]tal vez no [Bm]pueda co[F#m]mer,
+Arepas a mi [G]niño que ha ve[Em]nido [A]
+[D]Él es muy chiquito [A]tal vez no [Bm]pueda co[F#m]mer,
 A su [G]madre le i[A]rá [D]bien{/bold}
 
 Mi chi[D]qui[Bm]llo,
@@ -13294,7 +13294,7 @@ Que ya está [C]aquí la [F]navidad.
     titulo: "VEN Y ADOREMOS",
     autor: "Anónimo",
     categoria: "navidad",
-    tonoOriginal: "A",
+    tonoOriginal: "A (capo1)",
     letra: `
 Intro: [A] [D] [A] [D]
 
@@ -13310,11 +13310,11 @@ Intro: [A] [D] [A] [D]
 [A]Si supieras que los pasos
 [D]De este gran peregrinar
 [F#m]Dan respuesta a lo que buscas
-[E]Y es un niño que adorar
+[E]Y es un Niño que adorar
 [A]Dejarías que se encienda
 [D]En lo más hondo de tu ser
 [F#m]El anhelo fervoroso
-[E]De encontrarte con el rey.
+[E]De encontrarte con el Rey.
 
 {bold}[D]Ven y adoremos, él nos trae [A]la paz
 [D]Dios con nosotros, para siem[A]pre estará
@@ -13328,7 +13328,7 @@ Intro: [A] [D] [A] [D]
 [E]De aquel que es la verdad
 [A]No hace falta grandes cosas
 [D]Solo entrega el corazón
-[F#m]El prefiere lo pequeño
+[F#m]Él prefiere lo pequeño
 [E]Para derramar su amor.
 
 {bold}[D]Ven y adoremos, él nos trae [A]la paz
@@ -15670,11 +15670,11 @@ que al [C]mundo [C/B]viene sal[Am]var.
 [Dm]Es [G]esto y nada [C]más.
 
 [Am]Muchos hablaban de su [Em]llegada, [F]
-[Dm]esperando con ansia [Em]verle apare[F]cer.
+[Dm]esperando con ansia [Em]verLe apare[F]cer.
 [G]No pensaban que fuera un [F]bebé
 el [G]Mesías de Is[F]rael.
 [Dm]Tanto tiempo aguardando
-[F]y no le vieron en [G]Él. [G7]
+[F]y no le vieron en [G]Él.[G7]
 
 {coro}
 {bold}
@@ -15708,13 +15708,13 @@ Y tantos que abandonamos
 nuestras ilusiones.
 Por proyectos y planes
 de futuro mayores.
-Hoy viendo el rostro del niño Jesús,
+Hoy viendo el rostro del Niño Jesús,
 reconocemos nuestra esclavitud,
-y le pedimos que nos libere con su luz
+y le pedimos que nos libere con Su luz
 
 {coro}
 {bold}
-[C]¡Creo que [G]este [C]niño
+[C]¡Creo que [G]este [C]Niño
 [G]viene del [C]Cielo! [G] [C] [G]
 [C]Vemos en el [G]pese[C]bre
 de quién es su [G]Rei[C]no: [G] [C] [G]
@@ -15727,7 +15727,7 @@ a la es[G]pera, les quiere mi[C]rar.
 {/bold}
 
 {final:} [C] [G7] (x8)
-¡Creo que este niño
+¡Creo que este Niño
 viene del Cielo!
 `
 },
