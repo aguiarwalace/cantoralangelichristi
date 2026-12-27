@@ -306,7 +306,23 @@ const datosLiturgicos = {
             ] },
 
         // NAVIDAD
-        { id: "b_sagrada_familia", nombre: "Sagrada Familia", cantos: [0] },
+        { id: "b_sagrada_familia", nombre: "Sagrada Familia",
+          cantos: [
+                    { momento: "Entrada", id: 393 },
+                    { momento: "Piedad", id: 25 },
+                    { momento: "Gloria", id: 242 },
+                   // { momento: "Salmo", id: "ssol_navid_noche" },
+                    { momento: "Aleluya", id: 65 },
+                    { momento: "Ofertorio", id: 322 },
+                    { momento: "Santo", id: 97 },
+                    { momento: "Doxología", id: 101 },
+                    { momento: "Padre Nuestro", id: 114},
+                    { momento: "Cordero", id: 128 },
+                    { momento: "Comunión", id: 380 },
+                    { momento: "Reflexión", id: 394 },
+                    { momento: "Adoración al Niño Dios", id: 336 },
+                    { momento: "Final", id: 466 },
+                ] },
         { id: "b_bautismo", nombre: "Bautismo del Señor", cantos: [0] },
 
         // TIEMPO ORDINARIO (1–8 antes de cuaresma aprox.)
