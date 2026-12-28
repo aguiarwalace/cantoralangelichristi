@@ -27,14 +27,5 @@
       "type": "image/png",
       "purpose": "maskable"
     }
-  ],
-  "screenshots": [
-    {
-      "src": "img/vertical.jpeg",
-      "sizes": "610x1356",
-      "type": "image/jpeg",
-      "form_factor": "narrow",
-      "label": "Pantalla de inicio"
-    }
   ]
 }
