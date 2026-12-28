@@ -337,17 +337,23 @@ input[type="text"], select {
 }
 
 .welcome-bg-image {
-    position: absolute;     
+    position: fixed;
     top: 0;
     left: 0;
     width: 100%;
-    height: 100%;
-    background-image: url('img/banner.png'); 
-    background-size: cover;    
+    height: 100dvh;
+    background-image: url('img/banner-movil.webp'), url('img/banner.png');
+    background-size: cover;
     background-position: center;
-    opacity: 1.0;             
-    z-index: 0;                
-    pointer-events: none;      
+    opacity: 1.0;
+    z-index: 0;
+    pointer-events: none;
+}
+@media (min-width: 768px) {
+    .welcome-bg-image { background-image: url('img/banner-tablet.webp'), url('img/banner.png'); }
+}
+@media (min-width: 1200px) {
+    .welcome-bg-image { background-image: url('img/banner-escritorio.webp'), url('img/banner.png'); }
 }
 
 .logo-large, 
