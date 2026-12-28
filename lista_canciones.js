@@ -15660,8 +15660,10 @@ con el Espíritu Santo en la [G/B]gloria [C]de Dios [D]Pa---[B4]dre
 {Intro:} [C] [G7] (x8)
 
 {Estrofa I}
-[C]Se viste de música y [G]luces [F]la [C]ciudad.
-[F]Ya vuelven los [G]hijos al [C]calor [C/B]del ho[Am]gar.
+[C]Se viste de música y [G]luces 
+[F]la [C]ciudad.
+[F]Ya vuelven los [G]hijos al 
+[C]calor [C/B]del ho[Am]gar.
 [Dm]¿Qué se celebra en Navi[G]dad?
 Que una [C]noche de entre [G]tantas
 una es[F]trella brilló [C]más;
@@ -15693,24 +15695,31 @@ a la es[G]pera, les quiere mi[C]rar.
 {Interludio:} [C] [G7] (x4)
 
 {Estrofa II}
-Pastores y reyes magos,
-caen a sus pies.
-Dios reina desde un establo
-en una cuna de Belén.
-Viva su sencillez.
-Cabalgando a carcajadas,
-en las rodillas de José.
-Devuelve la inocencia
-al corazón que se fue.
-Buscando una triste madurez.
+[C]Pastores y reyes [G]magos,
+[F]caen a sus [C]pies.
+Dios [F]reina desde un es[G]tablo
+en una [C]cuna [C/B]de Be[Am]lén.
+[Dm]Viva su senci[G]llez.
+Cabal[C]gando a carca[G]jadas,
+en las ro[F]dillas de Jo[C]sé.
+De[F]vuelve la ino[G]cencia
+al cora[C]zón [C/B]que se [Am]fue.
+Bus[Dm]cando una [G]triste madu[C]rez.
 
-Y tantos que abandonamos
-nuestras ilusiones.
-Por proyectos y planes
-de futuro mayores.
-Hoy viendo el rostro del Niño Jesús,
-reconocemos nuestra esclavitud,
-y le pedimos que nos libere con Su luz
+[Am]Muchos hablaban de su [Em]llegada, [F]
+[Dm]esperando con ansia [Em]verLe apare[F]cer.
+[G]No pensaban que fuera un [F]bebé
+el [G]Mesías de Is[F]rael.
+[Dm]Tanto tiempo aguardando
+[F]y no le vieron en [G]Él.[G7]
+
+Y [Am]tantos que abandonamos
+nuestras ilusi[Em]ones[F].
+Por pro[Dm]yectos y planes[Em]
+de futuro ma[F]yores.
+Hoy viendo el [G]rostro del Niño Je[F]sús,
+recono[G]cemos nuestra esclavi[F]tud,
+y le pe[Dm]dimos que nos li[F]bere con Su [G]luz[G7]
 
 {coro}
 {bold}
