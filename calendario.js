@@ -29,11 +29,37 @@ const datosLiturgicos = {
         { id: "a_cua_5", nombre: "5º Domingo de Cuaresma", cantos: [0] },
 
         // SEMANA SANTA / PASCUA
-        { id: "a_ramos", nombre: "Domingo de Ramos", cantos: [0] },
-        { id: "a_jueves", nombre: "Jueves Santo", cantos: [0] },
-        { id: "a_viernes", nombre: "Viernes Santo", cantos: [0] },
-        { id: "a_sabado", nombre: "Sábado de Gloria", cantos: [0] },
-        { id: "a_pascua", nombre: "Domingo de Pascua", cantos: [10,113,112,64,79,90,114,128,172,170,155] },
+        { id: "a_ramos", nombre: "Domingo de Ramos",
+            cantos: [
+                    { momento: "Salmo", id: "ssem_ramosA" }
+            ] },
+        { id: "a_jueves", nombre: "Jueves Santo",
+            cantos: [
+                    { momento: "Salmo", id: "ssem_jueves" }
+            ] },
+        { id: "a_viernes", nombre: "Viernes Santo",
+            cantos: [
+                    { momento: "Salmo", id: "ssem_viernes" }
+            ] },
+        { id: "a_sabado", nombre: "Sábado de Gloria",
+            cantos: [
+                    { momento: "Salmo", id: "ssem_vigilia" }
+            ] },
+        { id: "a_pascua", nombre: "Domingo de Pascua",
+            cantos: [
+                    { momento: "Entrada", id: 10 },
+                    { momento: "Aspersión", id: 113 },
+                    { momento: "Gloria", id: 112 },
+                    { momento: "Salmo", id: "ssem_pascuaA" },
+                    { momento: "Aleluya", id: 64 },
+                    { momento: "Ofertorio", id: 79 },
+                    { momento: "Santo", id: 90 },
+                    { momento: "Padre Nuestro", id: 114 },
+                    { momento: "Cordero", id: 128 },
+                    { momento: "Comunión", id: 172 },
+                    { momento: "Reflexión", id: 170 },
+                    { momento: "Final", id: 155 }
+            ] },
 
         // TIEMPO PASCUAL
         { id: "a_pascua_2", nombre: "2º Domingo de Pascua - Domingo de la Misericordia", cantos: [10,113,112,64,79,90,114,128,172,170,155] },
@@ -342,8 +368,14 @@ const datosLiturgicos = {
         { id: "b_cua_4", nombre: "4º Domingo de Cuaresma", cantos: [0] },
         { id: "b_cua_5", nombre: "5º Domingo de Cuaresma", cantos: [0] },
 
-        { id: "b_ramos", nombre: "Domingo de Ramos", cantos: [0] },
-        { id: "b_pascua", nombre: "Domingo de Pascua", cantos: [0] }
+        { id: "b_ramos", nombre: "Domingo de Ramos",
+            cantos: [
+                    { momento: "Salmo", id: "ssem_ramosB" }
+            ] },
+        { id: "b_pascua", nombre: "Domingo de Pascua",
+            cantos: [
+                    { momento: "Salmo", id: "ssem_pascuaB" }
+            ] }
 
         // TIEMPO ORDINARIO (9–34)
         /*
@@ -375,8 +407,14 @@ const datosLiturgicos = {
         { id: "c_cua_4", nombre: "4º Domingo de Cuaresma", cantos: [0] },
         { id: "c_cua_5", nombre: "5º Domingo de Cuaresma", cantos: [0] },
 
-        { id: "c_ramos", nombre: "Domingo de Ramos", cantos: [0] },
-        { id: "c_pascua", nombre: "Domingo de Pascua", cantos: [0] }
+        { id: "c_ramos", nombre: "Domingo de Ramos",
+            cantos: [
+                    { momento: "Salmo", id: "ssem_ramosC" }
+            ] },
+        { id: "c_pascua", nombre: "Domingo de Pascua",
+            cantos: [
+                    { momento: "Salmo", id: "ssem_pascuaC" }
+            ] }
     ],
 
     "Solemnidades": [

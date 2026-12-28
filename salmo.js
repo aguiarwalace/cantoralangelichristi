@@ -907,6 +907,613 @@ Perdónanos, Señor, y viviremos.
 
   // SEMANA SANTA / PASCUA
 
+  {
+    id: "ssem_ramosA",
+    titulo: "Salmo 21",
+    autor: "",
+    categoria: "semanasanta",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Dios mío, Dios mío, ¿por qué me has abandonado?
+{/bold}
+
+Todos los que me ven, de mí se burlan;
+me hacen gestos y dicen:
+«Confiaba en el Señor, pues que él lo salve;
+si de veras lo ama, que lo libre».
+
+{bold}
+Dios mío, Dios mío, ¿por qué me has abandonado?
+{/bold}
+
+Los malvados me cercan por doquiera
+como rabiosos perros.
+Mis manos y mis pies han taladrado
+y se pueden contar todos mis huesos.
+
+{bold}
+Dios mío, Dios mío, ¿por qué me has abandonado?
+{/bold}
+
+Reparten entre sí mis vestiduras
+y se juegan mi túnica a los dados.
+Señor, auxilio mío, ven y ayúdame,
+no te quedes de mí tan alejado.
+
+{bold}
+Dios mío, Dios mío, ¿por qué me has abandonado?
+{/bold}
+
+A mis hermanos contaré tu gloria
+y en la asamblea alabaré tu nombre.
+Que alaben al Señor los que lo temen.
+Que el pueblo de Israel siempre lo adore.
+
+{bold}
+Dios mío, Dios mío, ¿por qué me has abandonado?
+{/bold}
+`
+  },
+  // Jueves Santo, Viernes Santo y Vigilia Pascual: iguales en los tres ciclos.
+  {
+    id: "ssem_jueves",
+    titulo: "Salmo 115",
+    autor: "",
+    categoria: "semanasanta",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Gracias, Señor, por tu sangre que nos lava.
+{/bold}
+
+¿Cómo le pagaré al Señor
+todo el bien que me ha hecho?
+Levantaré el cáliz de salvación
+e invocaré el nombre del Señor.
+
+{bold}
+Gracias, Señor, por tu sangre que nos lava.
+{/bold}
+
+A los ojos del Señor es muy penoso
+que mueran sus amigos.
+De la muerte, Señor, me has librado,
+a mí, tu esclavo e hijo de tu esclava.
+
+{bold}
+Gracias, Señor, por tu sangre que nos lava.
+{/bold}
+
+Te ofreceré con gratitud un sacrificio
+e invocaré tu nombre.
+Cumpliré mis promesas al Señor
+ante todo su pueblo.
+
+{bold}
+Gracias, Señor, por tu sangre que nos lava.
+{/bold}
+`
+  },
+  {
+    id: "ssem_viernes",
+    titulo: "Salmo 30",
+    autor: "",
+    categoria: "semanasanta",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Padre, en tus manos encomiendo mi espíritu.
+{/bold}
+
+A ti, Señor, me acojo,
+que no quede yo nunca defraudado.
+En tus manos encomiendo mi espíritu
+y tú, mi Dios leal, me librarás.
+
+{bold}
+Padre, en tus manos encomiendo mi espíritu.
+{/bold}
+
+Se burlan de mí mis enemigos,
+mis vecinos y parientes de mí se espantan,
+los que me ven pasar huyen de mí.
+Estoy en el olvido, como un muerto,
+como un objeto tirado en la basura.
+
+{bold}
+Padre, en tus manos encomiendo mi espíritu.
+{/bold}
+
+Pero yo, Señor, en ti confío.
+Tú eres mi Dios, y en tus manos está mi destino.
+Líbrame de los enemigos que me persiguen.
+
+{bold}
+Padre, en tus manos encomiendo mi espíritu.
+{/bold}
+
+Vuelve, Señor, tus ojos a tu siervo
+y sálvame, por tu misericordia.
+Sean fuertes y valientes de corazón,
+ustedes, los que esperan en el Señor.
+
+{bold}
+Padre, en tus manos encomiendo mi espíritu.
+{/bold}
+`
+  },
+  {
+    id: "ssem_vigilia",
+    titulo: "Salmos de la Vigilia Pascual",
+    autor: "",
+    categoria: "semanasanta",
+    tonoOriginal: "",
+    letra: `
+{Después de la primera lectura — Salmo 103}
+
+{bold}
+Bendice al Señor, alma mía.
+{/bold}
+
+Bendice al Señor, alma mía;
+Señor y Dios mío, inmensa es tu grandeza.
+Te vistes de belleza y majestad,
+la luz te envuelve como un manto.
+
+{bold}
+Bendice al Señor, alma mía.
+{/bold}
+
+Sobre bases inconmovibles asentaste la tierra
+para siempre.
+Con un vestido de mares la cubriste
+y las aguas en los montes concentraste.
+
+{bold}
+Bendice al Señor, alma mía.
+{/bold}
+
+En los valles haces brotar las fuentes,
+que van corriendo entre montañas;
+junto al arroyo vienen a vivir las aves,
+que cantan entre las ramas.
+
+{bold}
+Bendice al Señor, alma mía.
+{/bold}
+
+Desde tu cielo riegas los montes
+y sacias la tierra del fruto de tus manos;
+haces brotar hierba para los ganados
+y pasto para los que sirven al hombre.
+
+{bold}
+Bendice al Señor, alma mía.
+{/bold}
+
+¡Qué numerosas son tus obras, Señor,
+y todas las hiciste con maestría!
+La tierra está llena de tus creaturas.
+Bendice al Señor, alma mía.
+
+{bold}
+Bendice al Señor, alma mía.
+{/bold}
+
+{O bien, después de la primera lectura — Salmo 32}
+
+{bold}
+La tierra llena está de tus bondades.
+{/bold}
+
+Sincera es la palabra del Señor
+y todas sus acciones son leales.
+Él ama la justicia y el derecho,
+la tierra llena está de sus bondades.
+
+{bold}
+La tierra llena está de tus bondades.
+{/bold}
+
+La palabra del Señor hizo los cielos
+y su aliento, los astros.
+Los mares encerró como en un odre
+y como en una presa, los océanos.
+
+{bold}
+La tierra llena está de tus bondades.
+{/bold}
+
+Feliz la nación cuyo Dios es el Señor;
+dichoso el pueblo que escogió por suyo.
+Desde el cielo el Señor, atentamente,
+mira a todos los hombres.
+
+{bold}
+La tierra llena está de tus bondades.
+{/bold}
+
+En el Señor está nuestra esperanza,
+pues él es nuestra ayuda y nuestro amparo.
+Muéstrate bondadoso con nosotros,
+puesto que en ti, Señor, hemos confiado.
+
+{bold}
+La tierra llena está de tus bondades.
+{/bold}
+
+{Después de la segunda lectura — Salmo 15}
+
+{bold}
+Protégeme, Dios mío, porque me refugio en ti.
+{/bold}
+
+El Señor es la parte que me ha tocado en herencia:
+mi vida está en sus manos.
+Tengo siempre presente al Señor
+y con él a mi lado, jamás tropezaré.
+
+{bold}
+Protégeme, Dios mío, porque me refugio en ti.
+{/bold}
+
+Por eso se me alegran el corazón y el alma
+y mi cuerpo vivirá tranquilo,
+porque tú no me abandonarás a la muerte,
+ni dejarás que sufra yo la corrupción.
+
+{bold}
+Protégeme, Dios mío, porque me refugio en ti.
+{/bold}
+
+Enséñame el camino de la vida,
+sáciame de gozo en tu presencia
+y de alegría perpetua junto a ti.
+
+{bold}
+Protégeme, Dios mío, porque me refugio en ti.
+{/bold}
+
+{Después de la tercera lectura — Éxodo 15}
+
+{bold}
+Alabemos al Señor por su victoria.
+{/bold}
+
+Cantemos al Señor, sublime es su victoria:
+caballos y jinetes arrojó en el mar.
+Mi fortaleza y mi canto es el Señor,
+él es mi salvación;
+él es mi Dios, y yo lo alabaré,
+es el Dios de mis padres, y yo le cantaré.
+
+{bold}
+Alabemos al Señor por su victoria.
+{/bold}
+
+El Señor es un guerrero, su nombre es el Señor.
+Precipitó en el mar los carros del faraón
+y a sus guerreros;
+ahogó en el Mar Rojo a sus mejores capitanes.
+
+{bold}
+Alabemos al Señor por su victoria.
+{/bold}
+
+Las olas los cubrieron,
+cayeron hasta el fondo, como piedras.
+Señor, tu diestra brilla por su fuerza,
+tu diestra, Señor, tritura al enemigo.
+
+{bold}
+Alabemos al Señor por su victoria.
+{/bold}
+
+Tú llevas a tu pueblo para plantarlo en el monte
+que le diste en herencia,
+en el lugar que convertiste en tu morada,
+en el santuario que construyeron tus manos.
+Tú, Señor, reinarás para siempre.
+
+{bold}
+Alabemos al Señor por su victoria.
+{/bold}
+
+{Después de la cuarta lectura — Salmo 29}
+
+{bold}
+Te alabaré, Señor, eternamente.
+{/bold}
+
+Te alabaré, Señor, pues no dejaste
+que se rieran de mí mis enemigos.
+Tú, Señor, me salvaste de la muerte
+y a punto de morir, me reviviste.
+
+{bold}
+Te alabaré, Señor, eternamente.
+{/bold}
+
+Alaben al Señor quienes lo aman,
+den gracias a su nombre,
+porque su ira dura un solo instante
+y su bondad, toda la vida.
+El llanto nos visita por la tarde;
+por la mañana, el júbilo.
+
+{bold}
+Te alabaré, Señor, eternamente.
+{/bold}
+
+Escúchame, Señor, y compadécete;
+Señor, ven en mi ayuda.
+Convertiste mi duelo en alegría,
+te alabaré por eso eternamente.
+
+{bold}
+Te alabaré, Señor, eternamente.
+{/bold}
+
+{Después de la quinta lectura — Isaías 12}
+
+{bold}
+El Señor es mi Dios y salvador.
+{/bold}
+
+El Señor es mi Dios y salvador,
+con él estoy seguro y nada temo.
+El Señor es mi protección y mi fuerza,
+y ha sido mi salvación.
+Sacarán agua con gozo de la fuente de salvación.
+
+{bold}
+El Señor es mi Dios y salvador.
+{/bold}
+
+Den gracias al Señor, invoquen su nombre,
+cuenten a los pueblos sus hazañas,
+proclamen que su nombre es sublime.
+
+{bold}
+El Señor es mi Dios y salvador.
+{/bold}
+
+Alaben al Señor por sus proezas,
+anúncienlas a toda la tierra.
+Griten jubilosos, habitantes de Sión,
+porque el Dios de Israel ha sido grande con ustedes.
+
+{bold}
+El Señor es mi Dios y salvador.
+{/bold}
+
+{Después de la sexta lectura — Salmo 18}
+
+{bold}
+Tú tienes, Señor, palabras de vida eterna.
+{/bold}
+
+La ley del Señor es perfecta del todo
+y reconforta el alma;
+inmutables son las palabras del Señor
+y hacen sabio al sencillo.
+
+{bold}
+Tú tienes, Señor, palabras de vida eterna.
+{/bold}
+
+En los mandamientos del Señor hay rectitud
+y alegría para el corazón;
+son luz los preceptos del Señor
+para alumbrar el camino.
+
+{bold}
+Tú tienes, Señor, palabras de vida eterna.
+{/bold}
+
+La voluntad de Dios es santa
+y para siempre estable;
+los mandatos del Señor son verdaderos
+y enteramente justos.
+
+{bold}
+Tú tienes, Señor, palabras de vida eterna.
+{/bold}
+
+Más deseables que el oro y las piedras preciosas,
+las normas del Señor,
+y más dulces que la miel de un panal que gotea.
+
+{bold}
+Tú tienes, Señor, palabras de vida eterna.
+{/bold}
+
+{Después de la séptima lectura — Salmos 41 y 42}
+
+{bold}
+Estoy sediento del Dios que da la vida.
+{/bold}
+
+Como el venado busca el agua de los ríos,
+así, cansada, mi alma te busca a ti, Dios mío.
+
+{bold}
+Estoy sediento del Dios que da la vida.
+{/bold}
+
+Del Dios que da la vida está mi ser sediento.
+¿Cuándo será posible ver de nuevo su templo?
+
+{bold}
+Estoy sediento del Dios que da la vida.
+{/bold}
+
+Recuerdo cuando íbamos a casa del Señor,
+cantando, jubilosos, alabanzas a Dios.
+
+{bold}
+Estoy sediento del Dios que da la vida.
+{/bold}
+
+Envíame, Señor, tu luz y tu verdad;
+que ellas se conviertan en mi guía
+y hasta tu monte santo me conduzcan,
+allí donde tú habitas.
+
+{bold}
+Estoy sediento del Dios que da la vida.
+{/bold}
+
+Al altar del Señor me acercaré,
+al Dios que es mi alegría,
+y a mi Dios, el Señor, le daré gracias
+al compás de la cítara.
+
+{bold}
+Estoy sediento del Dios que da la vida.
+{/bold}
+
+{O bien, cuando hay bautizos — Isaías 12}
+
+{bold}
+Sacarán agua con gozo de la fuente de salvación.
+{/bold}
+
+El Señor es mi Dios y salvador,
+con él estoy seguro y nada temo.
+El Señor es mi protección y mi fuerza,
+y ha sido mi salvación.
+Sacarán agua con gozo de la fuente de salvación.
+
+{bold}
+Sacarán agua con gozo de la fuente de salvación.
+{/bold}
+
+Den gracias al Señor, invoquen su nombre,
+cuenten a los pueblos sus hazañas,
+proclamen que su nombre es sublime.
+
+{bold}
+Sacarán agua con gozo de la fuente de salvación.
+{/bold}
+
+Alaben al Señor por sus proezas,
+anúncienlas a toda la tierra.
+Griten jubilosos, habitantes de Sión,
+porque el Dios de Israel ha sido grande con ustedes.
+
+{bold}
+Sacarán agua con gozo de la fuente de salvación.
+{/bold}
+
+{O bien, después de la séptima lectura — Salmo 50}
+
+{bold}
+Crea en mí, Señor, un corazón puro.
+{/bold}
+
+Crea en mí, Señor, un corazón puro,
+un espíritu nuevo para cumplir tus mandamientos.
+No me arrojes, Señor, lejos de ti,
+ni retires de mí tu santo espíritu.
+
+{bold}
+Crea en mí, Señor, un corazón puro.
+{/bold}
+
+Devuélveme tu salvación, que regocija,
+y mantén en mí un alma generosa.
+Enseñaré a los descarriados tus caminos
+y volverán a ti los pecadores.
+
+{bold}
+Crea en mí, Señor, un corazón puro.
+{/bold}
+
+Tú, Señor, no te complaces en los sacrificios
+y si te ofreciera un holocausto, no te agradaría.
+Un corazón contrito te presento,
+y a un corazón contrito, tú nunca lo desprecias.
+
+{bold}
+Crea en mí, Señor, un corazón puro.
+{/bold}
+
+{Después de la Epístola — Salmo 117}
+
+{bold}
+Aleluya, Aleluya.
+{/bold}
+
+Te damos gracias, Señor, porque eres bueno,
+porque tu misericordia es eterna.
+Diga la casa de Israel:
+«Su misericordia es eterna».
+
+{bold}
+Aleluya, Aleluya.
+{/bold}
+
+La diestra del Señor es poderosa,
+la diestra del Señor es nuestro orgullo.
+No moriré, continuaré viviendo,
+para contar lo que el Señor ha hecho.
+
+{bold}
+Aleluya, Aleluya.
+{/bold}
+
+La piedra que desecharon los constructores,
+es ahora la piedra angular.
+Esto es obra de la mano del Señor,
+es un milagro patente.
+
+{bold}
+Aleluya, Aleluya.
+{/bold}
+`
+  },
+  {
+    id: "ssem_pascuaA",
+    titulo: "Salmo 117",
+    autor: "",
+    categoria: "semanasanta",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Este es el día del triunfo del Señor. Aleluya.
+{/bold}
+
+Te damos gracias, Señor, porque eres bueno,
+porque tu misericordia es eterna.
+Diga la casa de Israel:
+«Su misericordia es eterna».
+
+{bold}
+Este es el día del triunfo del Señor. Aleluya.
+{/bold}
+
+La diestra del Señor es poderosa,
+la diestra del Señor es nuestro orgullo.
+No moriré, continuaré viviendo,
+para contar lo que el Señor ha hecho.
+
+{bold}
+Este es el día del triunfo del Señor. Aleluya.
+{/bold}
+
+La piedra que desecharon los constructores,
+es ahora la piedra angular.
+Esto es obra de la mano del Señor,
+es un milagro patente.
+
+{bold}
+Este es el día del triunfo del Señor. Aleluya.
+{/bold}
+`
+  },
+
   // TIEMPO PASCUAL
 
   // TIEMPO ORDINARIO (9-34)
@@ -1774,6 +2381,94 @@ Crea en mí, Señor, un corazón puro.
 
 
   // SEMANA SANTA / PASCUA
+
+  {
+    id: "ssem_ramosB",
+    titulo: "Salmo 21",
+    autor: "",
+    categoria: "semanasanta",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Dios mío, Dios mío, ¿por qué me has abandonado?
+{/bold}
+
+Todos los que me ven, de mí se burlan;
+me hacen gestos y dicen:
+«Confiaba en el Señor, pues que él lo salve;
+si de veras lo ama, que lo libre».
+
+{bold}
+Dios mío, Dios mío, ¿por qué me has abandonado?
+{/bold}
+
+Los malvados me cercan por doquiera
+como rabiosos perros.
+Mis manos y mis pies han taladrado
+y se pueden contar todos mis huesos.
+
+{bold}
+Dios mío, Dios mío, ¿por qué me has abandonado?
+{/bold}
+
+Reparten entre sí mis vestiduras
+y se juegan mi túnica a los dados.
+Señor, auxilio mío, ven y ayúdame,
+no te quedes de mí tan alejado.
+
+{bold}
+Dios mío, Dios mío, ¿por qué me has abandonado?
+{/bold}
+
+A mis hermanos contaré tu gloria
+y en la asamblea alabaré tu nombre.
+Que alaben al Señor los que lo temen.
+Que el pueblo de Israel siempre lo adore.
+
+{bold}
+Dios mío, Dios mío, ¿por qué me has abandonado?
+{/bold}
+`
+  },
+  {
+    id: "ssem_pascuaB",
+    titulo: "Salmo 117",
+    autor: "",
+    categoria: "semanasanta",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Este es el día del triunfo del Señor. Aleluya.
+{/bold}
+
+Te damos gracias, Señor, porque eres bueno,
+porque tu misericordia es eterna.
+Diga la casa de Israel:
+«Su misericordia es eterna».
+
+{bold}
+Este es el día del triunfo del Señor. Aleluya.
+{/bold}
+
+La diestra del Señor es poderosa,
+la diestra del Señor es nuestro orgullo.
+No moriré, continuaré viviendo,
+para contar lo que el Señor ha hecho.
+
+{bold}
+Este es el día del triunfo del Señor. Aleluya.
+{/bold}
+
+La piedra que desecharon los constructores,
+es ahora la piedra angular.
+Esto es obra de la mano del Señor,
+es un milagro patente.
+
+{bold}
+Este es el día del triunfo del Señor. Aleluya.
+{/bold}
+`
+  },
 
   // TIEMPO PASCUAL
 
@@ -2698,6 +3393,94 @@ Grandes cosas has hecho por nosotros, Señor.
 
 
   // SEMANA SANTA / PASCUA
+
+  {
+    id: "ssem_ramosC",
+    titulo: "Salmo 21",
+    autor: "",
+    categoria: "semanasanta",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Dios mío, Dios mío, ¿por qué me has abandonado?
+{/bold}
+
+Todos los que me ven, de mí se burlan;
+me hacen gestos y dicen:
+«Confiaba en el Señor, pues que él lo salve;
+si de veras lo ama, que lo libre».
+
+{bold}
+Dios mío, Dios mío, ¿por qué me has abandonado?
+{/bold}
+
+Los malvados me cercan por doquiera
+como rabiosos perros.
+Mis manos y mis pies han taladrado
+y se pueden contar todos mis huesos.
+
+{bold}
+Dios mío, Dios mío, ¿por qué me has abandonado?
+{/bold}
+
+Reparten entre sí mis vestiduras
+y se juegan mi túnica a los dados.
+Señor, auxilio mío, ven y ayúdame,
+no te quedes de mí tan alejado.
+
+{bold}
+Dios mío, Dios mío, ¿por qué me has abandonado?
+{/bold}
+
+A mis hermanos contaré tu gloria
+y en la asamblea alabaré tu nombre.
+Que alaben al Señor los que lo temen.
+Que el pueblo de Israel siempre lo adore.
+
+{bold}
+Dios mío, Dios mío, ¿por qué me has abandonado?
+{/bold}
+`
+  },
+  {
+    id: "ssem_pascuaC",
+    titulo: "Salmo 117",
+    autor: "",
+    categoria: "semanasanta",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Este es el día del triunfo del Señor. Aleluya.
+{/bold}
+
+Te damos gracias, Señor, porque eres bueno,
+porque tu misericordia es eterna.
+Diga la casa de Israel:
+«Su misericordia es eterna».
+
+{bold}
+Este es el día del triunfo del Señor. Aleluya.
+{/bold}
+
+La diestra del Señor es poderosa,
+la diestra del Señor es nuestro orgullo.
+No moriré, continuaré viviendo,
+para contar lo que el Señor ha hecho.
+
+{bold}
+Este es el día del triunfo del Señor. Aleluya.
+{/bold}
+
+La piedra que desecharon los constructores,
+es ahora la piedra angular.
+Esto es obra de la mano del Señor,
+es un milagro patente.
+
+{bold}
+Este es el día del triunfo del Señor. Aleluya.
+{/bold}
+`
+  },
 
   // TIEMPO PASCUAL
 
