@@ -22,11 +22,26 @@ const datosLiturgicos = {
 
         // CUARESMA
         { id: "a_cenizas", nombre: "Miércoles de Cenizas", cantos: [0] },
-        { id: "a_cua_1", nombre: "1º Domingo de Cuaresma", cantos: [0] },
-        { id: "a_cua_2", nombre: "2º Domingo de Cuaresma", cantos: [0] },
-        { id: "a_cua_3", nombre: "3º Domingo de Cuaresma", cantos: [0] },
-        { id: "a_cua_4", nombre: "4º Domingo de Cuaresma", cantos: [0] },
-        { id: "a_cua_5", nombre: "5º Domingo de Cuaresma", cantos: [0] },
+        { id: "a_cua_1", nombre: "1º Domingo de Cuaresma",
+            cantos: [
+                    { momento: "Salmo", id: "scua1A" }
+            ] },
+        { id: "a_cua_2", nombre: "2º Domingo de Cuaresma",
+            cantos: [
+                    { momento: "Salmo", id: "scua2A" }
+            ] },
+        { id: "a_cua_3", nombre: "3º Domingo de Cuaresma",
+            cantos: [
+                    { momento: "Salmo", id: "scua3A" }
+            ] },
+        { id: "a_cua_4", nombre: "4º Domingo de Cuaresma",
+            cantos: [
+                    { momento: "Salmo", id: "scua4A" }
+            ] },
+        { id: "a_cua_5", nombre: "5º Domingo de Cuaresma",
+            cantos: [
+                    { momento: "Salmo", id: "scua5A" }
+            ] },
 
         // SEMANA SANTA / PASCUA
         { id: "a_ramos", nombre: "Domingo de Ramos",
@@ -362,11 +377,26 @@ const datosLiturgicos = {
         { id: "b_to_8", nombre: "8º Domingo del Tiempo Ordinario", cantos: [0] },
 
         // CUARESMA
-        { id: "b_cua_1", nombre: "1º Domingo de Cuaresma", cantos: [0] },
-        { id: "b_cua_2", nombre: "2º Domingo de Cuaresma", cantos: [0] },
-        { id: "b_cua_3", nombre: "3º Domingo de Cuaresma", cantos: [0] },
-        { id: "b_cua_4", nombre: "4º Domingo de Cuaresma", cantos: [0] },
-        { id: "b_cua_5", nombre: "5º Domingo de Cuaresma", cantos: [0] },
+        { id: "b_cua_1", nombre: "1º Domingo de Cuaresma",
+            cantos: [
+                    { momento: "Salmo", id: "scua1B" }
+            ] },
+        { id: "b_cua_2", nombre: "2º Domingo de Cuaresma",
+            cantos: [
+                    { momento: "Salmo", id: "scua2B" }
+            ] },
+        { id: "b_cua_3", nombre: "3º Domingo de Cuaresma",
+            cantos: [
+                    { momento: "Salmo", id: "scua3B" }
+            ] },
+        { id: "b_cua_4", nombre: "4º Domingo de Cuaresma",
+            cantos: [
+                    { momento: "Salmo", id: "scua4B" }
+            ] },
+        { id: "b_cua_5", nombre: "5º Domingo de Cuaresma",
+            cantos: [
+                    { momento: "Salmo", id: "scua5B" }
+            ] },
 
         { id: "b_ramos", nombre: "Domingo de Ramos",
             cantos: [
@@ -401,11 +431,26 @@ const datosLiturgicos = {
             cantos: [0]
         })),
 
-        { id: "c_cua_1", nombre: "1º Domingo de Cuaresma", cantos: [0] },
-        { id: "c_cua_2", nombre: "2º Domingo de Cuaresma", cantos: [0] },
-        { id: "c_cua_3", nombre: "3º Domingo de Cuaresma", cantos: [0] },
-        { id: "c_cua_4", nombre: "4º Domingo de Cuaresma", cantos: [0] },
-        { id: "c_cua_5", nombre: "5º Domingo de Cuaresma", cantos: [0] },
+        { id: "c_cua_1", nombre: "1º Domingo de Cuaresma",
+            cantos: [
+                    { momento: "Salmo", id: "scua1C" }
+            ] },
+        { id: "c_cua_2", nombre: "2º Domingo de Cuaresma",
+            cantos: [
+                    { momento: "Salmo", id: "scua2C" }
+            ] },
+        { id: "c_cua_3", nombre: "3º Domingo de Cuaresma",
+            cantos: [
+                    { momento: "Salmo", id: "scua3C" }
+            ] },
+        { id: "c_cua_4", nombre: "4º Domingo de Cuaresma",
+            cantos: [
+                    { momento: "Salmo", id: "scua4C" }
+            ] },
+        { id: "c_cua_5", nombre: "5º Domingo de Cuaresma",
+            cantos: [
+                    { momento: "Salmo", id: "scua5C" }
+            ] },
 
         { id: "c_ramos", nombre: "Domingo de Ramos",
             cantos: [
