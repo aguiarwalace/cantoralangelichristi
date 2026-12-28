@@ -221,6 +221,7 @@
     <script src="lista_canciones.js"></script>
     <script src="salmo.js"></script>
     <script src="secuencias.js"></script>
+    <script src="aclamaciones.js"></script>
     <script src="calendario.js"></script>
     <script src="script.js"></script> 
     
@@ -293,16 +294,20 @@ function mostrarMisa() {
             const songId = typeof item === 'object' ? item.id : item;
             const momentoNombre = typeof item === 'object' ? item.momento : '';
 
-            // Un id de texto es un salmo de salmo.js (p. ej. "sadv2B") o una
-            // secuencia de secuencias.js (p. ej. "sec_pascua"); un id numérico
-            // es un canto de lista_canciones.js.
+            // Un id de texto es un salmo de salmo.js (p. ej. "sadv2B"), una
+            // secuencia de secuencias.js (p. ej. "sec_pascua") o una aclamación
+            // de aclamaciones.js (p. ej. "aadv1A"); un id numérico es un canto
+            // de lista_canciones.js.
             const esSecuencia = typeof songId === 'string' && songId.startsWith('sec_');
-            const esSalmo = typeof songId === 'string' && !esSecuencia;
+            const esAclamacion = typeof songId === 'string' && /^a(adv|nav|ord|cua|sem|sol)/.test(songId);
+            const esSalmo = typeof songId === 'string' && !esSecuencia && !esAclamacion;
             const song = esSecuencia
                 ? (typeof secuencias !== 'undefined' ? secuencias.find(s => s.id === songId) : undefined)
-                : esSalmo
-                    ? (typeof salmos !== 'undefined' ? salmos.find(s => s.id === songId) : undefined)
-                    : canciones.find(s => s.id === songId);
+                : esAclamacion
+                    ? (typeof aclamaciones !== 'undefined' ? aclamaciones.find(s => s.id === songId) : undefined)
+                    : esSalmo
+                        ? (typeof salmos !== 'undefined' ? salmos.find(s => s.id === songId) : undefined)
+                        : canciones.find(s => s.id === songId);
             if (song) {
                 const tonoBaseInicial = song.tonoOriginal.split('(')[0].trim();
                 const escalaInicial = tonosConBemolesLocal.includes(tonoBaseInicial) ? escalaBemolesLocal : escalaSostenidosLocal;
@@ -315,14 +320,14 @@ function mostrarMisa() {
                         ${momentoNombre ? `<span style="background: var(--primary, #004488); color: white; padding: 3px 8px; border-radius: 4px; font-size: 0.75rem; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px; display: inline-block; margin-bottom: 8px;">${momentoNombre}</span>` : ''}
                         <div class="song-header-top">
                             <h3 style="margin:0;">${song.titulo}</h3>
-                            ${(esSalmo || esSecuencia) ? '' : `<div class="controles-tono">
+                            ${(esSalmo || esSecuencia || esAclamacion) ? '' : `<div class="controles-tono">
                                 <button onclick="cambiarTonoLocal(${song.id}, -1)">-</button>
                                 <button onclick="cambiarTonoLocal(${song.id}, 0)">⟳</button>
                                 <button onclick="cambiarTonoLocal(${song.id}, 1)">+</button>
                             </div>`}
                         </div>
                         <div class="song-header-meta">
-                            ${esSecuencia ? `<span style="font-style: italic;">${songId === 'sec_pregon_pascual' ? 'Pregón Pascual' : 'Secuencia'}</span>` : esSalmo ? `<span style="font-style: italic;">Salmo responsorial</span>` : `<span style="font-style: italic;">Autor: ${song.autor || 'Desconocido'}</span>
+                            ${esAclamacion ? `<span style="font-style: italic;">Aclamación al Evangelio</span>` : esSecuencia ? `<span style="font-style: italic;">${songId === 'sec_pregon_pascual' ? 'Pregón Pascual' : 'Secuencia'}</span>` : esSalmo ? `<span style="font-style: italic;">Salmo responsorial</span>` : `<span style="font-style: italic;">Autor: ${song.autor || 'Desconocido'}</span>
                             <span style="background: rgba(128,128,128,0.15); padding: 3px 8px; border-radius: 5px; font-weight: bold;">
                                 Tono: <span id="tono-label-${song.id}">${song.tonoOriginal}</span>
                             </span>`}
