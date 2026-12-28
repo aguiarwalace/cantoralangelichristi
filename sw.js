@@ -1,6 +1,6 @@
 // Cantoral Online Angeli Christi - Service Worker (sw.js)
 // IMPORTANTE: Incrementa este número de versión cada vez que hagas cambios en el código o canciones.
-const CACHE_NAME = 'cantoral-angeli-v20261228-2';
+const CACHE_NAME = 'cantoral-angeli-v20261228-3';
 
 // Lista de archivos esenciales que se guardarán para el uso sin internet
 const ASSETS_TO_CACHE = [
@@ -19,6 +19,9 @@ const ASSETS_TO_CACHE = [
     './img/angeli_christi_logo_blc.png',
     './img/angeli_christi_logo.ico',
     './img/banner.png',
+    './img/banner-movil.webp',
+    './img/banner-tablet.webp',
+    './img/banner-escritorio.webp',
     './pdf/preces-leoninas.pdf',
     './fonts/Thelorin.otf',
     './tuner/tuner.html',
