@@ -1428,6 +1428,229 @@ Este es el día del triunfo del Señor. Aleluya.
 
   // TIEMPO PASCUAL
 
+  {
+    id: "spas2A",
+    titulo: "Salmo 117",
+    autor: "",
+    categoria: "pascual",
+    tonoOriginal: "",
+    letra: `
+{bold}
+La misericordia del Señor es eterna. Aleluya.
+{/bold}
+
+Diga la casa de Israel: «Su misericordia es eterna».
+Diga la casa de Aarón: «Su misericordia es eterna».
+Digan los que temen al Señor: «Su misericordia es eterna».
+
+{bold}
+La misericordia del Señor es eterna. Aleluya.
+{/bold}
+
+Querían a empujones derribarme, pero Dios me ayudó.
+El Señor es mi fuerza y mi alegría,
+en el Señor está mi salvación.
+
+{bold}
+La misericordia del Señor es eterna. Aleluya.
+{/bold}
+
+La piedra que desecharon los constructores,
+es ahora la piedra angular.
+Esto es obra de la mano del Señor,
+es un milagro patente.
+Este es el día del triunfo del Señor,
+día de júbilo y de gozo.
+
+{bold}
+La misericordia del Señor es eterna. Aleluya.
+{/bold}
+`
+  },
+  {
+    id: "spas3A",
+    titulo: "Salmo 15",
+    autor: "",
+    categoria: "pascual",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Enséñanos, Señor, el camino de la vida. Aleluya.
+{/bold}
+
+Protégeme, Dios mío, pues eres mi refugio.
+Yo siempre he dicho que tú eres mi Señor.
+El Señor es la parte que me ha tocado en herencia:
+mi vida está en sus manos.
+
+{bold}
+Enséñanos, Señor, el camino de la vida. Aleluya.
+{/bold}
+
+Bendeciré al Señor, que me aconseja,
+hasta de noche me instruye internamente.
+Tengo siempre presente al Señor
+y con él a mi lado, jamás tropezaré.
+
+{bold}
+Enséñanos, Señor, el camino de la vida. Aleluya.
+{/bold}
+
+Por eso se me alegran el corazón y el alma
+y mi cuerpo vivirá tranquilo,
+porque tú no me abandonarás a la muerte
+ni dejarás que sufra yo la corrupción.
+
+{bold}
+Enséñanos, Señor, el camino de la vida. Aleluya.
+{/bold}
+
+Enséñame el camino de la vida,
+sáciame de gozo en tu presencia
+y de alegría perpetua junto a ti.
+
+{bold}
+Enséñanos, Señor, el camino de la vida. Aleluya.
+{/bold}
+`
+  },
+  {
+    id: "spas4A",
+    titulo: "Salmo 22",
+    autor: "",
+    categoria: "pascual",
+    tonoOriginal: "",
+    letra: `
+{bold}
+El Señor es mi pastor, nada me faltará.
+{/bold}
+
+El Señor es mi pastor, nada me falta;
+en verdes praderas me hace reposar
+y hacia fuentes tranquilas me conduce
+para reparar mis fuerzas.
+
+{bold}
+El Señor es mi pastor, nada me faltará.
+{/bold}
+
+Por ser un Dios fiel a sus promesas,
+me guía por el sendero recto;
+así, aunque camine por cañadas oscuras,
+nada temo, porque tú estás conmigo,
+tu vara y tu cayado me dan seguridad.
+
+{bold}
+El Señor es mi pastor, nada me faltará.
+{/bold}
+
+Tú mismo me preparas la mesa,
+a despecho de mis adversarios;
+me unges la cabeza con perfume
+y llenas mi copa hasta los bordes.
+
+{bold}
+El Señor es mi pastor, nada me faltará.
+{/bold}
+
+Tu bondad y tu misericordia me acompañarán
+todos los días de mi vida;
+y viviré en la casa del Señor
+por años sin término.
+
+{bold}
+El Señor es mi pastor, nada me faltará.
+{/bold}
+`
+  },
+  {
+    id: "spas5A",
+    titulo: "Salmo 32",
+    autor: "",
+    categoria: "pascual",
+    tonoOriginal: "",
+    letra: `
+{bold}
+El Señor cuida de aquellos que lo temen. Aleluya.
+{/bold}
+
+Que los justos aclamen al Señor;
+es propio de los justos alabarlo.
+Demos gracias a Dios al son del arpa,
+que la lira acompañe nuestros cantos.
+
+{bold}
+El Señor cuida de aquellos que lo temen. Aleluya.
+{/bold}
+
+Sincera es la palabra del Señor
+y todas sus acciones son leales.
+Él ama la justicia y el derecho,
+la tierra llena está de sus bondades.
+
+{bold}
+El Señor cuida de aquellos que lo temen. Aleluya.
+{/bold}
+
+Cuida el Señor de aquellos que lo temen
+y en su bondad confían;
+los salva de la muerte
+y en épocas de hambre les da vida.
+
+{bold}
+El Señor cuida de aquellos que lo temen. Aleluya.
+{/bold}
+`
+  },
+  {
+    id: "spas6A",
+    titulo: "Salmo 65",
+    autor: "",
+    categoria: "pascual",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Las obras del Señor son admirables. Aleluya.
+{/bold}
+
+Que aclame al Señor toda la tierra.
+Celebremos su gloria y su poder,
+cantemos un himno de alabanza,
+digamos al Señor: «Tu obra es admirable».
+
+{bold}
+Las obras del Señor son admirables. Aleluya.
+{/bold}
+
+Que se postre ante ti la tierra entera
+y celebre con cánticos tu nombre.
+Admiremos las obras del Señor,
+los prodigios que ha hecho por los hombres.
+
+{bold}
+Las obras del Señor son admirables. Aleluya.
+{/bold}
+
+Él transformó el mar Rojo en tierra firme
+y los hizo cruzar el Jordán a pie enjuto.
+Llenémonos por eso de gozo y gratitud:
+el Señor es eterno y poderoso.
+
+{bold}
+Las obras del Señor son admirables. Aleluya.
+{/bold}
+
+Cuantos temen a Dios, vengan y escuchen,
+y les diré lo que ha hecho por mí.
+Bendito sea Dios, que no rechazó mi súplica,
+ni me retiró su gracia.
+
+{bold}
+Las obras del Señor son admirables. Aleluya.
+{/bold}
+`
+  },
+
   // TIEMPO ORDINARIO (9-34)
 
   // CICLO B
@@ -2295,6 +2518,209 @@ Este es el día del triunfo del Señor. Aleluya.
   },
 
   // TIEMPO PASCUAL
+
+  {
+    id: "spas2B",
+    titulo: "Salmo 117",
+    autor: "",
+    categoria: "pascual",
+    tonoOriginal: "",
+    letra: `
+{bold}
+La misericordia del Señor es eterna. Aleluya.
+{/bold}
+
+Diga la casa de Israel: «Su misericordia es eterna».
+Diga la casa de Aarón: «Su misericordia es eterna».
+Digan los que temen al Señor: «Su misericordia es eterna».
+
+{bold}
+La misericordia del Señor es eterna. Aleluya.
+{/bold}
+
+La diestra del Señor es poderosa,
+la diestra del Señor es nuestro orgullo.
+No moriré, continuaré viviendo
+para contar lo que el Señor ha hecho.
+Me castigó, me castigó el Señor;
+pero no me abandonó a la muerte.
+
+{bold}
+La misericordia del Señor es eterna. Aleluya.
+{/bold}
+
+La piedra que desecharon los constructores,
+es ahora la piedra angular.
+Esto es obra de la mano del Señor,
+es un milagro patente.
+Éste es el día del triunfo del Señor,
+día de júbilo y de gozo.
+
+{bold}
+La misericordia del Señor es eterna. Aleluya.
+{/bold}
+`
+  },
+  {
+    id: "spas3B",
+    titulo: "Salmo 4",
+    autor: "",
+    categoria: "pascual",
+    tonoOriginal: "",
+    letra: `
+{bold}
+En ti, Señor, confío. Aleluya.
+{/bold}
+
+Tú que conoces lo justo de mi causa,
+Señor, responde a mi clamor.
+Tú que me has sacado con bien de mis angustias,
+apiádate y escucha mi oración.
+
+{bold}
+En ti, Señor, confío. Aleluya.
+{/bold}
+
+Admirable en bondad
+ha sido el Señor para conmigo,
+y siempre que lo invoco me ha escuchado;
+por eso en él confío.
+
+{bold}
+En ti, Señor, confío. Aleluya.
+{/bold}
+
+En paz, Señor, me acuesto
+y duermo en paz,
+pues sólo tú, Señor,
+eres mi tranquilidad.
+
+{bold}
+En ti, Señor, confío. Aleluya.
+{/bold}
+`
+  },
+  {
+    id: "spas4B",
+    titulo: "Salmo 117",
+    autor: "",
+    categoria: "pascual",
+    tonoOriginal: "",
+    letra: `
+{bold}
+La piedra que desecharon los constructores es ahora la piedra angular. Aleluya.
+{/bold}
+
+Te damos gracias, Señor, porque eres bueno,
+porque tu misericordia es eterna.
+Más vale refugiarse en el Señor,
+que poner en los hombres la confianza;
+más vale refugiarse en el Señor,
+que buscar con los fuertes una alianza.
+
+{bold}
+La piedra que desecharon los constructores es ahora la piedra angular. Aleluya.
+{/bold}
+
+Te doy gracias, Señor, pues me escuchaste
+y fuiste para mí la salvación.
+La piedra que desecharon los constructores,
+es ahora la piedra angular.
+Esto es obra de la mano del Señor,
+es un milagro patente.
+
+{bold}
+La piedra que desecharon los constructores es ahora la piedra angular. Aleluya.
+{/bold}
+
+Bendito el que viene en nombre del Señor.
+Que Dios desde su templo nos bendiga.
+Tú eres mi Dios, y te doy gracias.
+Tú eres mi Dios, y yo te alabo.
+Te damos gracias, Señor, porque eres bueno,
+porque tu misericordia es eterna.
+
+{bold}
+La piedra que desecharon los constructores es ahora la piedra angular. Aleluya.
+{/bold}
+`
+  },
+  {
+    id: "spas5B",
+    titulo: "Salmo 21",
+    autor: "",
+    categoria: "pascual",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Bendito sea el Señor. Aleluya.
+{/bold}
+
+Le cumpliré mis promesas al Señor
+delante de sus fieles.
+Los pobres comerán hasta saciarse
+y alabarán al Señor los que lo buscan:
+su corazón ha de vivir para siempre.
+
+{bold}
+Bendito sea el Señor. Aleluya.
+{/bold}
+
+Recordarán al Señor y volverán a él
+desde los últimos lugares del mundo;
+en su presencia se postrarán
+todas las familias de los pueblos.
+Sólo ante él se postrarán todos los que mueren.
+
+{bold}
+Bendito sea el Señor. Aleluya.
+{/bold}
+
+Mi descendencia lo servirá
+y le contará a la siguiente generación,
+al pueblo que ha de nacer: la justicia del Señor
+y todo lo que él ha hecho.
+
+{bold}
+Bendito sea el Señor. Aleluya.
+{/bold}
+`
+  },
+  {
+    id: "spas6B",
+    titulo: "Salmo 97",
+    autor: "",
+    categoria: "pascual",
+    tonoOriginal: "",
+    letra: `
+{bold}
+El Señor nos ha mostrado su amor y su lealtad. Aleluya.
+{/bold}
+
+Cantemos al Señor un canto nuevo, pues ha hecho maravillas.
+Su diestra y su santo brazo le han dado la victoria.
+
+{bold}
+El Señor nos ha mostrado su amor y su lealtad. Aleluya.
+{/bold}
+
+El Señor ha dado a conocer su victoria
+y ha revelado a las naciones su justicia.
+Una vez más ha demostrado Dios su amor y su lealtad
+hacia Israel.
+
+{bold}
+El Señor nos ha mostrado su amor y su lealtad. Aleluya.
+{/bold}
+
+La tierra entera ha contemplado la victoria de nuestro Dios.
+Que todos los pueblos y naciones aclamen con júbilo al Señor.
+
+{bold}
+El Señor nos ha mostrado su amor y su lealtad. Aleluya.
+{/bold}
+`
+  },
 
   // TIEMPO ORDINARIO (9-34)
 
@@ -3220,6 +3646,202 @@ Este es el día del triunfo del Señor. Aleluya.
 
   // TIEMPO PASCUAL
 
+  {
+    id: "spas2C",
+    titulo: "Salmo 117",
+    autor: "",
+    categoria: "pascual",
+    tonoOriginal: "",
+    letra: `
+{bold}
+La misericordia del Señor es eterna. Aleluya.
+{/bold}
+
+Diga la casa de Israel: «Su misericordia es eterna».
+Diga la casa de Aarón: «Su misericordia es eterna».
+Digan los que temen al Señor: «Su misericordia es eterna».
+
+{bold}
+La misericordia del Señor es eterna. Aleluya.
+{/bold}
+
+La piedra que desecharon los constructores,
+es ahora la piedra angular.
+Esto es obra de la mano del Señor,
+es un milagro patente.
+Este es el día del triunfo del Señor,
+día de júbilo y de gozo.
+
+{bold}
+La misericordia del Señor es eterna. Aleluya.
+{/bold}
+
+Libéranos, Señor, y danos tu victoria.
+Bendito el que viene en nombre del Señor.
+Que Dios desde su templo nos bendiga.
+Que el Señor, nuestro Dios, nos ilumine.
+
+{bold}
+La misericordia del Señor es eterna. Aleluya.
+{/bold}
+`
+  },
+  {
+    id: "spas3C",
+    titulo: "Salmo 29",
+    autor: "",
+    categoria: "pascual",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Te alabaré, Señor, eternamente. Aleluya.
+{/bold}
+
+Te alabaré, Señor,
+pues no dejaste que se rieran de mí mis enemigos.
+Tú, Señor, me salvaste de la muerte
+y a punto de morir, me reviviste.
+
+{bold}
+Te alabaré, Señor, eternamente. Aleluya.
+{/bold}
+
+Alaben al Señor quienes lo aman,
+den gracias a su nombre,
+porque su ira dura un solo instante
+y su bondad, toda la vida.
+El llanto nos visita por la tarde;
+por la mañana, el júbilo.
+
+{bold}
+Te alabaré, Señor, eternamente. Aleluya.
+{/bold}
+
+Escúchame, Señor, y compadécete;
+Señor, ven en mi ayuda.
+Convertiste mi duelo en alegría,
+te alabaré por eso eternamente.
+
+{bold}
+Te alabaré, Señor, eternamente. Aleluya.
+{/bold}
+`
+  },
+  {
+    id: "spas4C",
+    titulo: "Salmo 99",
+    autor: "",
+    categoria: "pascual",
+    tonoOriginal: "",
+    letra: `
+{bold}
+El Señor es nuestro Dios y nosotros su pueblo. Aleluya.
+{/bold}
+
+Alabemos a Dios todos los hombres,
+sirvamos al Señor con alegría
+y con júbilo entremos en su templo.
+
+{bold}
+El Señor es nuestro Dios y nosotros su pueblo. Aleluya.
+{/bold}
+
+Reconozcamos que el Señor es Dios,
+que él fue quien nos hizo y somos suyos,
+que somos su pueblo y su rebaño.
+
+{bold}
+El Señor es nuestro Dios y nosotros su pueblo. Aleluya.
+{/bold}
+
+Porque el Señor es bueno, bendigámoslo,
+porque es eterna su misericordia
+y su fidelidad nunca se acaba.
+
+{bold}
+El Señor es nuestro Dios y nosotros su pueblo. Aleluya.
+{/bold}
+`
+  },
+  {
+    id: "spas5C",
+    titulo: "Salmo 144",
+    autor: "",
+    categoria: "pascual",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Bendeciré al Señor eternamente. Aleluya.
+{/bold}
+
+El Señor es compasivo y misericordioso,
+lento para enojarse y generoso para perdonar.
+Bueno es el Señor para con todos
+y su amor se extiende a todas sus creaturas.
+
+{bold}
+Bendeciré al Señor eternamente. Aleluya.
+{/bold}
+
+Que te alaben, Señor, todas tus obras
+y que todos tus fieles te bendigan.
+Que proclamen la gloria de tu reino
+y den a conocer tus maravillas.
+
+{bold}
+Bendeciré al Señor eternamente. Aleluya.
+{/bold}
+
+Que muestren a los hombres tus proezas,
+el esplendor y la gloria de tu reino.
+Tu reino, Señor, es para siempre,
+y tu imperio, por todas las generaciones.
+
+{bold}
+Bendeciré al Señor eternamente. Aleluya.
+{/bold}
+`
+  },
+  {
+    id: "spas6C",
+    titulo: "Salmo 66",
+    autor: "",
+    categoria: "pascual",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Que te alaben, Señor, todos los pueblos. Aleluya.
+{/bold}
+
+Ten piedad de nosotros y bendícenos;
+vuelve, Señor, tus ojos a nosotros.
+Que conozca la tierra tu bondad
+y los pueblos tu obra salvadora.
+
+{bold}
+Que te alaben, Señor, todos los pueblos. Aleluya.
+{/bold}
+
+Las naciones con júbilo te canten,
+porque juzgas al mundo con justicia;
+con equidad tú juzgas a los pueblos
+y riges en la tierra a las naciones.
+
+{bold}
+Que te alaben, Señor, todos los pueblos. Aleluya.
+{/bold}
+
+Que te alaben, Señor, todos los pueblos,
+que los pueblos te aclamen todos juntos.
+Que nos bendiga Dios
+y que le rinda honor el mundo entero.
+
+{bold}
+Que te alaben, Señor, todos los pueblos. Aleluya.
+{/bold}
+`
+  },
+
   // TIEMPO ORDINARIO (9-34)
 
   // SOLEMNIDADES
@@ -3578,6 +4200,89 @@ a la gran asamblea.
 
 {bold}
 Aquí estoy, Señor, para hacer tu voluntad.
+{/bold}
+`
+  },
+
+  // Ascensión del Señor
+  {
+    id: "ssol_ascension",
+    titulo: "Salmo 46",
+    autor: "",
+    categoria: "solemnidades",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Entre voces de júbilo, Dios asciende a su trono. Aleluya.
+{/bold}
+
+Aplaudan, pueblos todos;
+aclamen al Señor, de gozo llenos;
+que el Señor, el Altísimo, es terrible
+y de toda la tierra, rey supremo.
+
+{bold}
+Entre voces de júbilo, Dios asciende a su trono. Aleluya.
+{/bold}
+
+Entre voces de júbilo y trompetas,
+Dios, el Señor, asciende hasta su trono.
+Cantemos en honor de nuestro Dios,
+al rey honremos y cantemos todos.
+
+{bold}
+Entre voces de júbilo, Dios asciende a su trono. Aleluya.
+{/bold}
+
+Porque Dios es el rey del universo,
+cantemos el mejor de nuestros cantos.
+Reina Dios sobre todas las naciones
+desde su trono santo.
+
+{bold}
+Entre voces de júbilo, Dios asciende a su trono. Aleluya.
+{/bold}
+`
+  },
+
+
+  // Pentecostés
+  {
+    id: "ssol_pentecostes",
+    titulo: "Salmo 103",
+    autor: "",
+    categoria: "solemnidades",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Envía, Señor, tu Espíritu a renovar la tierra. Aleluya.
+{/bold}
+
+Bendice al Señor, alma mía;
+Señor y Dios mío, inmensa es tu grandeza.
+¡Qué numerosas son tus obras, Señor!
+La tierra llena está de tus creaturas.
+
+{bold}
+Envía, Señor, tu Espíritu a renovar la tierra. Aleluya.
+{/bold}
+
+Si retiras tu aliento,
+toda creatura muere y vuelve al polvo.
+Pero envías tu espíritu, que da vida,
+y renuevas el aspecto de la tierra.
+
+{bold}
+Envía, Señor, tu Espíritu a renovar la tierra. Aleluya.
+{/bold}
+
+Que Dios sea glorificado para siempre
+y se goce en sus creaturas.
+Ojalá que le agraden mis palabras
+y yo me alegraré en el Señor.
+
+{bold}
+Envía, Señor, tu Espíritu a renovar la tierra. Aleluya.
 {/bold}
 `
   },

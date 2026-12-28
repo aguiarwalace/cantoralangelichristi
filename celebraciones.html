@@ -299,7 +299,7 @@ function mostrarMisa() {
             // de aclamaciones.js (p. ej. "aadv1A"); un id numérico es un canto
             // de lista_canciones.js.
             const esSecuencia = typeof songId === 'string' && songId.startsWith('sec_');
-            const esAclamacion = typeof songId === 'string' && /^a(adv|nav|ord|cua|sem|sol)/.test(songId);
+            const esAclamacion = typeof songId === 'string' && /^a(adv|nav|ord|cua|sem|pas|sol)/.test(songId);
             const esSalmo = typeof songId === 'string' && !esSecuencia && !esAclamacion;
             const song = esSecuencia
                 ? (typeof secuencias !== 'undefined' ? secuencias.find(s => s.id === songId) : undefined)

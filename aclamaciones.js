@@ -266,6 +266,62 @@ Cristo, nuestro cordero pascual, ha sido inmolado; celebremos, pues, la Pascua.
 
   // TIEMPO PASCUAL
 
+  {
+    id: "apas2A",
+    titulo: "Aclamación al Evangelio (Jn 20, 29)",
+    autor: "",
+    categoria: "aclamaciones",
+    tonoOriginal: "",
+    letra: `
+Tomás, tú crees porque me has visto;
+dichosos los que creen sin haberme visto, dice el Señor.
+`
+  },
+  {
+    id: "apas3A",
+    titulo: "Aclamación al Evangelio (Cfr. Lc 24, 32)",
+    autor: "",
+    categoria: "aclamaciones",
+    tonoOriginal: "",
+    letra: `
+Señor Jesús, haz que comprendamos las Escrituras.
+Enciende nuestro corazón mientras nos hablas.
+`
+  },
+  {
+    id: "apas4A",
+    titulo: "Aclamación al Evangelio (Jn 10, 14)",
+    autor: "",
+    categoria: "aclamaciones",
+    tonoOriginal: "",
+    letra: `
+Yo soy el buen pastor, dice el Señor;
+yo conozco a mis ovejas y ellas me conocen a mí.
+`
+  },
+  {
+    id: "apas5A",
+    titulo: "Aclamación al Evangelio (Jn 14, 6)",
+    autor: "",
+    categoria: "aclamaciones",
+    tonoOriginal: "",
+    letra: `
+Yo soy el camino, la verdad y la vida;
+nadie va al Padre si no es por mí, dice el Señor.
+`
+  },
+  {
+    id: "apas6A",
+    titulo: "Aclamación al Evangelio (Jn 14, 23)",
+    autor: "",
+    categoria: "aclamaciones",
+    tonoOriginal: "",
+    letra: `
+El que me ama, cumplirá mi palabra, dice el Señor;
+y mi Padre lo amará y vendremos a él.
+`
+  },
+
   // TIEMPO ORDINARIO (9-34)
 
 
@@ -503,6 +559,62 @@ Cristo, nuestro cordero pascual, ha sido inmolado; celebremos, pues, la Pascua.
   },
 
   // TIEMPO PASCUAL
+
+  {
+    id: "apas2B",
+    titulo: "Aclamación al Evangelio (Jn 20, 29)",
+    autor: "",
+    categoria: "aclamaciones",
+    tonoOriginal: "",
+    letra: `
+Tomás, tú crees porque me has visto;
+dichosos los que creen sin haberme visto, dice el Señor.
+`
+  },
+  {
+    id: "apas3B",
+    titulo: "Aclamación al Evangelio (Cfr. Lc 24, 32)",
+    autor: "",
+    categoria: "aclamaciones",
+    tonoOriginal: "",
+    letra: `
+Señor Jesús, haz que comprendamos la Sagrada Escritura.
+Enciende nuestro corazón mientras nos hablas.
+`
+  },
+  {
+    id: "apas4B",
+    titulo: "Aclamación al Evangelio (Jn 10, 14)",
+    autor: "",
+    categoria: "aclamaciones",
+    tonoOriginal: "",
+    letra: `
+Yo soy el buen pastor, dice el Señor;
+yo conozco a mis ovejas y ellas me conocen a mí.
+`
+  },
+  {
+    id: "apas5B",
+    titulo: "Aclamación al Evangelio (Jn 15, 4a. 5b)",
+    autor: "",
+    categoria: "aclamaciones",
+    tonoOriginal: "",
+    letra: `
+Permanezcan en mí y yo en ustedes, dice el Señor;
+el que permanece en mí da fruto abundante.
+`
+  },
+  {
+    id: "apas6B",
+    titulo: "Aclamación al Evangelio (Jn 14, 23)",
+    autor: "",
+    categoria: "aclamaciones",
+    tonoOriginal: "",
+    letra: `
+El que me ama, cumplirá mi palabra, dice el Señor;
+y mi Padre lo amará y vendremos a él.
+`
+  },
 
   // TIEMPO ORDINARIO (9-34)
 
@@ -742,6 +854,67 @@ Cristo, nuestro cordero pascual, ha sido inmolado; celebremos, pues, la Pascua.
 
   // TIEMPO PASCUAL
 
+  {
+    id: "apas2C",
+    titulo: "Aclamación al Evangelio (Jn 20, 29)",
+    autor: "",
+    categoria: "aclamaciones",
+    tonoOriginal: "",
+    letra: `
+Tomás, tú crees porque me has visto;
+dichosos los que creen sin haberme visto,
+dice el Señor.
+`
+  },
+  {
+    id: "apas3C",
+    titulo: "Aclamación al Evangelio",
+    autor: "",
+    categoria: "aclamaciones",
+    tonoOriginal: "",
+    letra: `
+Resucitó Cristo, que creó todas las cosas
+y se compadeció de todos los hombres.
+`
+  },
+  {
+    id: "apas4C",
+    titulo: "Aclamación al Evangelio (Jn 10, 14)",
+    autor: "",
+    categoria: "aclamaciones",
+    tonoOriginal: "",
+    letra: `
+Yo soy el buen pastor, dice el Señor;
+yo conozco a mis ovejas
+y ellas me conocen a mí.
+`
+  },
+  {
+    id: "apas5C",
+    titulo: "Aclamación al Evangelio (Jn 13, 34)",
+    autor: "",
+    categoria: "aclamaciones",
+    tonoOriginal: "",
+    letra: `
+Les doy un mandamiento nuevo,
+dice el Señor,
+que se amen los unos a los otros,
+como yo los he amado.
+`
+  },
+  {
+    id: "apas6C",
+    titulo: "Aclamación al Evangelio (Jn 14, 23)",
+    autor: "",
+    categoria: "aclamaciones",
+    tonoOriginal: "",
+    letra: `
+El que me ama, cumplirá mi palabra, dice el Señor;
+y mi Padre lo amará
+y vendremos a él.
+`
+  },
+
   // TIEMPO ORDINARIO (9-34)
 
 
@@ -827,6 +1000,34 @@ Dichosos los que viven en tu casa; siempre, Señor, te alabarán.
 Aquel que es la Palabra se hizo hombre y habitó entre nosotros y hemos visto su gloria.
 `
   },
+
+  // Ascensión del Señor
+  {
+    id: "asol_ascension",
+    titulo: "Aclamación al Evangelio (Mt 28, 19. 20)",
+    autor: "",
+    categoria: "aclamaciones",
+    tonoOriginal: "",
+    letra: `
+Vayan y hagan discípulos a todos los pueblos, dice el Señor,
+y sepan que yo estoy con ustedes todos los días,
+hasta el fin del mundo.
+`
+  },
+
+  // Pentecostés
+  {
+    id: "asol_pentecostes",
+    titulo: "Aclamación al Evangelio",
+    autor: "",
+    categoria: "aclamaciones",
+    tonoOriginal: "",
+    letra: `
+Ven, Espíritu Santo, llena los corazones de tus fieles
+y enciende en ellos el fuego de tu amor.
+`
+  },
+
   {
     id: "asol_sstrinidadA",
     titulo: "Aclamación al Evangelio (Cfr. Ap 1, 8)",

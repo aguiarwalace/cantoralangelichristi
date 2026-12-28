@@ -117,13 +117,13 @@ const datosLiturgicos = {
             ] },
 
         // TIEMPO PASCUAL
-        { id: "a_pascua_2", nombre: "2º Domingo de Pascua - Domingo de la Misericordia", cantos: [10,113,112,64,79,90,114,128,172,170,155] },
-        { id: "a_pascua_3", nombre: "3º Domingo de Pascua", cantos: [10,173,112,64,79,90,114,128,172,170, 155] },
-        { id: "a_pascua_4", nombre: "4º Domingo de Pascua", cantos: [10,173,112,64,79,90,114,128,191,172,170,155] },
-        { id: "a_pascua_5", nombre: "5º Domingo de Pascua", cantos: [10,173,112,64,79,90,114,128,383,172,170,155] },
-        { id: "a_pascua_6", nombre: "6º Domingo de Pascua", cantos: [10,173,112,64,79,90,114,128,172,170,155] },
-        { id: "a_pascua_7", nombre: "7º Domingo de Pascua - Ascensión del Señor", cantos: [10,173,112,64,79,90,114,128,172,170,155] },
-        { id: "a_pentecostes", nombre: "Pentecostés", cantos: [263,173,112,{ momento: "Secuencia", id: "sec_pentecostes" },64,79,90,114,128,276,270,277] },*/
+        { id: "a_pascua_2", nombre: "2º Domingo de Pascua - Domingo de la Misericordia", cantos: [10,113,112,{ momento: "Salmo", id: "spas2A" },64,{ momento: "Aclamación", id: "apas2A" },79,90,114,128,172,170,155] },
+        { id: "a_pascua_3", nombre: "3º Domingo de Pascua", cantos: [10,173,112,{ momento: "Salmo", id: "spas3A" },64,{ momento: "Aclamación", id: "apas3A" },79,90,114,128,172,170,155] },
+        { id: "a_pascua_4", nombre: "4º Domingo de Pascua", cantos: [10,173,112,{ momento: "Salmo", id: "spas4A" },64,{ momento: "Aclamación", id: "apas4A" },79,90,114,128,191,172,170,155] },
+        { id: "a_pascua_5", nombre: "5º Domingo de Pascua", cantos: [10,173,112,{ momento: "Salmo", id: "spas5A" },64,{ momento: "Aclamación", id: "apas5A" },79,90,114,128,383,172,170,155] },
+        { id: "a_pascua_6", nombre: "6º Domingo de Pascua", cantos: [10,173,112,{ momento: "Salmo", id: "spas6A" },64,{ momento: "Aclamación", id: "apas6A" },79,90,114,128,172,170,155] },
+        { id: "a_pascua_7", nombre: "7º Domingo de Pascua - Ascensión del Señor", cantos: [10,173,112,{ momento: "Salmo", id: "ssol_ascension" },64,{ momento: "Aclamación", id: "asol_ascension" },79,90,114,128,172,170,155] },
+        { id: "a_pentecostes", nombre: "Pentecostés", cantos: [263,173,112,{ momento: "Salmo", id: "ssol_pentecostes" },{ momento: "Secuencia", id: "sec_pentecostes" },64,{ momento: "Aclamación", id: "asol_pentecostes" },79,90,114,128,276,270,277] },*/
 
         // TIEMPO ORDINARIO (9–34)
         /*
@@ -490,6 +490,44 @@ const datosLiturgicos = {
                     { momento: "Salmo", id: "ssem_pascuaB" },
                     { momento: "Secuencia", id: "sec_pascua" },
                     { momento: "Aclamación", id: "asem_pascuaB" }
+            ] },
+
+        // TIEMPO PASCUAL
+        { id: "b_pascua_2", nombre: "2º Domingo de Pascua - Domingo de la Misericordia",
+            cantos: [
+                    { momento: "Salmo", id: "spas2B" },
+                    { momento: "Aclamación", id: "apas2B" }
+            ] },
+        { id: "b_pascua_3", nombre: "3º Domingo de Pascua",
+            cantos: [
+                    { momento: "Salmo", id: "spas3B" },
+                    { momento: "Aclamación", id: "apas3B" }
+            ] },
+        { id: "b_pascua_4", nombre: "4º Domingo de Pascua",
+            cantos: [
+                    { momento: "Salmo", id: "spas4B" },
+                    { momento: "Aclamación", id: "apas4B" }
+            ] },
+        { id: "b_pascua_5", nombre: "5º Domingo de Pascua",
+            cantos: [
+                    { momento: "Salmo", id: "spas5B" },
+                    { momento: "Aclamación", id: "apas5B" }
+            ] },
+        { id: "b_pascua_6", nombre: "6º Domingo de Pascua",
+            cantos: [
+                    { momento: "Salmo", id: "spas6B" },
+                    { momento: "Aclamación", id: "apas6B" }
+            ] },
+        { id: "b_pascua_7", nombre: "7º Domingo de Pascua - Ascensión del Señor",
+            cantos: [
+                    { momento: "Salmo", id: "ssol_ascension" },
+                    { momento: "Aclamación", id: "asol_ascension" }
+            ] },
+        { id: "b_pentecostes", nombre: "Pentecostés",
+            cantos: [
+                    { momento: "Salmo", id: "ssol_pentecostes" },
+                    { momento: "Secuencia", id: "sec_pentecostes" },
+                    { momento: "Aclamación", id: "asol_pentecostes" }
             ] }
 
         // TIEMPO ORDINARIO (9–34)
@@ -614,6 +652,44 @@ const datosLiturgicos = {
                     { momento: "Salmo", id: "ssem_pascuaC" },
                     { momento: "Secuencia", id: "sec_pascua" },
                     { momento: "Aclamación", id: "asem_pascuaC" }
+            ] },
+
+        // TIEMPO PASCUAL
+        { id: "c_pascua_2", nombre: "2º Domingo de Pascua - Domingo de la Misericordia",
+            cantos: [
+                    { momento: "Salmo", id: "spas2C" },
+                    { momento: "Aclamación", id: "apas2C" }
+            ] },
+        { id: "c_pascua_3", nombre: "3º Domingo de Pascua",
+            cantos: [
+                    { momento: "Salmo", id: "spas3C" },
+                    { momento: "Aclamación", id: "apas3C" }
+            ] },
+        { id: "c_pascua_4", nombre: "4º Domingo de Pascua",
+            cantos: [
+                    { momento: "Salmo", id: "spas4C" },
+                    { momento: "Aclamación", id: "apas4C" }
+            ] },
+        { id: "c_pascua_5", nombre: "5º Domingo de Pascua",
+            cantos: [
+                    { momento: "Salmo", id: "spas5C" },
+                    { momento: "Aclamación", id: "apas5C" }
+            ] },
+        { id: "c_pascua_6", nombre: "6º Domingo de Pascua",
+            cantos: [
+                    { momento: "Salmo", id: "spas6C" },
+                    { momento: "Aclamación", id: "apas6C" }
+            ] },
+        { id: "c_pascua_7", nombre: "7º Domingo de Pascua - Ascensión del Señor",
+            cantos: [
+                    { momento: "Salmo", id: "ssol_ascension" },
+                    { momento: "Aclamación", id: "asol_ascension" }
+            ] },
+        { id: "c_pentecostes", nombre: "Pentecostés",
+            cantos: [
+                    { momento: "Salmo", id: "ssol_pentecostes" },
+                    { momento: "Secuencia", id: "sec_pentecostes" },
+                    { momento: "Aclamación", id: "asol_pentecostes" }
             ] }
     ],
 
