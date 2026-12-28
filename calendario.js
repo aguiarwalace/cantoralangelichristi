@@ -127,20 +127,22 @@ const datosLiturgicos = {
 
         // TIEMPO ORDINARIO (9–34)
         /*
-        { id: "a_to_9", nombre: "9º Domingo del Tiempo Ordinario", cantos: [0] },
-        { id: "a_to_10", nombre: "10º Domingo del Tiempo Ordinario", cantos: [4,25,243,60,397,391,100,122,144,133,239] },
-        { id: "a_to_11", nombre: "11º Domingo del Tiempo Ordinario", cantos: [4,25,243,60,397,391,100,122,151,339,239] },    
-        { id: "a_to_12", nombre: "12º Domingo del Tiempo Ordinario", cantos: [4,25,243,60,397,391,100,122,191,370,398,239] },
-        { id: "a_to_13", nombre: "13º Domingo del Tiempo Ordinario", cantos: [4,399,25,243,402,397,391,100,122,151,401,338,239,339] },
-        { id: "a_to_14", nombre: "14º Domingo del Tiempo Ordinario", cantos: [4,25,243,60,397,391,100,122,144,133,239] },
-        { id: "a_to_15", nombre: "15º Domingo del Tiempo Ordinario", cantos: [4,25,243,402,397,391,100,122,357,403,239] },
-        { id: "a_to_16", nombre: "16º Domingo del Tiempo Ordinario", cantos: [19,25,243,402,397,77,405,122,351,133,399] },
+        { id: "a_to_9", nombre: "9º Domingo del Tiempo Ordinario", cantos: [{ momento: "Salmo", id: "sord9A" },{ momento: "Aclamación", id: "aord9A" }] },
+        { id: "a_to_10", nombre: "10º Domingo del Tiempo Ordinario", cantos: [4,25,243,{ momento: "Salmo", id: "sord10A" },60,{ momento: "Aclamación", id: "aord10A" },397,391,100,122,144,133,239] },
+        { id: "a_to_11", nombre: "11º Domingo del Tiempo Ordinario", cantos: [4,25,243,{ momento: "Salmo", id: "sord11A" },60,{ momento: "Aclamación", id: "aord11A" },397,391,100,122,151,339,239] },    
+        { id: "a_to_12", nombre: "12º Domingo del Tiempo Ordinario", cantos: [4,25,243,{ momento: "Salmo", id: "sord12A" },60,{ momento: "Aclamación", id: "aord12A" },397,391,100,122,191,370,398,239] },
+        { id: "a_to_13", nombre: "13º Domingo del Tiempo Ordinario", cantos: [4,399,25,243,{ momento: "Salmo", id: "sord13A" },402,{ momento: "Aclamación", id: "aord13A" },397,391,100,122,151,401,338,239,339] },
+        { id: "a_to_14", nombre: "14º Domingo del Tiempo Ordinario", cantos: [4,25,243,{ momento: "Salmo", id: "sord14A" },60,{ momento: "Aclamación", id: "aord14A" },397,391,100,122,144,133,239] },
+        { id: "a_to_15", nombre: "15º Domingo del Tiempo Ordinario", cantos: [4,25,243,{ momento: "Salmo", id: "sord15A" },402,{ momento: "Aclamación", id: "aord15A" },397,391,100,122,357,403,239] },
+        { id: "a_to_16", nombre: "16º Domingo del Tiempo Ordinario", cantos: [19,25,243,{ momento: "Salmo", id: "sord16A" },402,{ momento: "Aclamación", id: "aord16A" },397,77,405,122,351,133,399] },
         { id: "a_to_17", nombre: "17º Domingo del Tiempo Ordinario", 
             cantos: [
                     { momento: "Entrada", id: 19 },
                     { momento: "Piedad", id: 25 },
                     { momento: "Gloria", id: 243 },
+                    { momento: "Salmo", id: "sord17A" },
                     { momento: "Aleluya", id: 402 },
+                    { momento: "Aclamación", id: "aord17A" },
                     { momento: "Credo", id: 397 },
                     { momento: "Ofertorio", id: 77 },
                     { momento: "Santo", id: 405 },
@@ -154,7 +156,9 @@ const datosLiturgicos = {
                 { momento: "Entrada", id: 16 },
                 { momento: "Piedad", id: 25 },
                 { momento: "Gloria", id: 243 },
+                    { momento: "Salmo", id: "sord18A" },
                 { momento: "Aleluya", id: 244 },
+                    { momento: "Aclamación", id: "aord18A" },
                 { momento: "Credo", id: 397 },
                 { momento: "Ofertorio", id: 75 },
                 { momento: "Santo", id: 405 },
@@ -169,7 +173,9 @@ const datosLiturgicos = {
             { momento: "Entrada", id: 16 },
                 { momento: "Piedad", id: 25 },
                 { momento: "Gloria", id: 243 },
+                    { momento: "Salmo", id: "sord19A" },
                 { momento: "Aleluya", id: 402 },
+                    { momento: "Aclamación", id: "aord19A" },
                 { momento: "Credo", id: 397 },
                 { momento: "Ofertorio", id: 75 },
                 { momento: "Santo", id: 405 },
@@ -183,7 +189,9 @@ const datosLiturgicos = {
                 { momento: "Entrada", id: 16 },
                 { momento: "Piedad", id: 25 },
                 { momento: "Gloria", id: 243 },
+                    { momento: "Salmo", id: "sord20A" },
                 { momento: "Aleluya", id: 402 },
+                    { momento: "Aclamación", id: "aord20A" },
                 { momento: "Credo", id: 397 },
                 { momento: "Ofertorio", id: 75 },
                 { momento: "Santo", id: 405 },
@@ -192,15 +200,17 @@ const datosLiturgicos = {
                 { momento: "Reflexión", id: 133 },
                 { momento: "Final", id: 399 }
             ] },
-        { id: "a_to_21", nombre: "21º Domingo del Tiempo Ordinario", cantos: [4,25,243,402,79,405,121,144,342,133,240]},
-        { id: "a_to_22", nombre: "22º Domingo del Tiempo Ordinario", cantos: [4,25,243,402,75,405, 121,151,338,240] },
-        { id: "a_to_23", nombre: "23º Domingo del Tiempo Ordinario", cantos: [0] },
+        { id: "a_to_21", nombre: "21º Domingo del Tiempo Ordinario", cantos: [4,25,243,{ momento: "Salmo", id: "sord21A" },402,{ momento: "Aclamación", id: "aord21A" },79,405,121,144,342,133,240] },
+        { id: "a_to_22", nombre: "22º Domingo del Tiempo Ordinario", cantos: [4,25,243,{ momento: "Salmo", id: "sord22A" },402,{ momento: "Aclamación", id: "aord22A" },75,405,121,151,338,240] },
+        { id: "a_to_23", nombre: "23º Domingo del Tiempo Ordinario", cantos: [{ momento: "Salmo", id: "sord23A" },{ momento: "Aclamación", id: "aord23A" }] },
         { id: "a_to_24", nombre: "24º Domingo del Tiempo Ordinario",
          cantos: [
                     { momento: "Entrada", id: 4},
                     { momento: "Piedad", id: 25 },
                     { momento: "Gloria", id: 243 },
+                    { momento: "Salmo", id: "sord24A" },
                     { momento: "Aleluya", id: 65 },
+                    { momento: "Aclamación", id: "aord24A" },
                     { momento: "Ofertorio", id: 78 },
                     { momento: "Santo", id: 108},
                     { momento: "Padre Nuestro", id: 114},
@@ -215,7 +225,9 @@ const datosLiturgicos = {
                     {momento: "Entronización de la Biblia", id: 417},
                     { momento: "Piedad - se omite", id: 25 },
                     { momento: "Gloria", id: 243 },
+                    { momento: "Salmo", id: "sord25A" },
                     { momento: "Aleluya", id: 244 },
+                    { momento: "Aclamación", id: "aord25A" },
                     { momento: "Ofertorio", id: 78 },
                     { momento: "Santo", id: 108},
                     { momento: "Padre Nuestro", id: 114},
@@ -229,7 +241,9 @@ const datosLiturgicos = {
                     { momento: "Entrada", id: 4},
                     { momento: "Piedad", id: 25 },
                     { momento: "Gloria", id: 243 },
+                    { momento: "Salmo", id: "sord26A" },
                     { momento: "Aleluya", id: 244 },
+                    { momento: "Aclamación", id: "aord26A" },
                     { momento: "Ofertorio", id: 78 },
                     { momento: "Santo", id: 108},
                     { momento: "Padre Nuestro", id: 114},
@@ -243,7 +257,9 @@ const datosLiturgicos = {
                     { momento: "Entrada", id: 4},
                     { momento: "Piedad", id: 25 },
                     { momento: "Gloria", id: 243 },
+                    { momento: "Salmo", id: "sord27A" },
                     { momento: "Aleluya", id: 244 },
+                    { momento: "Aclamación", id: "aord27A" },
                     { momento: "Ofertorio", id: 78 },
                     { momento: "Santo", id: 108},
                     { momento: "Padre Nuestro", id: 114},
@@ -257,7 +273,9 @@ const datosLiturgicos = {
                     { momento: "Entrada", id: 19},
                     { momento: "Piedad", id: 25 },
                     { momento: "Gloria", id: 243 },
+                    { momento: "Salmo", id: "sord28A" },
                     { momento: "Aleluya", id: 244 },
+                    { momento: "Aclamación", id: "aord28A" },
                     { momento: "Ofertorio", id: 76 },
                     { momento: "Santo", id: 90},
                     { momento: "Padre Nuestro", id: 114},
@@ -266,13 +284,15 @@ const datosLiturgicos = {
                     { momento: "Reflexión", id: 172 },
                     { momento: "Final", id: 10 }
             ] },
-        { id: "a_to_29", nombre: "29º Domingo del Tiempo Ordinario", cantos: [0] },
+        { id: "a_to_29", nombre: "29º Domingo del Tiempo Ordinario", cantos: [{ momento: "Salmo", id: "sord29A" },{ momento: "Aclamación", id: "aord29A" }] },
         { id: "a_to_30", nombre: "30º Domingo del Tiempo Ordinario",
              cantos: [
                     { momento: "Entrada", id: 19},
                     { momento: "Piedad", id: 25 },
                     { momento: "Gloria", id: 243 },
+                    { momento: "Salmo", id: "sord30A" },
                     { momento: "Aleluya", id: 244 },
+                    { momento: "Aclamación", id: "aord30A" },
                     { momento: "Ofertorio", id: 76 },
                     { momento: "Santo", id: 90},
                     { momento: "Padre Nuestro", id: 114},
@@ -281,13 +301,15 @@ const datosLiturgicos = {
                     { momento: "Reflexión", id: 419 },
                     { momento: "Final", id: 239 }
             ] },
-        { id: "a_to_31", nombre: "31º Domingo del Tiempo Ordinario", cantos: [0] },*/
+        { id: "a_to_31", nombre: "31º Domingo del Tiempo Ordinario", cantos: [{ momento: "Salmo", id: "sord31A" },{ momento: "Aclamación", id: "aord31A" }] },*/
         { id: "a_to_32", nombre: "32º Domingo del Tiempo Ordinario",
             cantos: [
                     { momento: "Entrada", id: 22},
                     { momento: "Piedad", id: 25 },
                     { momento: "Gloria", id: 243 },
+                    { momento: "Salmo", id: "sord32A" },
                     { momento: "Aleluya", id: 244 },
+                    { momento: "Aclamación", id: "aord32A" },
                     { momento: "Ofertorio", id: 78 },
                     { momento: "Santo", id: 88},
                     { momento: "Padre Nuestro", id: 114},
@@ -301,7 +323,9 @@ const datosLiturgicos = {
                     { momento: "Entrada", id: 22},
                     { momento: "Piedad", id: 25 },
                     { momento: "Gloria", id: 243 },
+                    { momento: "Salmo", id: "sord33A" },
                     { momento: "Aleluya", id: 65 },
+                    { momento: "Aclamación", id: "aord33A" },
                     { momento: "Ofertorio", id: 78 },
                     { momento: "Santo", id: 88},
                     { momento: "Padre Nuestro", id: 114},
@@ -315,7 +339,9 @@ const datosLiturgicos = {
                     { momento: "Entrada", id: 9},
                     { momento: "Piedad", id: 31 },
                     { momento: "Gloria", id: 112 },
+                    { momento: "Salmo", id: "sord34A" },
                     { momento: "Aleluya", id: 65 },
+                    { momento: "Aclamación", id: "aord34A" },
                     { momento: "Ofertorio", id: 391 },
                     { momento: "Santo", id: 88},
                     { momento: "Padre Nuestro", id: 114},
@@ -532,14 +558,104 @@ const datosLiturgicos = {
 
         // TIEMPO ORDINARIO (9–34)
         /*
-        { id: "b_to_9", nombre: "9º Domingo del Tiempo Ordinario", cantos: [0] },
-        { id: "b_to_10", nombre: "10º Domingo del Tiempo Ordinario", cantos: [0] },
-        { id: "b_to_11", nombre: "11º Domingo del Tiempo Ordinario", cantos: [0] },
-        { id: "b_to_12", nombre: "12º Domingo del Tiempo Ordinario", cantos: [0] },
-        { id: "b_to_13", nombre: "13º Domingo del Tiempo Ordinario", cantos: [0] },
-        { id: "b_to_14", nombre: "14º Domingo del Tiempo Ordinario", cantos: [0] },
-        { id: "b_to_15", nombre: "15º Domingo del Tiempo Ordinario", cantos: [0] },
-        { id: "b_to_16", nombre: "16º Domingo del Tiempo Ordinario", cantos: [0] },*/
+        { id: "b_to_9", nombre: "9º Domingo del Tiempo Ordinario", cantos: [{ momento: "Salmo", id: "sord9B" },{ momento: "Aclamación", id: "aord9B" }] },
+        { id: "b_to_10", nombre: "10º Domingo del Tiempo Ordinario", cantos: [{ momento: "Salmo", id: "sord10B" },{ momento: "Aclamación", id: "aord10B" }] },
+        { id: "b_to_11", nombre: "11º Domingo del Tiempo Ordinario", cantos: [{ momento: "Salmo", id: "sord11B" },{ momento: "Aclamación", id: "aord11B" }] },
+        { id: "b_to_12", nombre: "12º Domingo del Tiempo Ordinario", cantos: [{ momento: "Salmo", id: "sord12B" },{ momento: "Aclamación", id: "aord12B" }] },
+        { id: "b_to_13", nombre: "13º Domingo del Tiempo Ordinario", cantos: [{ momento: "Salmo", id: "sord13B" },{ momento: "Aclamación", id: "aord13B" }] },
+        { id: "b_to_14", nombre: "14º Domingo del Tiempo Ordinario", cantos: [{ momento: "Salmo", id: "sord14B" },{ momento: "Aclamación", id: "aord14B" }] },
+        { id: "b_to_15", nombre: "15º Domingo del Tiempo Ordinario", cantos: [{ momento: "Salmo", id: "sord15B" },{ momento: "Aclamación", id: "aord15B" }] },
+        { id: "b_to_16", nombre: "16º Domingo del Tiempo Ordinario", cantos: [{ momento: "Salmo", id: "sord16B" },{ momento: "Aclamación", id: "aord16B" }] },*/,
+        { id: "b_to_17", nombre: "17º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord17B" },
+                    { momento: "Aclamación", id: "aord17B" }
+            ] },
+        { id: "b_to_18", nombre: "18º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord18B" },
+                    { momento: "Aclamación", id: "aord18B" }
+            ] },
+        { id: "b_to_19", nombre: "19º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord19B" },
+                    { momento: "Aclamación", id: "aord19B" }
+            ] },
+        { id: "b_to_20", nombre: "20º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord20B" },
+                    { momento: "Aclamación", id: "aord20B" }
+            ] },
+        { id: "b_to_21", nombre: "21º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord21B" },
+                    { momento: "Aclamación", id: "aord21B" }
+            ] },
+        { id: "b_to_22", nombre: "22º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord22B" },
+                    { momento: "Aclamación", id: "aord22B" }
+            ] },
+        { id: "b_to_23", nombre: "23º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord23B" },
+                    { momento: "Aclamación", id: "aord23B" }
+            ] },
+        { id: "b_to_24", nombre: "24º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord24B" },
+                    { momento: "Aclamación", id: "aord24B" }
+            ] },
+        { id: "b_to_25", nombre: "25º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord25B" },
+                    { momento: "Aclamación", id: "aord25B" }
+            ] },
+        { id: "b_to_26", nombre: "26º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord26B" },
+                    { momento: "Aclamación", id: "aord26B" }
+            ] },
+        { id: "b_to_27", nombre: "27º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord27B" },
+                    { momento: "Aclamación", id: "aord27B" }
+            ] },
+        { id: "b_to_28", nombre: "28º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord28B" },
+                    { momento: "Aclamación", id: "aord28B" }
+            ] },
+        { id: "b_to_29", nombre: "29º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord29B" },
+                    { momento: "Aclamación", id: "aord29B" }
+            ] },
+        { id: "b_to_30", nombre: "30º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord30B" },
+                    { momento: "Aclamación", id: "aord30B" }
+            ] },
+        { id: "b_to_31", nombre: "31º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord31B" },
+                    { momento: "Aclamación", id: "aord31B" }
+            ] },
+        { id: "b_to_32", nombre: "32º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord32B" },
+                    { momento: "Aclamación", id: "aord32B" }
+            ] },
+        { id: "b_to_33", nombre: "33º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord33B" },
+                    { momento: "Aclamación", id: "aord33B" }
+            ] },
+        { id: "b_to_34", nombre: "34º Domingo del Tiempo Ordinario - Cristo Rey",
+            cantos: [
+                    { momento: "Salmo", id: "sord34B" },
+                    { momento: "Aclamación", id: "aord34B" }
+            ] },
     ],
 
     "Ciclo C": [
@@ -613,7 +729,10 @@ const datosLiturgicos = {
         ...Array.from({length: 26}, (_,i) => ({
             id: `c_to_${i+9}`,
             nombre: `${i+9}º Domingo del Tiempo Ordinario`,
-            cantos: [0]
+            cantos: [
+                    { momento: "Salmo", id: `sord${i+9}C` },
+                    { momento: "Aclamación", id: `aord${i+9}C` }
+            ]
         })),
 
         { id: "c_cua_1", nombre: "1º Domingo de Cuaresma",
