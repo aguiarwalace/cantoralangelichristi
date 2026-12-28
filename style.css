@@ -337,7 +337,7 @@ input[type="text"], select {
 }
 
 .welcome-bg-image {
-    position: absolute;     
+    position: fixed; /* fondo fijo: el contenido se desplaza sobre la foto */     
     top: 0;
     left: 0;
     width: 100%;
