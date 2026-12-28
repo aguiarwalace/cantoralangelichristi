@@ -393,6 +393,10 @@ function aplicarTemaLiturgico(data) {
     }
     document.body.classList.remove('tema_morado', 'tema_dorado');
     if (tema) document.body.classList.add(tema);
+    // Barras del sistema (Android) con el color del tiempo liturgico
+    const coloresBarra = { tema_morado: '#610088', tema_dorado: '#7a5c00', '': '#004488' };
+    const metaTema = document.querySelector('meta[name="theme-color"]');
+    if (metaTema) metaTema.setAttribute('content', coloresBarra[tema]);
 }
 
 window.onload = () => {
