@@ -1,6 +1,6 @@
 // Cantoral Online Angeli Christi - Service Worker (sw.js)
 // IMPORTANTE: Incrementa este número de versión cada vez que hagas cambios en el código o canciones.
-const CACHE_NAME = 'cantoral-angeli-v20261223-1';
+const CACHE_NAME = 'cantoral-angeli-v20261228-1';
 
 // Lista de archivos esenciales que se guardarán para el uso sin internet
 const ASSETS_TO_CACHE = [
@@ -10,6 +10,7 @@ const ASSETS_TO_CACHE = [
     './style.css',
     './lista_canciones.js',
     './salmo.js',
+    './secuencias.js',
     './script.js',
     './calendario.js',
     './repertorio.html',

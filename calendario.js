@@ -79,6 +79,7 @@ const datosLiturgicos = {
             ] },
         { id: "a_sabado", nombre: "Sábado de Gloria",
             cantos: [
+                    { momento: "Pregón Pascual", id: "sec_pregon_pascual" },
                     { momento: "Salmo", id: "ssem_vigilia" }
             ] },
         { id: "a_pascua", nombre: "Domingo de Pascua",
@@ -87,6 +88,7 @@ const datosLiturgicos = {
                     { momento: "Aspersión", id: 113 },
                     { momento: "Gloria", id: 112 },
                     { momento: "Salmo", id: "ssem_pascuaA" },
+                    { momento: "Secuencia", id: "sec_pascua" },
                     { momento: "Aleluya", id: 64 },
                     { momento: "Ofertorio", id: 79 },
                     { momento: "Santo", id: 90 },
@@ -104,7 +106,7 @@ const datosLiturgicos = {
         { id: "a_pascua_5", nombre: "5º Domingo de Pascua", cantos: [10,173,112,64,79,90,114,128,383,172,170,155] },
         { id: "a_pascua_6", nombre: "6º Domingo de Pascua", cantos: [10,173,112,64,79,90,114,128,172,170,155] },
         { id: "a_pascua_7", nombre: "7º Domingo de Pascua - Ascensión del Señor", cantos: [10,173,112,64,79,90,114,128,172,170,155] },
-        { id: "a_pentecostes", nombre: "Pentecostés", cantos: [263,173,112,64,79,90,114,128,276,270,277] },*/
+        { id: "a_pentecostes", nombre: "Pentecostés", cantos: [263,173,112,{ momento: "Secuencia", id: "sec_pentecostes" },64,79,90,114,128,276,270,277] },*/
 
         // TIEMPO ORDINARIO (9–34)
         /*
@@ -449,7 +451,8 @@ const datosLiturgicos = {
             ] },
         { id: "b_pascua", nombre: "Domingo de Pascua",
             cantos: [
-                    { momento: "Salmo", id: "ssem_pascuaB" }
+                    { momento: "Salmo", id: "ssem_pascuaB" },
+                    { momento: "Secuencia", id: "sec_pascua" }
             ] }
 
         // TIEMPO ORDINARIO (9–34)
@@ -552,7 +555,8 @@ const datosLiturgicos = {
             ] },
         { id: "c_pascua", nombre: "Domingo de Pascua",
             cantos: [
-                    { momento: "Salmo", id: "ssem_pascuaC" }
+                    { momento: "Salmo", id: "ssem_pascuaC" },
+                    { momento: "Secuencia", id: "sec_pascua" }
             ] }
     ],
 
@@ -619,7 +623,8 @@ const datosLiturgicos = {
             cantos: [
                     { momento: "Salmo (Ciclo A)", id: "ssol_corpusA" },
                     { momento: "Salmo (Ciclo B)", id: "ssol_corpusB" },
-                    { momento: "Salmo (Ciclo C)", id: "ssol_corpusC" }
+                    { momento: "Salmo (Ciclo C)", id: "ssol_corpusC" },
+                    { momento: "Secuencia", id: "sec_corpus" }
             ] },
         { id: "sol_sagrado_corazon", nombre: "Sagrado Corazón de Jesús",
             cantos: [
@@ -638,6 +643,10 @@ const datosLiturgicos = {
         { id: "sol_asuncion", nombre: "Asunción de la Virgen María",
             cantos: [
                     { momento: "Salmo", id: "ssol_asuncion" }
+            ] },
+        { id: "sol_dolores", nombre: "Nuestra Señora de los Dolores",
+            cantos: [
+                    { momento: "Secuencia", id: "sec_dolores" }
             ] },
         { id: "sol_todos_santos", nombre: "Todos los Santos",
             cantos: [
