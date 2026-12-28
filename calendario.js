@@ -482,9 +482,46 @@ const datosLiturgicos = {
                     { momento: "Salmo", id: "sadv4C" }
             ] },
 
-        ...Array.from({length: 34}, (_,i) => ({
-            id: `c_to_${i+1}`,
-            nombre: `${i+1}º Domingo del Tiempo Ordinario`,
+        { id: "c_sagrada_familia", nombre: "Sagrada Familia",
+            cantos: [
+                    { momento: "Salmo", id: "snav1C" }
+            ] },
+        { id: "c_bautismo", nombre: "Bautismo del Señor",
+            cantos: [
+                    { momento: "Salmo", id: "snav4C" }
+            ] },
+        { id: "c_to_1", nombre: "1º Domingo del Tiempo Ordinario", cantos: [0] },
+        { id: "c_to_2", nombre: "2º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord2C" }
+            ] },
+        { id: "c_to_3", nombre: "3º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord3C" }
+            ] },
+        { id: "c_to_4", nombre: "4º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord4C" }
+            ] },
+        { id: "c_to_5", nombre: "5º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord5C" }
+            ] },
+        { id: "c_to_6", nombre: "6º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord6C" }
+            ] },
+        { id: "c_to_7", nombre: "7º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord7C" }
+            ] },
+        { id: "c_to_8", nombre: "8º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord8C" }
+            ] },
+        ...Array.from({length: 26}, (_,i) => ({
+            id: `c_to_${i+9}`,
+            nombre: `${i+9}º Domingo del Tiempo Ordinario`,
             cantos: [0]
         })),
 
