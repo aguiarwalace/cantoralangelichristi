@@ -414,8 +414,15 @@ const datosLiturgicos = {
                     { momento: "Final", id: 466 },
                 ] },
         { id: "sol_navid_dia", nombre: "Navidad del Señor - Día", cantos: [393,25,112,65,322,97,128,318,394,336,395,107] },
-        { id: "sol_maria_madre", nombre: "Santa María Madre de Dios", cantos: [0] },
-        /*{ id: "sol_epifania", nombre: "Epifanía del Señor", cantos: [0] },
+        { id: "sol_maria_madre", nombre: "Santa María Madre de Dios",
+            cantos: [
+                    { momento: "Salmo", id: "ssol_maria_madre" }
+            ] },
+        { id: "sol_epifania", nombre: "Epifanía del Señor",
+            cantos: [
+                    { momento: "Salmo", id: "ssol_epifania" }
+            ] },
+        /*
         { id: "sol_san_jose", nombre: "San José", cantos: [0] },
         { id: "sol_anunciacion", nombre: "Anunciación del Señor", cantos: [0] },
         { id: "sol_sstrinidad", nombre: "Santísima Trinidad", cantos: [2,9] },

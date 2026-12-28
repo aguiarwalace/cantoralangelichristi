@@ -363,6 +363,316 @@ Te alabamos, Señor.
 
   // TIEMPO ORDINARIO (1-8)
 
+  {
+    id: "sord2A",
+    titulo: "Salmo 39",
+    autor: "",
+    categoria: "ordinario",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Aquí estoy, Señor, para hacer tu voluntad.
+{/bold}
+
+Esperé en el Señor con gran confianza;
+él se inclinó hacia mí y escuchó mis plegarias.
+Él me puso en la boca un canto nuevo,
+un himno a nuestro Dios.
+
+{bold}
+Aquí estoy, Señor, para hacer tu voluntad.
+{/bold}
+
+Sacrificios y ofrendas no quisiste,
+abriste, en cambio, mis oídos a tu voz.
+No exigiste holocaustos por la culpa,
+así que dije: «Aquí estoy».
+
+{bold}
+Aquí estoy, Señor, para hacer tu voluntad.
+{/bold}
+
+En tus libros se me ordena hacer tu voluntad;
+esto es, Señor, lo que deseo:
+tu ley en medio de mi corazón.
+
+{bold}
+Aquí estoy, Señor, para hacer tu voluntad.
+{/bold}
+
+He anunciado tu justicia en la gran asamblea;
+no he cerrado mis labios, tú lo sabes, Señor.
+
+{bold}
+Aquí estoy, Señor, para hacer tu voluntad.
+{/bold}
+`
+  },
+
+  {
+    id: "sord3A",
+    titulo: "Salmo 26",
+    autor: "",
+    categoria: "ordinario",
+    tonoOriginal: "",
+    letra: `
+{bold}
+El Señor es mi luz y mi salvación.
+{/bold}
+
+El Señor es mi luz y mi salvación,
+¿a quién voy a tenerle miedo?
+El Señor es la defensa de mi vida,
+¿quién podrá hacerme temblar?
+
+{bold}
+El Señor es mi luz y mi salvación.
+{/bold}
+
+Lo único que pido, lo único que busco
+es vivir en la casa del Señor toda mi vida,
+para disfrutar las bondades del Señor
+y estar continuamente en su presencia.
+
+{bold}
+El Señor es mi luz y mi salvación.
+{/bold}
+
+La bondad del Señor espero ver
+en esta misma vida.
+Ármate de valor y fortaleza
+y en el Señor confía.
+
+{bold}
+El Señor es mi luz y mi salvación.
+{/bold}
+`
+  },
+
+  {
+    id: "sord4A",
+    titulo: "Salmo 145",
+    autor: "",
+    categoria: "ordinario",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Dichosos los pobres de espíritu,
+porque de ellos es el Reino de los cielos.
+{/bold}
+
+El Señor siempre es fiel a su palabra,
+y es quien hace justicia al oprimido;
+él proporciona pan a los hambrientos
+y libera al cautivo.
+
+{bold}
+Dichosos los pobres de espíritu,
+porque de ellos es el Reino de los cielos.
+{/bold}
+
+Abre el Señor los ojos de los ciegos
+y alivia al agobiado.
+Ama el Señor al hombre justo
+y toma al forastero a su cuidado.
+
+{bold}
+Dichosos los pobres de espíritu,
+porque de ellos es el Reino de los cielos.
+{/bold}
+
+A la viuda y al huérfano sustenta
+y trastorna los planes del inicuo.
+Reina el Señor eternamente,
+reina tu Dios, oh Sión, reina por siglos.
+
+{bold}
+Dichosos los pobres de espíritu,
+porque de ellos es el Reino de los cielos.
+{/bold}
+`
+  },
+
+  {
+    id: "sord5A",
+    titulo: "Salmo 111",
+    autor: "",
+    categoria: "ordinario",
+    tonoOriginal: "",
+    letra: `
+{bold}
+El justo brilla como una luz en las tinieblas.
+{/bold}
+
+Quien es justo, clemente y compasivo,
+como una luz en las tinieblas brilla.
+Quienes, compadecidos, prestan
+y llevan su negocio honradamente
+jamás se desviarán.
+
+{bold}
+El justo brilla como una luz en las tinieblas.
+{/bold}
+
+El justo no vacilará;
+vivirá su recuerdo para siempre.
+No temerá malas noticias,
+porque en el Señor vive confiadamente.
+
+{bold}
+El justo brilla como una luz en las tinieblas.
+{/bold}
+
+Firme está y sin temor su corazón.
+Al pobre da limosna,
+obra siempre conforme a la justicia;
+su frente se alzará llena de gloria.
+
+{bold}
+El justo brilla como una luz en las tinieblas.
+{/bold}
+`
+  },
+
+  {
+    id: "sord6A",
+    titulo: "Salmo 118",
+    autor: "",
+    categoria: "ordinario",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Dichoso el que cumple la voluntad del Señor.
+{/bold}
+
+Dichoso el hombre de conducta intachable,
+que cumple la ley del Señor.
+Dichoso el que es fiel a sus enseñanzas
+y lo busca de todo corazón.
+
+{bold}
+Dichoso el que cumple la voluntad del Señor.
+{/bold}
+
+Tú, Señor, has dado tus preceptos
+para que se observen exactamente.
+Ojalá que mis pasos se encaminen
+al cumplimiento de tus mandamientos.
+
+{bold}
+Dichoso el que cumple la voluntad del Señor.
+{/bold}
+
+Favorece a tu siervo para que viva
+y observe tus palabras.
+Ábreme los ojos para ver
+las maravillas de tu voluntad.
+
+{bold}
+Dichoso el que cumple la voluntad del Señor.
+{/bold}
+
+Muéstrame, Señor, el camino de tus leyes
+y yo lo seguiré con cuidado.
+Enséñame a cumplir tu voluntad
+y a guardarla de todo corazón.
+
+{bold}
+Dichoso el que cumple la voluntad del Señor.
+{/bold}
+`
+  },
+
+  {
+    id: "sord7A",
+    titulo: "Salmo 102",
+    autor: "",
+    categoria: "ordinario",
+    tonoOriginal: "",
+    letra: `
+{bold}
+El Señor es compasivo y misericordioso.
+{/bold}
+
+Bendice al Señor, alma mía,
+que todo mi ser bendiga su santo nombre.
+Bendice al Señor, alma mía,
+y no te olvides de sus beneficios.
+
+{bold}
+El Señor es compasivo y misericordioso.
+{/bold}
+
+El Señor perdona tus pecados
+y cura tus enfermedades;
+él rescata tu vida del sepulcro
+y te colma de amor y de ternura.
+
+{bold}
+El Señor es compasivo y misericordioso.
+{/bold}
+
+El Señor es compasivo y misericordioso,
+lento para enojarse y generoso para perdonar.
+No nos trata como merecen nuestras culpas,
+ni nos paga según nuestros pecados.
+
+{bold}
+El Señor es compasivo y misericordioso.
+{/bold}
+
+Como dista el oriente del ocaso,
+así aleja de nosotros nuestros delitos;
+como un padre es compasivo con sus hijos,
+así es compasivo el Señor con quien lo ama.
+
+{bold}
+El Señor es compasivo y misericordioso.
+{/bold}
+`
+  },
+
+  {
+    id: "sord8A",
+    titulo: "Salmo 61",
+    autor: "",
+    categoria: "ordinario",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Sólo en Dios he puesto mi confianza.
+{/bold}
+
+Sólo en Dios he puesto mi confianza,
+porque de él vendrá el bien que espero.
+Él es mi refugio y mi defensa,
+ya nada me inquietará.
+
+{bold}
+Sólo en Dios he puesto mi confianza.
+{/bold}
+
+Sólo Dios es mi esperanza,
+mi confianza es el Señor:
+es mi baluarte y firmeza,
+es mi Dios y salvador.
+
+{bold}
+Sólo en Dios he puesto mi confianza.
+{/bold}
+
+De Dios viene mi salvación y mi gloria;
+él es mi roca firme y mi refugio.
+Confía siempre en él, pueblo mío,
+y desahoga tu corazón en su presencia.
+
+{bold}
+Sólo en Dios he puesto mi confianza.
+{/bold}
+`
+  },
+
+
   // CUARESMA
 
   {
@@ -944,6 +1254,304 @@ Te alabamos, Señor.
 
 
   // TIEMPO ORDINARIO (1-8)
+
+  {
+    id: "sord2B",
+    titulo: "Salmo 39",
+    autor: "",
+    categoria: "ordinario",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Aquí estoy, Señor, para hacer tu voluntad.
+{/bold}
+
+Esperé en el Señor con gran confianza;
+él se inclinó hacia mí y escuchó mis plegarias.
+Él me puso en la boca un canto nuevo,
+un himno a nuestro Dios.
+
+{bold}
+Aquí estoy, Señor, para hacer tu voluntad.
+{/bold}
+
+Sacrificios y ofrendas no quisiste,
+abriste, en cambio, mis oídos a tu voz.
+No exigiste holocaustos por la culpa,
+así que dije: «Aquí estoy».
+
+{bold}
+Aquí estoy, Señor, para hacer tu voluntad.
+{/bold}
+
+En tus libros se me ordena hacer tu voluntad;
+esto es, Señor, lo que deseo:
+tu ley en medio de mi corazón.
+
+{bold}
+Aquí estoy, Señor, para hacer tu voluntad.
+{/bold}
+
+He anunciado tu justicia en la gran asamblea;
+no he cerrado mis labios, tú lo sabes, Señor.
+
+{bold}
+Aquí estoy, Señor, para hacer tu voluntad.
+{/bold}
+`
+  },
+
+  {
+    id: "sord3B",
+    titulo: "Salmo 24",
+    autor: "",
+    categoria: "ordinario",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Descúbrenos, Señor, tus caminos.
+{/bold}
+
+Descúbrenos, Señor, tus caminos,
+guíanos con la verdad de tu doctrina.
+Tú eres nuestro Dios y salvador
+y tenemos en ti nuestra esperanza.
+
+{bold}
+Descúbrenos, Señor, tus caminos.
+{/bold}
+
+Acuérdate, Señor, que son eternos
+tu amor y tu ternura.
+Según ese amor y esa ternura,
+acuérdate de nosotros.
+
+{bold}
+Descúbrenos, Señor, tus caminos.
+{/bold}
+
+Porque el Señor es recto y bondadoso,
+indica a los pecadores el sendero,
+guía por la senda recta a los humildes
+y descubre a los pobres sus caminos.
+
+{bold}
+Descúbrenos, Señor, tus caminos.
+{/bold}
+`
+  },
+
+  {
+    id: "sord4B",
+    titulo: "Salmo 94",
+    autor: "",
+    categoria: "ordinario",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Señor, que no seamos sordos a tu voz.
+{/bold}
+
+Vengan, lancemos vivas al Señor,
+aclamemos al Dios que nos salva.
+Acerquémonos a él, llenos de júbilo,
+y démosle gracias.
+
+{bold}
+Señor, que no seamos sordos a tu voz.
+{/bold}
+
+Vengan, y puestos de rodillas,
+adoremos y bendigamos al Señor, que nos hizo,
+pues él es nuestro Dios y nosotros, su pueblo;
+él es nuestro pastor y nosotros, sus ovejas.
+
+{bold}
+Señor, que no seamos sordos a tu voz.
+{/bold}
+
+Hagámosle caso al Señor, que nos dice:
+«No endurezcan su corazón,
+como el día de la rebelión en el desierto,
+cuando sus padres dudaron de mí,
+aunque habían visto mis obras».
+
+{bold}
+Señor, que no seamos sordos a tu voz.
+{/bold}
+`
+  },
+
+  {
+    id: "sord5B",
+    titulo: "Salmo 146",
+    autor: "",
+    categoria: "ordinario",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Alabemos al Señor, nuestro Dios.
+{/bold}
+
+Alabemos al Señor, nuestro Dios,
+porque es hermoso y justo el alabarlo.
+El Señor ha reconstruido a Jerusalén
+y a los dispersos de Israel los ha reunido.
+
+{bold}
+Alabemos al Señor, nuestro Dios.
+{/bold}
+
+El Señor sana los corazones quebrantados
+y venda las heridas,
+tiende su mano a los humildes
+y humilla hasta el polvo a los malvados.
+
+{bold}
+Alabemos al Señor, nuestro Dios.
+{/bold}
+
+Él puede contar el número de estrellas
+y llama a cada una por su nombre.
+Grande es nuestro Dios, todo lo puede;
+su sabiduría no tiene límites.
+
+{bold}
+Alabemos al Señor, nuestro Dios.
+{/bold}
+`
+  },
+
+  {
+    id: "sord6B",
+    titulo: "Salmo 31",
+    autor: "",
+    categoria: "ordinario",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Perdona, Señor, nuestros pecados.
+{/bold}
+
+Dichoso aquel que ha sido absuelto
+de su culpa y su pecado.
+Dichoso aquel en el que Dios
+no encuentra ni delito ni engaño.
+
+{bold}
+Perdona, Señor, nuestros pecados.
+{/bold}
+
+Ante el Señor reconocí mi culpa,
+no oculté mi pecado.
+Te confesé, Señor, mi gran delito
+y tú me has perdonado.
+
+{bold}
+Perdona, Señor, nuestros pecados.
+{/bold}
+
+Alégrense con el Señor
+y regocíjense los justos todos,
+y todos los hombres de corazón sincero
+canten de gozo.
+
+{bold}
+Perdona, Señor, nuestros pecados.
+{/bold}
+`
+  },
+
+  {
+    id: "sord7B",
+    titulo: "Salmo 40",
+    autor: "",
+    categoria: "ordinario",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Sáname, Señor, porque he pecado contra ti.
+{/bold}
+
+Dichoso el que cuida del pobre y desvalido;
+en el día aciago lo pondrá a salvo el Señor.
+El Señor lo guarda y lo conserva en vida,
+para que sea dichoso en la tierra,
+y no lo entrega a la saña de sus enemigos.
+
+{bold}
+Sáname, Señor, porque he pecado contra ti.
+{/bold}
+
+El Señor lo sostendrá en el lecho del dolor,
+calmará los dolores de su enfermedad.
+Yo dije: «Señor, ten misericordia,
+sáname, porque he pecado contra ti.»
+
+{bold}
+Sáname, Señor, porque he pecado contra ti.
+{/bold}
+
+A mí, en cambio, me conservas la salud,
+me mantienes siempre en tu presencia.
+Bendito el Señor, Dios de Israel,
+ahora y por siempre. Amén. Amén.
+
+{bold}
+Sáname, Señor, porque he pecado contra ti.
+{/bold}
+`
+  },
+
+  {
+    id: "sord8B",
+    titulo: "Salmo 102",
+    autor: "",
+    categoria: "ordinario",
+    tonoOriginal: "",
+    letra: `
+{bold}
+El Señor es compasivo y misericordioso.
+{/bold}
+
+Bendice al Señor, alma mía,
+que todo mi ser bendiga su santo nombre.
+Bendice al Señor, alma mía,
+y no te olvides de sus beneficios.
+
+{bold}
+El Señor es compasivo y misericordioso.
+{/bold}
+
+El Señor perdona tus pecados
+y cura tus enfermedades;
+él rescata tu vida del sepulcro
+y te colma de amor y de ternura.
+
+{bold}
+El Señor es compasivo y misericordioso.
+{/bold}
+
+El Señor es compasivo y misericordioso,
+lento para enojarse y generoso para perdonar.
+No nos trata como merecen nuestras culpas,
+ni nos paga según nuestros pecados.
+
+{bold}
+El Señor es compasivo y misericordioso.
+{/bold}
+
+Como dista el oriente del ocaso,
+así aleja de nosotros nuestros delitos;
+como un padre es compasivo con sus hijos,
+así es compasivo el Señor con quien lo ama.
+
+{bold}
+El Señor es compasivo y misericordioso.
+{/bold}
+`
+  },
+
 
   // CUARESMA
 
@@ -1527,6 +2135,328 @@ Bendice al Señor, alma mía.
 
 
   // TIEMPO ORDINARIO (1-8)
+
+  {
+    id: "sord2C",
+    titulo: "Salmo 95",
+    autor: "",
+    categoria: "ordinario",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Cantemos la grandeza del Señor.
+{/bold}
+
+Cantemos al Señor un nuevo canto,
+que le cante al Señor toda la tierra;
+cantemos al Señor y bendigámoslo.
+
+{bold}
+Cantemos la grandeza del Señor.
+{/bold}
+
+Proclamemos su amor día tras día,
+su grandeza anunciemos a los pueblos;
+de nación en nación, sus maravillas.
+
+{bold}
+Cantemos la grandeza del Señor.
+{/bold}
+
+Alaben al Señor, pueblos del orbe,
+reconozcan su gloria y su poder
+y tribútenle honores a su nombre.
+
+{bold}
+Cantemos la grandeza del Señor.
+{/bold}
+
+Caigamos en su templo de rodillas.
+Tiemblen ante el Señor los atrevidos.
+«Reina el Señor», digamos a los pueblos,
+gobierna a las naciones con justicia.
+
+{bold}
+Cantemos la grandeza del Señor.
+{/bold}
+`
+  },
+
+  {
+    id: "sord3C",
+    titulo: "Salmo 18",
+    autor: "",
+    categoria: "ordinario",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Tú tienes, Señor, palabras de vida eterna.
+{/bold}
+
+La ley del Señor es perfecta del todo
+y reconforta el alma;
+inmutables son las palabras del Señor
+y hacen sabio al sencillo.
+
+{bold}
+Tú tienes, Señor, palabras de vida eterna.
+{/bold}
+
+En los mandamientos del Señor hay rectitud
+y alegría para el corazón;
+son luz los preceptos del Señor
+para alumbrar el camino.
+
+{bold}
+Tú tienes, Señor, palabras de vida eterna.
+{/bold}
+
+La voluntad de Dios es santa
+y para siempre estable;
+los mandamientos del Señor son verdaderos
+y enteramente justos.
+
+{bold}
+Tú tienes, Señor, palabras de vida eterna.
+{/bold}
+
+Que sean gratas las palabras de mi boca
+y los anhelos de mi corazón.
+Haz, Señor, que siempre te busque,
+pues eres mi refugio y salvación.
+
+{bold}
+Tú tienes, Señor, palabras de vida eterna.
+{/bold}
+`
+  },
+
+  {
+    id: "sord4C",
+    titulo: "Salmo 70",
+    autor: "",
+    categoria: "ordinario",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Señor, tú eres mi esperanza.
+{/bold}
+
+Señor, tú eres mi esperanza,
+que no quede yo jamás defraudado.
+Tú, que eres justo, ayúdame y defiéndeme;
+escucha mi oración y ponme a salvo.
+
+{bold}
+Señor, tú eres mi esperanza.
+{/bold}
+
+Sé para mí un refugio,
+ciudad fortificada en que me salves.
+Y pues eres mi auxilio y mi defensa,
+líbrame, Señor, de los malvados.
+
+{bold}
+Señor, tú eres mi esperanza.
+{/bold}
+
+Señor, tú eres mi esperanza;
+desde mi juventud en ti confío.
+Desde que estaba en el seno de mi madre,
+yo me apoyaba en ti y tú me sostenías.
+
+{bold}
+Señor, tú eres mi esperanza.
+{/bold}
+
+Yo proclamaré siempre tu justicia
+y a todas horas, tu misericordia.
+Me enseñaste a alabarte desde niño
+y seguir alabándote es mi orgullo.
+
+{bold}
+Señor, tú eres mi esperanza.
+{/bold}
+`
+  },
+
+  {
+    id: "sord5C",
+    titulo: "Salmo 137",
+    autor: "",
+    categoria: "ordinario",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Cuando te invocamos, Señor, nos escuchaste.
+{/bold}
+
+De todo corazón te damos gracias, Señor,
+porque escuchaste nuestros ruegos.
+Te cantaremos delante de tus ángeles,
+te adoraremos en tu templo.
+
+{bold}
+Cuando te invocamos, Señor, nos escuchaste.
+{/bold}
+
+Señor, te damos gracias
+por tu lealtad y por tu amor:
+siempre que te invocamos nos oíste
+y nos llenaste de valor.
+
+{bold}
+Cuando te invocamos, Señor, nos escuchaste.
+{/bold}
+
+Que todos los reyes de la tierra te reconozcan,
+al escuchar tus prodigios.
+Que alaben tus caminos,
+porque tu gloria es inmensa.
+
+{bold}
+Cuando te invocamos, Señor, nos escuchaste.
+{/bold}
+
+Tu mano, Señor, nos pondrá a salvo,
+y así concluirás en nosotros tu obra.
+Señor, tu amor perdura eternamente;
+obra tuya soy, no me abandones.
+
+{bold}
+Cuando te invocamos, Señor, nos escuchaste.
+{/bold}
+`
+  },
+
+  {
+    id: "sord6C",
+    titulo: "Salmo 1",
+    autor: "",
+    categoria: "ordinario",
+    tonoOriginal: "",
+    letra: `
+{bold}
+Dichoso el hombre que confía en el Señor.
+{/bold}
+
+Dichoso aquel que no se guía por mundanos criterios,
+que no anda en malos pasos ni se burla del bueno,
+que ama la ley de Dios
+y se goza en cumplir sus mandamientos.
+
+{bold}
+Dichoso el hombre que confía en el Señor.
+{/bold}
+
+Es como un árbol plantado junto al río,
+que da fruto a su tiempo y nunca se marchita.
+En todo tendrá éxito.
+
+{bold}
+Dichoso el hombre que confía en el Señor.
+{/bold}
+
+En cambio los malvados serán
+como la paja barrida por el viento.
+Porque el Señor protege el camino del justo
+y al malo sus caminos acaban por perderlo.
+
+{bold}
+Dichoso el hombre que confía en el Señor.
+{/bold}
+`
+  },
+
+  {
+    id: "sord7C",
+    titulo: "Salmo 102",
+    autor: "",
+    categoria: "ordinario",
+    tonoOriginal: "",
+    letra: `
+{bold}
+El Señor es compasivo y misericordioso.
+{/bold}
+
+Bendice al Señor, alma mía,
+que todo mi ser bendiga su santo nombre.
+Bendice al Señor, alma mía,
+y no te olvides de sus beneficios.
+
+{bold}
+El Señor es compasivo y misericordioso.
+{/bold}
+
+El Señor perdona tus pecados
+y cura tus enfermedades;
+él rescata tu vida del sepulcro
+y te colma de amor y de ternura.
+
+{bold}
+El Señor es compasivo y misericordioso.
+{/bold}
+
+El Señor es compasivo y misericordioso,
+lento para enojarse y generoso para perdonar.
+No nos trata como merecen nuestras culpas,
+ni nos paga según nuestros pecados.
+
+{bold}
+El Señor es compasivo y misericordioso.
+{/bold}
+
+Como dista el oriente del ocaso,
+así aleja de nosotros nuestros delitos;
+como un padre es compasivo con sus hijos,
+así es compasivo el Señor con quien lo ama.
+
+{bold}
+El Señor es compasivo y misericordioso.
+{/bold}
+`
+  },
+
+  {
+    id: "sord8C",
+    titulo: "Salmo 91",
+    autor: "",
+    categoria: "ordinario",
+    tonoOriginal: "",
+    letra: `
+{bold}
+¡Qué bueno es darte gracias, Señor!
+{/bold}
+
+¡Qué bueno es darte gracias, Dios altísimo,
+y celebrar tu nombre,
+pregonando tu amor cada mañana
+y tu fidelidad, todas las noches!
+
+{bold}
+¡Qué bueno es darte gracias, Señor!
+{/bold}
+
+Los justos crecerán como las palmas,
+como los cedros en los altos montes;
+plantados en la casa del Señor,
+en medio de sus atrios darán flores.
+
+{bold}
+¡Qué bueno es darte gracias, Señor!
+{/bold}
+
+Seguirán dando fruto en su vejez,
+frondosos y lozanos como jóvenes,
+para anunciar que en Dios, mi protector,
+ni maldad ni injusticia se conocen.
+
+{bold}
+¡Qué bueno es darte gracias, Señor!
+{/bold}
+`
+  },
+
 
   // CUARESMA
 
