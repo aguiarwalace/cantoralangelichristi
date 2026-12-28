@@ -393,6 +393,8 @@ function aplicarTemaLiturgico(data) {
     }
     document.body.classList.remove('tema_morado', 'tema_dorado');
     if (tema) document.body.classList.add(tema);
+    const metaTema = document.querySelector('meta[name="theme-color"]');
+    if (metaTema) metaTema.setAttribute('content', tema === 'tema_morado' ? '#610088' : tema === 'tema_dorado' ? '#7a5c00' : '#004488');
 }
 
 window.onload = () => {
