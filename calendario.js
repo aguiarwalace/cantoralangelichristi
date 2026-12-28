@@ -1,24 +1,45 @@
 const datosLiturgicos = {
     "Ciclo A": [
         // ADVIENTO
-        /*{ id: "a_adv_1", nombre: "1º Domingo de Adviento", cantos: [134,2,3,4,5] },
-        { id: "a_adv_2", nombre: "2º Domingo de Adviento", cantos: [1,2,3,4,5] },
-        { id: "a_adv_3", nombre: "3º Domingo de Adviento", cantos: [1,2,3,4,5] },
-        { id: "a_adv_4", nombre: "4º Domingo de Adviento", cantos: [1,2,3,4,5] },
+        /*{ id: "a_adv_1", nombre: "1º Domingo de Adviento", cantos: [134,{ momento: "Salmo", id: "sadv1A" },2,3,4,5] },
+        { id: "a_adv_2", nombre: "2º Domingo de Adviento", cantos: [1,{ momento: "Salmo", id: "sadv2A" },2,3,4,5] },
+        { id: "a_adv_3", nombre: "3º Domingo de Adviento", cantos: [1,{ momento: "Salmo", id: "sadv3A" },2,3,4,5] },
+        { id: "a_adv_4", nombre: "4º Domingo de Adviento", cantos: [1,{ momento: "Salmo", id: "sadv4A" },2,3,4,5] },
 
         // NAVIDAD
-        { id: "a_sagrada_familia", nombre: "Sagrada Familia", cantos: [1,2,3,4,5] },
-        { id: "a_bautismo", nombre: "Bautismo del Señor", cantos: [1,2,3,4,5] },
+        { id: "a_sagrada_familia", nombre: "Sagrada Familia", cantos: [1,{ momento: "Salmo", id: "snav1A" },2,3,4,5] },
+        { id: "a_bautismo", nombre: "Bautismo del Señor", cantos: [1,{ momento: "Salmo", id: "snav4A" },2,3,4,5] },
 
         // TIEMPO ORDINARIO (1–8 antes de cuaresma aprox.)
         { id: "a_to_1", nombre: "1º Domingo del Tiempo Ordinario", cantos: [0] },
-        { id: "a_to_2", nombre: "2º Domingo del Tiempo Ordinario", cantos: [0] },
-        { id: "a_to_3", nombre: "3º Domingo del Tiempo Ordinario", cantos: [0] },
-        { id: "a_to_4", nombre: "4º Domingo del Tiempo Ordinario", cantos: [0] },
-        { id: "a_to_5", nombre: "5º Domingo del Tiempo Ordinario", cantos: [0] },
-        { id: "a_to_6", nombre: "6º Domingo del Tiempo Ordinario", cantos: [0] },
-        { id: "a_to_7", nombre: "7º Domingo del Tiempo Ordinario", cantos: [0] },
-        { id: "a_to_8", nombre: "8º Domingo del Tiempo Ordinario", cantos: [0] },
+        { id: "a_to_2", nombre: "2º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord2A" }
+            ] },
+        { id: "a_to_3", nombre: "3º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord3A" }
+            ] },
+        { id: "a_to_4", nombre: "4º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord4A" }
+            ] },
+        { id: "a_to_5", nombre: "5º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord5A" }
+            ] },
+        { id: "a_to_6", nombre: "6º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord6A" }
+            ] },
+        { id: "a_to_7", nombre: "7º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord7A" }
+            ] },
+        { id: "a_to_8", nombre: "8º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord8A" }
+            ] },
 
         // CUARESMA
         { id: "a_cenizas", nombre: "Miércoles de Cenizas", cantos: [0] },
@@ -364,17 +385,41 @@ const datosLiturgicos = {
                     { momento: "Adoración al Niño Dios", id: 336 },
                     { momento: "Final", id: 466 },
                 ] },
-        { id: "b_bautismo", nombre: "Bautismo del Señor", cantos: [0] },
+        { id: "b_bautismo", nombre: "Bautismo del Señor",
+            cantos: [
+                    { momento: "Salmo", id: "snav4B" }
+            ] },
 
         // TIEMPO ORDINARIO (1–8 antes de cuaresma aprox.)
         { id: "b_to_1", nombre: "1º Domingo del Tiempo Ordinario", cantos: [0] },
-        { id: "b_to_2", nombre: "2º Domingo del Tiempo Ordinario", cantos: [0] },
-        { id: "b_to_3", nombre: "3º Domingo del Tiempo Ordinario", cantos: [0] },
-        { id: "b_to_4", nombre: "4º Domingo del Tiempo Ordinario", cantos: [0] },
-        { id: "b_to_5", nombre: "5º Domingo del Tiempo Ordinario", cantos: [0] },
-        { id: "b_to_6", nombre: "6º Domingo del Tiempo Ordinario", cantos: [0] },
-        { id: "b_to_7", nombre: "7º Domingo del Tiempo Ordinario", cantos: [0] },
-        { id: "b_to_8", nombre: "8º Domingo del Tiempo Ordinario", cantos: [0] },
+        { id: "b_to_2", nombre: "2º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord2B" }
+            ] },
+        { id: "b_to_3", nombre: "3º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord3B" }
+            ] },
+        { id: "b_to_4", nombre: "4º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord4B" }
+            ] },
+        { id: "b_to_5", nombre: "5º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord5B" }
+            ] },
+        { id: "b_to_6", nombre: "6º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord6B" }
+            ] },
+        { id: "b_to_7", nombre: "7º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord7B" }
+            ] },
+        { id: "b_to_8", nombre: "8º Domingo del Tiempo Ordinario",
+            cantos: [
+                    { momento: "Salmo", id: "sord8B" }
+            ] },
 
         // CUARESMA
         { id: "b_cua_1", nombre: "1º Domingo de Cuaresma",
@@ -420,10 +465,22 @@ const datosLiturgicos = {
     ],
 
     "Ciclo C": [
-        { id: "c_adv_1", nombre: "1º Domingo de Adviento", cantos: [0] },
-        { id: "c_adv_2", nombre: "2º Domingo de Adviento", cantos: [0] },
-        { id: "c_adv_3", nombre: "3º Domingo de Adviento", cantos: [0] },
-        { id: "c_adv_4", nombre: "4º Domingo de Adviento", cantos: [0] },
+        { id: "c_adv_1", nombre: "1º Domingo de Adviento",
+            cantos: [
+                    { momento: "Salmo", id: "sadv1C" }
+            ] },
+        { id: "c_adv_2", nombre: "2º Domingo de Adviento",
+            cantos: [
+                    { momento: "Salmo", id: "sadv2C" }
+            ] },
+        { id: "c_adv_3", nombre: "3º Domingo de Adviento",
+            cantos: [
+                    { momento: "Salmo", id: "sadv3C" }
+            ] },
+        { id: "c_adv_4", nombre: "4º Domingo de Adviento",
+            cantos: [
+                    { momento: "Salmo", id: "sadv4C" }
+            ] },
 
         ...Array.from({length: 34}, (_,i) => ({
             id: `c_to_${i+1}`,
@@ -463,12 +520,13 @@ const datosLiturgicos = {
     ],
 
     "Solemnidades": [
-        { id: "sol_inmaculada", nombre: "Inmaculada Concepción", cantos: [19,2,5,4,20] },
+        { id: "sol_inmaculada", nombre: "Inmaculada Concepción", cantos: [19,{ momento: "Salmo", id: "ssol_inmaculada" },2,5,4,20] },
         { id: "sol_guadalupe", nombre: "Nuestra Señora de Guadalupe",
             cantos: [
                     { momento: "Entrada", id: 292 },
                     { momento: "Piedad", id: 32 },
                     { momento: "Gloria", id: 243 },
+                    { momento: "Salmo", id: "ssol_guadalupe" },
                     { momento: "Aleluya", id: 433 },
                     { momento: "Ofertorio", id: 82 },
                     { momento: "Santo", id: 431 },
@@ -496,7 +554,7 @@ const datosLiturgicos = {
                     { momento: "Adoración al Niño Dios", id: 336 },
                     { momento: "Final", id: 466 },
                 ] },
-        { id: "sol_navid_dia", nombre: "Navidad del Señor - Día", cantos: [393,25,112,65,322,97,128,318,394,336,395,107] },
+        { id: "sol_navid_dia", nombre: "Navidad del Señor - Día", cantos: [393,25,112,{ momento: "Salmo", id: "ssol_navid_dia" },65,322,97,128,318,394,336,395,107] },
         { id: "sol_maria_madre", nombre: "Santa María Madre de Dios",
             cantos: [
                     { momento: "Salmo", id: "ssol_maria_madre" }
@@ -506,19 +564,50 @@ const datosLiturgicos = {
                     { momento: "Salmo", id: "ssol_epifania" }
             ] },
         /*
-        { id: "sol_san_jose", nombre: "San José", cantos: [0] },
-        { id: "sol_anunciacion", nombre: "Anunciación del Señor", cantos: [0] },
-        { id: "sol_sstrinidad", nombre: "Santísima Trinidad", cantos: [2,9] },
-        { id: "sol_corpus", nombre: "Corpus Christi", cantos: [0] },
-        { id: "sol_sagrado_corazon", nombre: "Sagrado Corazón de Jesús", cantos: [0] },
-        { id: "sol_nacim_juanbautista", nombre: "Nacimiento de San Juan Bautista", cantos: [0] },
-        { id: "sol_pedro_pablo", nombre: "San Pedro y San Pablo", cantos: [0] },
-        { id: "sol_asuncion", nombre: "Asunción de la Virgen María", cantos: [0] },
+        { id: "sol_san_jose", nombre: "San José",
+            cantos: [
+                    { momento: "Salmo", id: "ssol_san_jose" }
+            ] },
+        { id: "sol_anunciacion", nombre: "Anunciación del Señor",
+            cantos: [
+                    { momento: "Salmo", id: "ssol_anunciacion" }
+            ] },
+        { id: "sol_sstrinidad", nombre: "Santísima Trinidad",
+            cantos: [2,
+                    { momento: "Salmo (Ciclo A)", id: "ssol_sstrinidadA" },
+                    { momento: "Salmo (Ciclo B)", id: "ssol_sstrinidadB" },
+                    { momento: "Salmo (Ciclo C)", id: "ssol_sstrinidadC" },
+                    9] },
+        { id: "sol_corpus", nombre: "Corpus Christi",
+            cantos: [
+                    { momento: "Salmo (Ciclo A)", id: "ssol_corpusA" },
+                    { momento: "Salmo (Ciclo B)", id: "ssol_corpusB" },
+                    { momento: "Salmo (Ciclo C)", id: "ssol_corpusC" }
+            ] },
+        { id: "sol_sagrado_corazon", nombre: "Sagrado Corazón de Jesús",
+            cantos: [
+                    { momento: "Salmo (Ciclo A)", id: "ssol_sagrado_corazonA" },
+                    { momento: "Salmo (Ciclo B)", id: "ssol_sagrado_corazonB" },
+                    { momento: "Salmo (Ciclo C)", id: "ssol_sagrado_corazonC" }
+            ] },
+        { id: "sol_nacim_juanbautista", nombre: "Nacimiento de San Juan Bautista",
+            cantos: [
+                    { momento: "Salmo", id: "ssol_nacim_juanbautista" }
+            ] },
+        { id: "sol_pedro_pablo", nombre: "San Pedro y San Pablo",
+            cantos: [
+                    { momento: "Salmo", id: "ssol_pedro_pablo" }
+            ] },
+        { id: "sol_asuncion", nombre: "Asunción de la Virgen María",
+            cantos: [
+                    { momento: "Salmo", id: "ssol_asuncion" }
+            ] },
         { id: "sol_todos_santos", nombre: "Todos los Santos",
             cantos: [
                     { momento: "Entrada", id: 22},
                     { momento: "Piedad", id: 25 },
                     { momento: "Gloria", id: 243 },
+                    { momento: "Salmo", id: "ssol_todos_santos" },
                     { momento: "Aleluya", id: 65 },
                     { momento: "Ofertorio", id: 78 },
                     { momento: "Santo", id: 88},
@@ -528,7 +617,10 @@ const datosLiturgicos = {
                     { momento: "Reflexión", id: 133 },
                     { momento: "Final", id: 414 }
             ] },
-        { id: "commem_fieles_difuntos", nombre: "Conmemoración de todos los Fieles Difuntos", cantos: [0] },*/
+        { id: "commem_fieles_difuntos", nombre: "Conmemoración de todos los Fieles Difuntos",
+            cantos: [
+                    { momento: "Salmo", id: "ssol_fieles_difuntos" }
+            ] },*/
     ],
      "Eventos": [
         // EVENTOS
