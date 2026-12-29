@@ -673,25 +673,25 @@ Que en sus corazones reine la paz de Cristo; que la palabra de Cristo habite en 
 
 {Heb 1, 1-2}
 
-En distintas ocasiones y de muchas maneras habló Dios en el pasado a nuestros padres, por boca de los profetas. Ahora, en estos tiempos, nos ha hablado por medio de su Hijo.
+En distintas ocasiones y de muchas maneras habló Dios en el pasado a nuestros padres, por boca de los profetas. Ahora, en estos tiempos, que son los últimos, nos ha hablado por medio de su Hijo.
 `
   },
   {
     id: "anav4B",
-    titulo: "Aclamación al Evangelio (Cfr. Mc 9, 7)",
+    titulo: "Aclamación al Evangelio (Cfr. Jn 1, 29)",
     autor: "",
     categoria: "aclamaciones",
     tonoOriginal: "",
     letra: `
-{Cfr. Mc 9, 7}
-
-Se abrió el cielo y resonó la voz del Padre, que decía: “Éste es mi Hijo amado; escúchenlo”.
-
-{o bien}
-
 {Cfr. Jn 1, 29}
 
 Vio Juan el Bautista a Jesús, que venía hacia él, y exclamó: “Éste es el Cordero de Dios, el que quita el pecado del mundo”.
+
+{o bien}
+
+{Cfr. Mc 9, 7}
+
+Se abrió el cielo y resonó la voz del Padre, que decía: “Éste es mi Hijo amado; escúchenlo”.
 `
   },
 
@@ -714,7 +714,7 @@ Hemos encontrado a Cristo, el Mesías. La gracia y la verdad nos han llegado por
     categoria: "aclamaciones",
     tonoOriginal: "",
     letra: `
-El Reino de Dios ya está cerca, dice el Señor. Arrepiéntanse y crean en el Evangelio.
+El Reino de Dios ya está cerca, dice el Señor. Conviértanse y crean en el Evangelio.
 `
   },
   {
@@ -724,7 +724,7 @@ El Reino de Dios ya está cerca, dice el Señor. Arrepiéntanse y crean en el Ev
     categoria: "aclamaciones",
     tonoOriginal: "",
     letra: `
-El pueblo que caminaba en tinieblas vio una gran luz. Sobre los que vivían en tierra de sombras una luz resplandeció.
+El pueblo que habitaba en tinieblas vio una gran luz. Sobre los que vivían en tierra de sombras una luz resplandeció.
 `
   },
   {
@@ -1775,7 +1775,7 @@ Un día sagrado ha brillado para nosotros. Vengan naciones, y adoren al Señor, 
     categoria: "aclamaciones",
     tonoOriginal: "",
     letra: `
-En distintas ocasiones y de muchas maneras habló Dios en el pasado a nuestros padres, por boca de los profetas. Ahora, en estos tiempos, nos ha hablado por medio de su Hijo.
+En distintas ocasiones y de muchas maneras habló Dios en el pasado a nuestros padres, por boca de los profetas. Ahora, en estos tiempos, que son los últimos, nos ha hablado por medio de su Hijo.
 `
   },
   {
